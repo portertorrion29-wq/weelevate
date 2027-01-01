@@ -1,0 +1,48 @@
+<!-- COMPONENT: scroll-progress — a branded progress bar that measures how far
+     the reader has scrolled the page it runs on.
+     Banked Dec 27, 2026 (website-upgrade-check-2h run, 15:34 MST).
+     What: a thin neon-lime bar fixed to the top of the viewport whose width
+     is the reader's own scroll fraction, plus an in-page demo box whose
+     status line reports that same percentage, measured live from the
+     document's scroll position — never typed in, never estimated. A
+     BACK TO TOP button returns the reader to the top of the same page.
+     Tokens (replace every one before shipping):
+       {{PREFIX}}  unique id prefix per instance, e.g. scprog-
+       {{TITLE}}   card title
+       {{NOTE}}    plain note copy
+     Rules:
+       - MEASURED, NOT CLAIMED: the percentage comes only from this page's
+         own scroll geometry (scrollTop / scrollHeight - innerHeight).
+       - TRANSIENT: saves nothing, sends nothing, stores nothing.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - MOTION: bar transition stops under prefers-reduced-motion.
+     Styles: .scroll-progress* rules live in shared style.css (dated
+     section Dec 27, 2026 — scroll-progress); scroll-progress.css here
+     is the reference extract. -->
+<div class="scroll-progress" id="{{PREFIX}}box">
+  <div class="scroll-progress-track" aria-hidden="true"><div class="scroll-progress-fill" id="{{PREFIX}}fill"></div></div>
+  <p class="scroll-progress-title">{{TITLE}}</p>
+  <p class="scroll-progress-note">{{NOTE}}</p>
+  <p class="scroll-progress-row"><button type="button" class="scroll-progress-btn" id="{{PREFIX}}top">BACK TO TOP</button></p>
+  <p class="scroll-progress-status" id="{{PREFIX}}status" role="status">PROGRESS HAS NOT BEEN MEASURED YET ON THIS PAGE.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}";
+  var fill = document.getElementById(P + "fill");
+  var status = document.getElementById(P + "status");
+  var btn = document.getElementById(P + "top");
+  if (!fill || !status) return;
+  function measure() {
+    var doc = document.documentElement;
+    var max = doc.scrollHeight - window.innerHeight;
+    var pct = max > 0 ? Math.round(100 * Math.min(1, Math.max(0, window.scrollY / max))) : 100;
+    fill.style.width = pct + "%";
+    status.textContent = "YOU HAVE READ " + pct + "% OF THIS PAGE, MEASURED FROM YOUR OWN SCROLL POSITION ON THIS PAGE. THE NUMBER MOVES ONLY WHEN YOU SCROLL.";
+  }
+  window.addEventListener("scroll", measure, { passive: true });
+  window.addEventListener("resize", measure);
+  if (btn) btn.addEventListener("click", function () { window.scrollTo({ top: 0, behavior: "smooth" }); });
+  measure();
+})();
+</script>

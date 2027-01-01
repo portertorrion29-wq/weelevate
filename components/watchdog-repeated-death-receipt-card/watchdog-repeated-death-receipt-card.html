@@ -1,0 +1,29 @@
+<!-- COMPONENT: watchdog-repeated-death-receipt-card — internal-only receipt card.
+     Banked as Idea #3962 (Work Wave Hourly, Dec 24, 2026; number shared with the Tilda two-way receipt banked the
+     same hour — distinct card, distinct name). Built builder-update-20min Dec 24, 2026 00:41 MST; poster Idea #3971.
+     Source: ONLY the Dec 24, 2026 00:10-00:20 MST watchdog record in today's daily memory: auto-stage-all.py found
+     dead at three consecutive 5-minute checks and restarted each time (00:10 PID 23341, 00:15 PID 23800, 00:20
+     PID 24330); the 00:10 guard-pack single run was OOM-killed (signal 9, ~272s, no stdout, no VERDICT line) and
+     the 00:20 heartbeat monitor flagged the guard-pack heartbeat stale 648s (limit 600s). The 00:21 MST builder
+     round verified PID 24330 alive with the stage idle (platform null) — the last verified-alive check this card
+     may cite. No watcher health is claimed beyond that check. INTERNAL receipt: staging instances only, never
+     pushed to the live domain as a public claim. Counts only the rows in this box. Saves/sends nothing; no phone.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="watchdog-repeated-death-receipt-card" id="{{PREFIX}}box">
+  <img class="watchdog-repeated-death-receipt-card-poster" src="assets/watchdog-repeated-death-receipt-poster-2026-12-24.png" alt="WATCHDOG REPEATED-DEATH RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="watchdog-repeated-death-receipt-card-title">{{TITLE}}</p>
+  <ul class="watchdog-repeated-death-receipt-card-rows">
+    <li data-state="death-0010">00:10 MST DEC 24, 2026: auto-stage-all.py found DEAD (no python process; log last entry 07:10:15 UTC). Restarted via nohup; verified alive ~12s later as PID 23341.</li>
+    <li data-state="death-0015">00:15 MST: found DEAD again (log fresh to 07:15:04 UTC). Restarted via nohup; verified alive as PID 23800.</li>
+    <li data-state="death-0020">00:20 MST: found DEAD a third consecutive check. Restarted via nohup; verified alive as PID 24330 — the repeated-death alert threshold (3x) was met and named in the record.</li>
+    <li data-state="guard-pack-oom">GUARD PACK: the 00:10 single guard-pack.py run was OOM-killed (signal 9, ~272s, no stdout, no VERDICT line) — the pack restarted nothing in that run; the 00:20 heartbeat monitor flagged the guard-pack heartbeat stale 648s against a 600s limit and took no restart action (restart authority is the guard pack alone).</li>
+    <li data-state="last-verified">LAST VERIFIED-ALIVE: the 00:21 MST builder round found PID 24330 alive and the stage idle (platform null — nobody live, no LIVE claimed). This card claims no watcher health beyond that check; a later check owns the next word.</li>
+  </ul>
+  <p class="watchdog-repeated-death-receipt-card-note">{{NOTE}}</p>
+  <p class="watchdog-repeated-death-receipt-card-status" id="{{PREFIX}}status" role="status">WATCHDOG RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="WATCHDOG RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 24 00:10-00:20 MST RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

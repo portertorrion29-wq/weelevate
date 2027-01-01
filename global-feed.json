@@ -1,0 +1,290 @@
+{
+ "generated": "2026-12-27T04:57:33Z",
+ "generator": "scripts/gen_global_feed.py — house RSS aggregation, no middleman",
+ "count": 40,
+ "mutedDropped": 0,
+ "sourcesOk": 8,
+ "sourcesTotal": 10,
+ "items": [
+  {
+   "title": "Israeli protest against new government turns violent as Eisenkot warns against incitement",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092810/israeli-protest-government-violent-eisenkot-incitement",
+   "source": "NPR News",
+   "published": "2026-12-27T04:25:20Z",
+   "signal": false
+  },
+  {
+   "title": "People killed in crush at Cameroon stadium before Tiakola concert",
+   "link": "https://www.bbc.co.uk/news/articles/cv5yye85lrrro?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-27T04:12:33Z",
+   "signal": false
+  },
+  {
+   "title": "Israel releases footage of deadly airstrike in southern Syria",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israel-releases-footage-of-deadly-airstrike-in-southern-syria?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T04:11:01Z",
+   "signal": false
+  },
+  {
+   "title": "Serbia heads to presidential polls in shadow of deadly factory blasts",
+   "link": "https://www.aljazeera.com/news/2026/12/27/serbia-heads-to-presidential-polls-in-shadow-of-deadly-factory-blasts?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:55:34Z",
+   "signal": false
+  },
+  {
+   "title": "Protesters tear down posters of Shah Rukh Khan’s latest film",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/protesters-tear-down-posters-of-shah-rukh-khans-latest-film?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:44:05Z",
+   "signal": false
+  },
+  {
+   "title": "Israeli strike targeting Hezbollah commander threatens “fragile” truce",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/israeli-strike-targeting-hezbollah-commander-threatens-fragile-truce-2?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:21:40Z",
+   "signal": false
+  },
+  {
+   "title": "Targeted Israeli strike kills Hezbollah’s chief of staff near Beirut",
+   "link": "https://www.aljazeera.com/news/2026/12/27/israel-says-hezbollahs-chief-of-staff-targeted-in-strike-near-beirut?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T03:11:59Z",
+   "signal": false
+  },
+  {
+   "title": "Could Sudan’s eastern front trigger a wider regional conflict?",
+   "link": "https://www.aljazeera.com/news/2026/12/27/could-sudans-eastern-front-trigger-a-wider-regional-conflict?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T02:30:37Z",
+   "signal": false
+  },
+  {
+   "title": "Beirut airport to suspend flights as Hezbollah stages longest sit-in yet",
+   "link": "https://www.aljazeera.com/news/2026/12/27/beirut-airport-to-suspend-flights-as-hezbollah-stages-longest-sit-in-yet?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T01:53:44Z",
+   "signal": false
+  },
+  {
+   "title": "Clashes erupt at anti-government protests in Israel",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/clashes-erupt-at-anti-government-protests-in-israel?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T01:37:04Z",
+   "signal": false
+  },
+  {
+   "title": "Scores injured as Pro-Netanyahu protesters clash with Israeli police",
+   "link": "https://www.bbc.co.uk/news/articles/c50mmvep8xwzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-27T00:40:13Z",
+   "signal": false
+  },
+  {
+   "title": "Hezbollah's top military commander targeted in air strike, Israel says",
+   "link": "https://www.bbc.co.uk/news/articles/cw5yy4l24873o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-27T00:38:41Z",
+   "signal": false
+  },
+  {
+   "title": "Arab bus driver attacked by group of yeshiva Jews",
+   "link": "https://www.aljazeera.com/video/newsfeed/2026/12/27/arab-bus-driver-attacked-by-group-of-yeshiva-jews?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T00:12:17Z",
+   "signal": false
+  },
+  {
+   "title": "Dominican Republic seizes Cuba-bound fuel shipment",
+   "link": "https://www.aljazeera.com/news/2026/12/27/dominican-republic-seizes-cuba-bound-fuel-shipment?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T00:00:02Z",
+   "signal": false
+  },
+  {
+   "title": "Iran war live: Israel kills Hezbollah chief of staff in strike near Beirut",
+   "link": "https://www.aljazeera.com/news/liveblog/2026/12/27/iran-war-live-israel-claims-killing-hezbollah-official-iraq-on-high-alert?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-27T00:00:00Z",
+   "signal": false
+  },
+  {
+   "title": "Iraq deploys forces, Kataib Hezbollah issues US embassy alert: What we know",
+   "link": "https://www.aljazeera.com/news/2026/12/26/iraq-deploys-forces-kataib-hezbollah-issues-us-embassy-alert-what-we-know?traffic_source=rss",
+   "source": "Al Jazeera",
+   "published": "2026-12-26T23:53:03Z",
+   "signal": false
+  },
+  {
+   "title": "Nor'easter could disrupt travel as millions head home after Christmas",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092745/post-christmas-noreaster-winter-storm",
+   "source": "NPR News",
+   "published": "2026-12-26T23:30:51Z",
+   "signal": false
+  },
+  {
+   "title": "Beirut suspends all flights as protests block roads again after Christmas pause",
+   "link": "https://www.bbc.co.uk/news/articles/c6y44ped40gzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-26T23:03:13Z",
+   "signal": false
+  },
+  {
+   "title": "Crowd crush kills 21 people waiting for food and Christmas gifts in Nigeria",
+   "link": "https://www.bbc.co.uk/news/articles/cwp883p2qeg5o?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-26T20:45:16Z",
+   "signal": false
+  },
+  {
+   "title": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+   "link": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+   "source": "Rolling Stone — Music News",
+   "published": "2026-12-26T20:40:26Z",
+   "signal": false
+  },
+  {
+   "title": "Everything We Know About Lana Del Rey’s Tenth Album",
+   "link": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
+   "source": "Rolling Stone — Music News",
+   "published": "2026-12-26T19:45:55Z",
+   "signal": false
+  },
+  {
+   "title": "Turkey put Hamas chief under protection over Israel assassination fears, Palestinian official tells BBC",
+   "link": "https://www.bbc.co.uk/news/articles/crz99gl7dpdzo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-26T19:03:59Z",
+   "signal": false
+  },
+  {
+   "title": "Israeli fire kills at least 4 people in Gaza, and other Mideast news",
+   "link": "https://www.npr.org/2026/12/26/nx-s1-6092722/israeli-fire-kills-at-least-4-people-in-gaza-and-other-mideast-news",
+   "source": "NPR News",
+   "published": "2026-12-26T17:13:16Z",
+   "signal": false
+  },
+  {
+   "title": "Finland accuses Russia of new airspace violation, days after shooting down suspected missile",
+   "link": "https://www.bbc.co.uk/news/articles/cmq55l7xl5qpo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-26T16:48:08Z",
+   "signal": false
+  },
+  {
+   "title": "Unrest grows in Bangladesh border town ahead of Sheikh Hasina's planned return",
+   "link": "https://www.bbc.co.uk/news/articles/cqrkk011ggjno?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-26T16:14:23Z",
+   "signal": false
+  },
+  {
+   "title": "Boko Haram kills 56 Chad soldiers near Niger border, army says",
+   "link": "https://www.bbc.co.uk/news/articles/cm700e9dg8xwo?at_medium=RSS&at_campaign=rss",
+   "source": "BBC World News",
+   "published": "2026-12-26T15:19:58Z",
+   "signal": false
+  },
+  {
+   "title": "Utah ranks fourth healthiest state in the nation",
+   "link": "https://dhhs.utah.gov/featured-news/utah-ranks-fourth-healthiest-state-in-the-nation/",
+   "source": "Utah DHHS News",
+   "published": "2026-12-08T18:35:00Z",
+   "signal": true
+  },
+  {
+   "title": "Utah ocupa el cuarto lugar entre los estados más saludables del país",
+   "link": "https://dhhs.utah.gov/sala-de-prensa/utah-ocupa-el-cuarto-lugar-entre-los-estados-mas-saludables-del-pais/",
+   "source": "Utah DHHS News",
+   "published": "2026-12-08T18:34:00Z",
+   "signal": true
+  },
+  {
+   "title": "DHHS giving drives benefit some of Utah’s most vulnerable",
+   "link": "https://dhhs.utah.gov/featured-news/dhhs-giving-drives-benefit-some-of-utahs-most-vulnerable-3/",
+   "source": "Utah DHHS News",
+   "published": "2026-12-01T17:35:00Z",
+   "signal": true
+  },
+  {
+   "title": "Las campañas de donación del DHHS benefician a algunos de los más vulnerables de Utah",
+   "link": "https://dhhs.utah.gov/sala-de-prensa/las-campanas-de-donacion-del-dhhs-benefician-a-algunos-de-los-mas-vulnerables-de-utah-5/",
+   "source": "Utah DHHS News",
+   "published": "2026-12-01T17:34:00Z",
+   "signal": true
+  },
+  {
+   "title": "Utah Department of Health and Human Services (DHHS) and Utah Behavioral Health Commission award grants to expand mental health peer support services across the state",
+   "link": "https://dhhs.utah.gov/featured-news/utah-department-of-health-and-human-services-dhhs-and-utah-behavioral-health-commission-award-grants-to-expand-mental-health-peer-support-services-across-the-state/",
+   "source": "Utah DHHS News",
+   "published": "2026-11-19T15:00:53Z",
+   "signal": true
+  },
+  {
+   "title": "El Departamento de Salud y Servicios Humanos de Utah (DHHS) y la Comisión de Salud Conductual de Utah otorgan subvenciones para expandir los servicios de apoyo de pares de salud mental en todo el estado",
+   "link": "https://dhhs.utah.gov/sala-de-prensa/el-departamento-de-salud-y-servicios-humanos-de-utah-dhhs-y-la-comision-de-salud-conductual-de-utah-otorgan-subvenciones-para-expandir-los-servicios-de-apoyo-de-pares-de-salud-mental-en-todo-el-esta/",
+   "source": "Utah DHHS News",
+   "published": "2026-11-19T14:59:32Z",
+   "signal": true
+  },
+  {
+   "title": "Statement from Utah DHHS about loss of measles elimination status",
+   "link": "https://dhhs.utah.gov/featured-news/statement-from-utah-dhhs-about-loss-of-measles-elimination-status/",
+   "source": "Utah DHHS News",
+   "published": "2026-11-18T17:00:45Z",
+   "signal": true
+  },
+  {
+   "title": "Centering Native knowledge in the science of addiction and pain",
+   "link": "https://nida.nih.gov/about-nida/noras-blog/2026/11/centering-native-knowledge-in-the-science-of-addiction-and-pain",
+   "source": "NIDA — Recovery Science",
+   "published": "2026-11-05T13:23:17Z",
+   "signal": true
+  },
+  {
+   "title": "A small stamp with a powerful message: connection matters for combatting the fentanyl crisis",
+   "link": "https://nida.nih.gov/about-nida/noras-blog/2026/10/small-stamp-with-powerful-message-connection-matters-for-combatting-the-fentanyl-crisis",
+   "source": "NIDA — Recovery Science",
+   "published": "2026-10-26T14:13:24Z",
+   "signal": true
+  },
+  {
+   "title": "Utah health officials warn of fatal overdoses involving illegal “cat’s claw” and kratom product",
+   "link": "https://dhhs.utah.gov/featured-news/utah-health-officials-warn-of-fatal-overdoses-involving-illegal-cats-claw-and-kratom-product/",
+   "source": "Utah DHHS News",
+   "published": "2026-10-05T17:56:00Z",
+   "signal": true
+  },
+  {
+   "title": "“Unlocking Insights” challenge winners show value of All of Us dataset for addiction science",
+   "link": "https://nida.nih.gov/about-nida/noras-blog/2026/01/unlocking-insights-challenge-winners-show-value-of-all-of-us-dataset-for-addiction-science",
+   "source": "NIDA — Recovery Science",
+   "published": "2026-01-29T20:16:28Z",
+   "signal": true
+  },
+  {
+   "title": "Could psychedelics harness neuroplasticity to treat addiction and other mental illness?",
+   "link": "https://nida.nih.gov/about-nida/noras-blog/2026/01/could-psychedelics-harness-neuroplasticity-to-treat-addiction-and-other-mental-illness",
+   "source": "NIDA — Recovery Science",
+   "published": "2026-01-06T20:21:50Z",
+   "signal": true
+  },
+  {
+   "title": "Advancing recovery research",
+   "link": "https://nida.nih.gov/about-nida/noras-blog/2025/06/advancing-recovery-research",
+   "source": "NIDA — Recovery Science",
+   "published": "2025-06-12T14:09:28Z",
+   "signal": true
+  },
+  {
+   "title": "Advancing reduction of drug use as an endpoint in addiction treatment trials",
+   "link": "https://nida.nih.gov/about-nida/noras-blog/2025/03/advancing-reduction-drug-use-endpoint-in-addiction-treatment-trials",
+   "source": "NIDA — Recovery Science",
+   "published": "2025-03-06T14:59:39Z",
+   "signal": true
+  }
+ ]
+}

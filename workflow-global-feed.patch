@@ -1,0 +1,21 @@
+diff --git a/.github/workflows/update-feed-data.yml b/.github/workflows/update-feed-data.yml
+index 64994c5..24f25fe 100644
+--- a/.github/workflows/update-feed-data.yml
++++ b/.github/workflows/update-feed-data.yml
+@@ -27,12 +27,12 @@ jobs:
+         run: python3 scripts/gen-feed-data.py
+       - name: Commit if changed
+         run: |
+-          if git diff --quiet -- feed-data.json; then
+-            echo "feed-data.json unchanged — nothing to commit."
++          if git diff --quiet -- feed-data.json global-feed.json; then
++            echo "feed data unchanged — nothing to commit."
+             exit 0
+           fi
+           git config user.name "github-actions[bot]"
+           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+-          git add feed-data.json
+-          git commit -m "Auto-update feed-data.json"
++          git add feed-data.json global-feed.json
++          git commit -m "Auto-update feed-data.json + global-feed.json"
+           git push

@@ -1,0 +1,24 @@
+<!-- COMPONENT: reset-week-receipts-flip-receipt — Idea #4451 (banked Dec 27, 2026, builder-update-20min creative surge).
+     Built builder-update-20min Dec 27, 2026 02:41 MST; poster Idea #4462 (same round, creative surge).
+     Gated follow-on to Idea #4314: an index entry flips only from a new dated source record for
+     that same entry — the index itself never upgrades a claim, and a flipped entry carries its
+     new record's date, never an assumed state.
+     Library instance only (components.html, INTERNAL). Saves nothing, sends nothing, never prints LIVE. -->
+<div class="reset-week-receipts-flip-receipt" id="{{PREFIX}}box">
+  <img class="reset-week-receipts-flip-receipt-poster" src="assets/reset-week-receipts-flip-receipt-poster-2026-12-27.png" alt="LOW SQUAD RESET-WEEK RECEIPTS FLIP RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="reset-week-receipts-flip-receipt-title">RESET-WEEK RECEIPTS FLIP RECEIPT (INTERNAL)</p>
+  <ul class="reset-week-receipts-flip-receipt-rows">
+    <li data-line="broadcast-restore-dec27" data-flip="stands">BROADCAST RESTORE — STANDS AS PRINTED. No new dated source record for this entry since the Dec 27, 02:21 MST index (#4314); this receipt does not upgrade it. MediaMTX was re-checked this round (Dec 27, 02:41 MST, pid 3547, ports 1935/8888/8889 open) — a liveness check only, not a new restore record.</li>
+    <li data-line="kick-live-record-dec26" data-flip="stands">KICK LIVE RECORD — STANDS AS PRINTED. live-status.json at 2026-12-27 09:41 UTC shows Kick offline now, but that is not a dated end-of-night record for the Dec 26 session, so no end time is claimed here (gated receipt #4316 still waits on its own record).</li>
+    <li data-line="mirror-lag-main" data-flip="flipped-2026-12-27-0241">MIRROR LAG / MAIN HOUSE — FLIPPED FROM A NEW DATED RECORD: this round's own public fetch, Dec 27, 2026 02:41 MST — hub www.low-squad-website.com HTTP 200 (366,031 B), Spotify 334 present, approved ceo-face-poster-v2 served, no phone pattern. Only the MAIN house line flips; Netlify / GitHub / Neocities / Codeberg / StaticHost were NOT re-fetched this round and keep their #4311 dated states (Codeberg + StaticHost still owed).</li>
+    <li data-line="self-updating-checks" data-flip="stands">SELF-UPDATING CHECKS — STANDS AS PRINTED (partial, not full autonomy). No new dated autonomy record this round; this receipt does not claim full autonomy.</li>
+    <li data-line="watchdog-stage" data-flip="flipped-2026-12-27-0241">WATCHDOG / STAGE — FLIPPED FROM NEW DATED RECORDS: guard-pack runs Dec 27, 02:04–02:15 MST (stage platform null, leg-YouTube dead, restarts rate-limited, main watcher alive pid 18970) and this round's live-status.json 2026-12-27 09:41 UTC (mode idle, holder null). Stage is idle/null — no LIVE is claimed, and the guard state is reported unhealthy as recorded, not smoothed over.</li>
+  </ul>
+  <p class="reset-week-receipts-flip-receipt-note">Flip rule: an entry flips only from a new dated source record for that same entry, carrying that record's date — never an assumed state, never from the index itself. Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="reset-week-receipts-flip-receipt-status" id="{{PREFIX}}status" role="status">RESET-WEEK RECEIPTS FLIP RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var flipped=0;rows.forEach(function(r){if((r.getAttribute("data-flip")||"").indexOf("flipped")===0)flipped++;});
+st.textContent="RESET-WEEK RECEIPTS FLIP RECEIPT: "+rows.length+" ENTRIES ON THIS PAGE, "+flipped+" FLIPPED FROM NEW DATED DEC 27, 02:41 MST RECORDS (MAIN HOUSE RE-VERIFIED HTTP 200, STAGE IDLE/HOLDER NULL NO LIVE CLAIMED) — ALL OTHER ENTRIES STAND AS PRINTED IN INDEX #4314. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

@@ -1,0 +1,24 @@
+<!-- COMPONENT: cable-january-channel-2-radio-offline-honest-door-card — Idea #4504 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 15:01 MST; poster Idea #4740 (same round, creative surge).
+     Honest door card for house cable CH 2 (LOW SQUAD Radio) while its Icecast source is offline:
+     offline state printed plain from the newest dated check (Dec 27, 2026 15:01 MST — Icecast port
+     8000 not listening; broadcast stack restored and active the same check), a working door to held
+     archive audio only, never a fake player, no LIVE printed. Saves/sends nothing. -->
+<div class="cable-january-channel-2-radio-offline-honest-door-card" id="{{PREFIX}}box">
+  <img class="cable-january-channel-2-radio-offline-honest-door-card-poster" src="assets/cable-january-channel-2-radio-offline-poster-2026-12-27.png" alt="CABLE JANUARY CHANNEL 2 RADIO-OFFLINE HONEST DOOR poster" width="1200" height="630" loading="lazy">
+  <p class="cable-january-channel-2-radio-offline-honest-door-card-title">CABLE — JANUARY CHANNEL 2 RADIO-OFFLINE HONEST DOOR CARD</p>
+  <ul class="cable-january-channel-2-radio-offline-honest-door-card-rows">
+    <li data-line="offline-state" data-state="offline-newest-check">CH 2 — OFFLINE, PRINTED PLAIN: house cable CH 2 is LOW SQUAD Radio, and its Icecast source was not listening at the newest dated check (Dec 27, 2026, 15:01 MST — port 8000 down while the rest of the broadcast stack was restored and active the same check). The offline state is the state; nothing here dresses it up.</li>
+    <li data-line="no-fake-player" data-state="standing">NEVER A FAKE PLAYER: no player is printed for CH 2 while its source is down, and no LIVE is printed for it anywhere on this card. A tile that cannot play does not pretend to play.</li>
+    <li data-line="archive-door" data-state="door-served">ARCHIVE DOOR — HELD AUDIO ONLY: the working door from this card leads to the house radio room, where the held archive audio the house actually holds is shelved (the AutoDJ seed record: StreamYard intro, CEO voice intro, THE RISE OF LOW-KEY Foreword + Chapters 1–3, and the show on Spotify, 334 episodes). <a href="radio.html">OPEN THE RADIO ROOM →</a> Nothing is listed there that the house does not hold.</li>
+    <li data-line="return-rule" data-state="standing">RETURN RULE — this card's offline line flips only when a new dated check shows the Icecast source listening again. No return time, date, or schedule is claimed ahead of that check.</li>
+  </ul>
+  <p class="cable-january-channel-2-radio-offline-honest-door-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="cable-january-channel-2-radio-offline-honest-door-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="cable-january-channel-2-radio-offline-honest-door-card-status" id="{{PREFIX}}status" role="status">CH 2 HONEST DOOR HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="CH 2 HONEST DOOR: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 CH 2 OFFLINE PER THE NEWEST DATED CHECK, NO FAKE PLAYER, ARCHIVE DOOR ONLY, NO LIVE PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

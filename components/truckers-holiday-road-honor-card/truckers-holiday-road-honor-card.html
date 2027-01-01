@@ -1,0 +1,26 @@
+<!-- COMPONENT: truckers-holiday-road-honor-card — Idea #4137 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 09:01 MST; poster Idea #4185.
+     Honor card for drivers on the road over the holidays. LOW SQUAD TRUCKERS only —
+     zero employer branding of any kind anywhere on this card. Squad's Rule verbatim.
+     Doors on this card go to LIVE and RADIO only, exactly as pitched. No driver, run,
+     delivery, or holiday-trip claim is invented. The card counts only its own honor
+     lines on this page. Saves/sends/collects nothing; never prints LIVE; no phone. -->
+<div class="truckers-holiday-road-honor-card" id="{{PREFIX}}box">
+  <img class="truckers-holiday-road-honor-card-poster" src="assets/truckers-holiday-road-honor-poster-2026-12-24.png" alt="LOW SQUAD TRUCKERS HOLIDAY ROAD HONOR poster" width="1200" height="630" loading="lazy">
+  <p class="truckers-holiday-road-honor-card-title">LOW SQUAD TRUCKERS — HOLIDAY ROAD HONOR</p>
+  <ul class="truckers-holiday-road-honor-card-rows">
+    <li data-line="away-from-home" data-state="honor">TO EVERY DRIVER AWAY FROM HOME THIS SEASON — missing the dinners and the ordinary days so the rest of us don't have to miss anything. This honor is yours.</li>
+    <li data-line="night-runners" data-state="honor">TO THE NIGHT RUNNERS — the empty interstates and the deliveries that land before anybody wakes up. You move the country in the dark so it works in the daylight.</li>
+    <li data-line="owner-operators" data-state="honor">TO THE OWNER-OPERATORS — your truck, your risk, your name on the door. You bet on yourselves every single load. Respect.</li>
+    <li data-line="company-drivers" data-state="honor">TO THE COMPANY DRIVERS — the backbone of every fleet, running the miles somebody else scheduled like they were your own.</li>
+    <li data-line="teams" data-state="honor">TO THE TEAMS — two drivers, one truck, never stopped. One sleeps while the other rolls, trusting each other with everything. That's pack energy — we recognize it.</li>
+  </ul>
+  <p class="truckers-holiday-road-honor-card-rule">The Squad's Rule: "We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY."</p>
+  <p class="truckers-holiday-road-honor-card-note">LOW SQUAD TRUCKERS only. The house rides with the road through two doors only on this card: <a href="live.html">THE LIVE STAGE</a> and <a href="radio.html">THE RADIO DOOR</a>. Honor card only: counted from the honor lines printed in this box on this page — never a house-wide total, never a driver or delivery claim. Saves nothing, sends nothing, collects nothing. #LOWSQUAD #OnePack #LOWSQUADTRUCKERS #TunnelEverything #TunnelVision</p>
+  <p class="truckers-holiday-road-honor-card-status" id="{{PREFIX}}status" role="status">HOLIDAY ROAD HONOR HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="HOLIDAY ROAD HONOR: "+rows.length+" HONOR LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 LOW SQUAD TRUCKERS ONLY, DOORS TO LIVE + RADIO ONLY. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

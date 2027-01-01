@@ -1,0 +1,22 @@
+<!-- COMPONENT: global-debates-fanout-readiness-board — Idea #4308 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 00:21 MST; poster Idea #4398 (same round, creative surge).
+     INTERNAL-ONLY readiness board. Nothing is posted by this board. The GLOBAL DEBATES
+     fan-out stays at 0/11 until Torrion's tap lands. Library instance only (components.html) —
+     never wired to a public visitor page. Saves nothing, sends nothing, posts nothing. -->
+<div class="global-debates-fanout-readiness-board" id="{{PREFIX}}box">
+  <img class="global-debates-fanout-readiness-board-poster" src="assets/global-debates-fanout-poster-2026-12-27.png" alt="LOW SQUAD GLOBAL DEBATES FAN-OUT READINESS poster" width="1200" height="630" loading="lazy">
+  <p class="global-debates-fanout-readiness-board-title">GLOBAL DEBATES FAN-OUT — READINESS BOARD — INTERNAL ONLY</p>
+  <ul class="global-debates-fanout-readiness-board-rows">
+    <li data-line="count" data-state="prepped-0-of-11">PREPPED 0/11 POSTED — 11 doors prepped for the GLOBAL DEBATES fan-out, 0 verified public posts. Prepped is not posted; this board prints the true count only.</li>
+    <li data-line="facebook-first" data-state="timed-out">FIRST FACEBOOK APPROVAL — TIMED OUT UNANSWERED (Dec 24-25). The first Facebook approval card timed out unanswered; it was not performed and is not retried by this board.</li>
+    <li data-line="ceo-tap" data-state="awaiting-ceo">NOTHING POSTS UNTIL TORRION'S TAP LANDS — CEO TAPS ONLY. No door in the 11 fires until Torrion's tap lands on its approval; until then every door stays prepped and unposted on purpose.</li>
+    <li data-line="flip-rule" data-state="verified-only">FLIP RULE — PER-DOOR, VERIFIED PUBLIC POST ONLY. A door flips on this board only when its own public post is verified live; a prep file, a queue, or an approval card alone never flips a door.</li>
+  </ul>
+  <p class="global-debates-fanout-readiness-board-note">Internal board only: lines counted from this box on this page — never a house-wide total. Saves nothing, sends nothing, posts nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="global-debates-fanout-readiness-board-status" id="{{PREFIX}}status" role="status">GLOBAL DEBATES FAN-OUT BOARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="GLOBAL DEBATES FAN-OUT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 INTERNAL ONLY; PREPPED 0/11, NOTHING POSTED; FAN-OUT AWAITS THE CEO TAP. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

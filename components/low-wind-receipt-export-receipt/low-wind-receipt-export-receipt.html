@@ -1,0 +1,27 @@
+<!-- COMPONENT: low-wind-receipt-export-receipt — Idea #4091 (banked Dec 24, 2026, builder-update-20min creative surge).
+     Built builder-capability-expansion-2h Dec 24, 2026 05:34 MST; poster Idea #4092.
+     Follow-on receipt for the Low Wind import receipt export card (Idea #4084):
+     it counts ONLY what the export box's own status line on THIS page shows at
+     the moment of counting — export boxes present, how many are showing
+     COPIED, how many are not. Never a house total, never a play/share claim.
+     Saves/sends nothing; never prints LIVE. -->
+<div class="low-wind-receipt-export-receipt" id="{{PREFIX}}box">
+  <img class="low-wind-receipt-export-receipt-poster" src="assets/low-wind-receipt-export-receipt-poster-2026-12-24.png" alt="LOW WIND RECEIPT EXPORT RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="low-wind-receipt-export-receipt-title">LOW WIND — RECEIPT EXPORT RECEIPT</p>
+  <p>This receipt reads the <b>export box's own status line</b> on this page and counts only what that line shows right now: an export counts as copied <b>only</b> when the status itself says <b>COPIED</b>. It is a receipt for this page only — never a house total, never a play count, never a share count.</p>
+  <p><button type="button" id="{{PREFIX}}count">COUNT FROM THE EXPORT STATUS</button></p>
+  <ul class="low-wind-receipt-export-receipt-rows">
+    <li data-field="present">EXPORT BOXES ON THIS PAGE — counted from the page itself.</li>
+    <li data-field="copied">SHOWING COPIED — the export status line itself says COPIED.</li>
+    <li data-field="notcopied">NOT SHOWING COPIED — counted plain, never upgraded.</li>
+    <li data-field="rule">RECEIPT RULE — STANDING. A copied export never becomes a play, share, or house count, and no leaderboard is claimed — shared leaderboards stay <b>next</b>. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="low-wind-receipt-export-receipt-note">On-device only: the count reads this page's own status line — nothing is uploaded or sent. #LOWSQUAD #ElevationCity #LowWind #TunnelEverything #TunnelVision</p>
+  <p class="low-wind-receipt-export-receipt-status" id="{{PREFIX}}status" role="status">EXPORT RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var T="{{TARGET}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+function say(m){st.textContent=m;}
+document.getElementById(P+"count").addEventListener("click",function(){var tbox=document.getElementById(T+"box");var tst=document.getElementById(T+"status");var present=tbox?1:0;var copied=(tst&&tst.textContent.indexOf("COPIED:")===0)?1:0;var not=present-copied;say("EXPORT RECEIPT FOR THIS PAGE: "+present+" EXPORT BOX PRESENT — "+copied+" SHOWING COPIED, "+not+" NOT SHOWING COPIED. COUNTED FROM THE EXPORT STATUS LINE ITSELF ONLY. NO HOUSE TOTAL, NO PLAY / SHARE COUNT CLAIMED.");});
+say("EXPORT RECEIPT READY ON THIS PAGE: COUNT WHAT THE EXPORT BOX'S OWN STATUS LINE SHOWS — COPIED ONLY WHEN THE STATUS ITSELF SAYS SO.");})();
+</script>

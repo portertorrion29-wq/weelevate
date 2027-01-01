@@ -1,0 +1,25 @@
+<!-- COMPONENT: discord-elevation-invite-receipt-card — Discord Elevation invite receipt.
+     Banked Dec 23, 2026 — Idea #3884 (Work Wave 30-Min); built builder-update-20min Dec 23, 2026 21:41 MST; poster Idea #3900.
+     State from the public check this pass only: the Discord Elevation invite door (discord.gg/9rtd3Eqg4) was checked
+     2026-12-23 21:41 MST and resolved HTTP 200 to discord.com/invite/9rtd3Eqg4 with page title "Elevation" — the server
+     created + connected Dec 23 under @lowsquadentertainment (black/gold) on record. No member count is claimed beyond
+     what the public invite page itself shows (none printed here). The receipt counts only the state rows actually in
+     this box (page-local). Saves/sends nothing; no phone numbers; no face image used.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="discord-elevation-invite-receipt-card" id="{{PREFIX}}box">
+  <img class="discord-elevation-invite-receipt-card-poster" src="assets/discord-elevation-invite-receipt-poster-2026-12-23.png" alt="DISCORD ELEVATION INVITE RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="discord-elevation-invite-receipt-card-title">{{TITLE}}</p>
+  <ul class="discord-elevation-invite-receipt-card-rows">
+    <li data-state="invite-resolves">INVITE RESOLVES — CHECKED THIS PASS: discord.gg/9rtd3Eqg4 resolved HTTP 200 to the Discord invite page on 2026-12-23; invite state printed true from that check only.</li>
+    <li data-state="server-name">SERVER NAME AS SHOWN — ELEVATION: the invite page title reads "Elevation", matching the Discord Elevation server created + connected Dec 23 under @lowsquadentertainment on record.</li>
+    <li data-state="no-count-claim">NO MEMBER COUNT CLAIMED: no member, online, or growth count is printed by this card — only what the public invite page itself shows counts, and none is claimed here.</li>
+    <li data-state="door-both-ways">DOOR BOTH WAYS: the invite rides Linktree (54 doors, Dec 23 record) and the house doors; this card is the receipt, not a new invite — the invite code itself is never altered by this card.</li>
+  </ul>
+  <p class="discord-elevation-invite-receipt-card-note">{{NOTE}}</p>
+  <p class="discord-elevation-invite-receipt-card-status" id="{{PREFIX}}status" role="status">DISCORD ELEVATION INVITE RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="DISCORD ELEVATION INVITE: "+rows.length+" STATE ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, STATE FROM THE PUBLIC CHECK THIS PASS ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

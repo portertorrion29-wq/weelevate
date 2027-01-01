@@ -1,0 +1,23 @@
+<!-- COMPONENT: creator-program-january-office-hours-card — Idea #4467 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 04:21 MST; poster Idea #4497 (same round, creative surge).
+     January office-hours attendance note card for the Creator Program. Attendance rows fill only
+     from a session's own dated note record; no January session note record is on file as of
+     Dec 27, 2026, so every January row below stands OPEN. No rates or payout figures are promised;
+     no member is named without their own public record. Saves nothing, sends nothing. -->
+<div class="creator-program-january-office-hours-card" id="{{PREFIX}}box">
+  <img class="creator-program-january-office-hours-card-poster" src="assets/creator-program-january-office-hours-poster-2026-12-27.png" alt="LOW SQUAD CREATOR PROGRAM JANUARY OFFICE HOURS poster" width="1200" height="630" loading="lazy">
+  <p class="creator-program-january-office-hours-card-title">CREATOR PROGRAM — JANUARY OFFICE-HOURS ATTENDANCE NOTES</p>
+  <ul class="creator-program-january-office-hours-card-rows">
+    <li data-line="jan-session-1" data-state="open-no-record">JANUARY SESSION 1 ATTENDANCE — OPEN. No January office-hours session with its own dated attendance note record is on file as of Dec 27, 2026. This row fills only when a real session note record lands — never from memory, a screenshot, or a headcount guess.</li>
+    <li data-line="jan-session-2" data-state="open-no-record">JANUARY SESSION 2 ATTENDANCE — OPEN. Same rule: who attended, and what was covered, come from the session's own dated note record, or the row stays open. No member is named here without their own public record.</li>
+    <li data-line="program-rule" data-state="standing">PROGRAM RULE, STATED STRAIGHT — the Creator Program promises no rates and no payout figures on this card; program contact runs through each member's own email on file only. Attendance is a record, never a promise of payment.</li>
+    <li data-line="note-rule" data-state="standing">NOTE RULE — a note counts only when it is dated and tied to its own session. Nothing on this card signs anyone up, pays anyone, or contacts a member; a real record routes to the program's own review first.</li>
+  </ul>
+  <p class="creator-program-january-office-hours-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="creator-program-january-office-hours-card-status" id="{{PREFIX}}status" role="status">CREATOR PROGRAM OFFICE-HOURS NOTES HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="CREATOR PROGRAM OFFICE-HOURS NOTES: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY ATTENDANCE ROWS OPEN, NO SESSION NOTE RECORD ON FILE, NO RATES OR PAYOUTS PROMISED, NO MEMBER NAMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

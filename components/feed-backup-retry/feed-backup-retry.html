@@ -1,0 +1,27 @@
+<!-- COMPONENT: feed-backup-retry — a dead card never stays dead in the river.
+     Banked Dec 26, 2026 (builder-capability-expansion-2h run, 19:34 MST).
+     What: watches ONE named shell ({{SHELL}}) for media errors on native <video>, <img>
+       and <source> elements. A card that declares a verified backup in data-backup-src
+       gets ONE automatic swap to that backup and is marked data-retry-state="swapped".
+       A card with no declared backup is marked data-retry-state="no-backup" and reported
+       honestly in the status line — never hidden, never faked. A backup that also fails
+       is marked data-retry-state="backup-failed" and never retried again (no loop).
+       A MutationObserver covers cards the feed engine adds later.
+     Honest limits: errors inside another platform's iframe player cannot be seen or
+       swapped from the host page — iframe players are counted and reported as
+       NOT MONITORED. Never prints LIVE unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-backup-retry" id="{{PREFIX}}box">
+  <p class="feed-backup-retry-title">{{TITLE}}</p>
+  <p class="feed-backup-retry-note">{{NOTE}}</p>
+  <p class="feed-backup-retry-status" id="{{PREFIX}}status" role="status">FEED BACKUP RETRY HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+function status(extra){var media=shell.querySelectorAll("video,img");var swapped=shell.querySelectorAll('[data-retry-state="swapped"]').length;var nobak=shell.querySelectorAll('[data-retry-state="no-backup"]').length;var failed=shell.querySelectorAll('[data-retry-state="backup-failed"]').length;var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED BACKUP RETRY: "+media.length+" HOUSE MEDIA ELEMENT"+(media.length===1?"":"S")+" MONITORED IN #"+SHELL+" \u2014 "+swapped+" SWAPPED TO A VERIFIED BACKUP, "+nobak+" WITHOUT A BACKUP, "+failed+" BACKUP-FAILED (NEVER LOOPED). "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT MONITORED \u2014 THIS GATE NEVER CLAIMS OTHERWISE. "+(extra||"A DEAD CARD GETS ONE HONEST SWAP, NEVER A FAKE PLAYER.")+" NEVER LIVE UNVERIFIED.";}
+function onErr(e){var el=e.target;if(!el||el.nodeType!==1)return;if(el.tagName!=="VIDEO"&&el.tagName!=="IMG"&&el.tagName!=="SOURCE")return;var host=el.tagName==="SOURCE"?(el.parentElement||el):el;if(host.getAttribute("data-retry-state"))return;var bak=host.getAttribute("data-backup-src");if(bak){host.setAttribute("data-retry-state","swapped");if(host.tagName==="VIDEO"){host.src=bak;host.load();}else{host.src=bak;}}else{host.setAttribute("data-retry-state","no-backup");}status("MEDIA ERROR CAUGHT AND HANDLED. ");}
+shell.addEventListener("error",onErr,true);
+status();if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

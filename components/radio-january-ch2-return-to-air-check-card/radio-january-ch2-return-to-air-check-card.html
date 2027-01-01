@@ -1,0 +1,24 @@
+<!-- COMPONENT: radio-january-ch2-return-to-air-check-card — Idea #4477 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 07:01 MST; poster Idea #4559 (same round, creative surge).
+     Return-to-air check card for LOW SQUAD RADIO CH 2 (the Icecast leg). On-air state printed only from
+     CH 2's own dated served record, checked this round (Dec 27, 2026 07:01 MST): Icecast port 8000 on the
+     house server NOT answering and the watchdog's latest sweep lists CH 2 among the repeat-dead, so CH 2
+     stands OFFLINE on this card. January rows OPEN (January has not run). Offline fallback slate line
+     carried while offline. No playing claim from a check line alone. Saves nothing, sends nothing. -->
+<div class="radio-january-ch2-return-to-air-check-card" id="{{PREFIX}}box">
+  <img class="radio-january-ch2-return-to-air-check-card-poster" src="assets/radio-january-ch2-return-to-air-poster-2026-12-27.png" alt="LOW SQUAD RADIO JANUARY CH 2 RETURN-TO-AIR CHECK poster" width="1200" height="630" loading="lazy">
+  <p class="radio-january-ch2-return-to-air-check-card-title">LOW SQUAD RADIO — JANUARY CH 2 RETURN-TO-AIR CHECK</p>
+  <ul class="radio-january-ch2-return-to-air-check-card-rows">
+    <li data-line="ch2-state" data-state="offline">CH 2 — OFFLINE, STATED STRAIGHT. Checked this round (Dec 27, 2026 07:01 MST): the Icecast leg is not answering on the house server and the watchdog's latest sweep lists CH 2 among the repeat-dead. CH 2 is never printed playing from a check line alone.</li>
+    <li data-line="return-to-air-rule" data-state="standing">RETURN-TO-AIR RULE — CH 2 counts back on air only when its own dated served record says so: the Icecast mount answering and audio verified playing. A restarted process, a check line, or a slate tile is not a return to air.</li>
+    <li data-line="january-rows" data-state="open">JANUARY ROWS — OPEN. January has not run, so no January return-to-air date is printed here. The first dated January record lands on this card when CH 2's own served record carries it, not before.</li>
+    <li data-line="offline-slate" data-state="standing">OFFLINE FALLBACK SLATE — while CH 2 is down, the house slate line rides in its place and the catalog players on this page keep playing. The slate is a door, never a fake player.</li>
+  </ul>
+  <p class="radio-january-ch2-return-to-air-check-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="radio-january-ch2-return-to-air-check-card-status" id="{{PREFIX}}status" role="status">CH 2 RETURN-TO-AIR CHECK HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="CH 2 RETURN-TO-AIR CHECK: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 CH 2 OFFLINE STATED STRAIGHT, JANUARY ROWS OPEN, NO PLAYING CLAIM FROM A CHECK LINE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

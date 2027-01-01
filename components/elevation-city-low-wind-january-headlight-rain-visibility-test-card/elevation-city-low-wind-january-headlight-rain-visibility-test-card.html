@@ -1,0 +1,25 @@
+<!-- COMPONENT: elevation-city-low-wind-january-headlight-rain-visibility-test-card — Idea #4515 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 18:01 MST; poster Idea #4809 (same round, creative surge).
+     Test card for a headlight-and-rain visibility drive in playable Low Wind. Route, input sequence and
+     pass/fail print ONLY from a dated playtest record. No dated January playtest record for this drive is
+     on file, so the January row prints OPEN: no route is named, no input sequence is printed, and no
+     pass/fail is claimed from this card. Playable vs staged printed true: Low Wind is playable first in
+     Elevation City (public alpha); the other Low Cities stay staged as named. No phone numbers. Saves/sends nothing. -->
+<div class="elevation-city-low-wind-january-headlight-rain-visibility-test-card" id="{{PREFIX}}box">
+  <img class="elevation-city-low-wind-january-headlight-rain-visibility-test-card-poster" src="assets/elevation-city-low-wind-january-headlight-rain-visibility-test-poster-2026-12-27.png" alt="ELEVATION CITY LOW WIND JANUARY HEADLIGHT-RAIN VISIBILITY TEST poster" width="1200" height="630" loading="lazy">
+  <p class="elevation-city-low-wind-january-headlight-rain-visibility-test-card-title">ELEVATION CITY — LOW WIND JANUARY HEADLIGHT-RAIN VISIBILITY TEST CARD</p>
+  <ul class="elevation-city-low-wind-january-headlight-rain-visibility-test-card-rows">
+    <li data-line="january-row" data-state="open-no-dated-playtest-record">JANUARY ROW — OPEN: no dated January playtest record for a headlight-and-rain visibility drive in Low Wind is on file, so this card names no route, prints no input sequence, and claims no pass or fail. The row closes only when a dated playtest record lands.</li>
+    <li data-line="what-the-test-checks" data-state="headlights-rain-street-visibility">WHAT THE TEST WILL CHECK WHEN IT RUNS: headlights cutting through rain, street and sign readability at night, and whether the drive stays readable end to end in playable Low Wind — checked on the actual drive, never from a screenshot or a card line.</li>
+    <li data-line="playable-vs-staged" data-state="low-wind-playable-first-others-staged">PLAYABLE VS STAGED, PRINTED TRUE: Low Wind is playable first in Elevation City, released as public alpha on low-squad-website.com (Street Story campaign). Low Lake City, Crown City and Low Sol stay staged as named — staged is never printed as playable.</li>
+    <li data-line="fix-loop" data-state="reproduce-replaytest">THE FIX LOOP: a visibility failure found on the drive is fixed only when it is reproduced and re-playtested, reported through the Report Bug door on the game page. BUILD → RELEASE → PLAY → TEST → FIX → UPGRADE → REPEAT. This card never prints LIVE unverified and never claims a route shipped.</li>
+  </ul>
+  <p class="elevation-city-low-wind-january-headlight-rain-visibility-test-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="elevation-city-low-wind-january-headlight-rain-visibility-test-card-note">Test state counted from this box and the house playtest record only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="elevation-city-low-wind-january-headlight-rain-visibility-test-card-status" id="{{PREFIX}}status" role="status">LOW WIND HEADLIGHT-RAIN TEST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="LOW WIND HEADLIGHT-RAIN VISIBILITY TEST: JANUARY ROW OPEN \u2014 NO DATED PLAYTEST RECORD ON FILE, NO ROUTE NAMED, NO PASS/FAIL CLAIMED. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

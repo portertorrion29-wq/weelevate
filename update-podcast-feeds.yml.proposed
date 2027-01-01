@@ -1,0 +1,56 @@
+# =====================================================================
+# PROPOSED — NOT LIVE. Same landing rule as the other .proposed
+# workflows: the server git credential and the VM's gh token both
+# lack the `workflow` scope (verified Dec 26, 2026). Place this file
+# via the GitHub web UI (signed-in session) as
+# .github/workflows/update-podcast-feeds.yml to activate it.
+# Exact steps: WORKFLOW-LANDING.md in this folder.
+#
+# What it does: runs scripts/gen-podcast-feeds.py, which
+#   * adds podcast.xml episodes ONLY from podcast/feed-manifest.json
+#     (existing items are preserved byte-identical; durations probed
+#     with ffprobe, never faked), and
+#   * extends lowsquad-channel-feed.json (Roku) from feed-data.json
+#     native house entries with real media + thumbnails + probed
+#     durations.
+# Triggers: any push touching the podcast/feed inputs (a new episode
+# file + manifest line publishes itself), a daily safety-net run,
+# and the manual dispatch button. Idempotent: nothing new = no
+# commit.
+# =====================================================================
+name: Auto-Update LOW SQUAD Podcast + Roku Feeds
+on:
+  push:
+    paths:
+      - 'podcast/**'
+      - 'feed/**'
+      - 'feed-data.json'
+      - 'scripts/gen-podcast-feeds.py'
+  schedule:
+    - cron: '23 5 * * *' # daily safety net
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update-podcast-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Install ffprobe (duration probing)
+        run: |
+          if ! command -v ffprobe >/dev/null 2>&1; then
+            sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          fi
+      - name: Regenerate podcast + Roku feeds
+        run: python3 scripts/gen-podcast-feeds.py
+      - name: Commit & Deploy Changes
+        run: |
+          git config user.name "LOW SQUAD Bot"
+          git config user.email "portertorrion29-wq@users.noreply.github.com"
+          git add podcast.xml lowsquad-channel-feed.json
+          git commit -m "Auto-update podcast + Roku feeds" || exit 0
+          git push

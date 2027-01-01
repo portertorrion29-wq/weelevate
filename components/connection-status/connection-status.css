@@ -1,0 +1,10 @@
+/* connection-status — reference extract. Live rules are the
+   .connection-status* section in shared style.css (Dec 27, 2026). */
+.connection-status{border:2px solid #9AFF2B;border-radius:12px;padding:12px;background:#0d0f0e}
+.connection-status-title{font-weight:800;margin:0 0 6px}
+.connection-status-note{color:#ccc;line-height:1.5;margin:6px 0}
+.connection-status-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center;margin:8px 0 0}
+.connection-status-pill{border:1px solid #9AFF2B;border-radius:999px;padding:4px 12px;font-weight:700;color:#9AFF2B}
+.connection-status-pill[data-online="false"]{color:#ffb02b;border-color:#ffb02b}
+.connection-status-door{color:#9AFF2B;font-weight:700}
+.connection-status-status{color:#ccc;font-size:.9em;line-height:1.5;margin:10px 0 0}

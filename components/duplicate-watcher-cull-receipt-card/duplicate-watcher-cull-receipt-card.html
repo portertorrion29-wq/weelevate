@@ -1,0 +1,23 @@
+<!-- COMPONENT: duplicate-watcher-cull-receipt-card — internal receipt card, never published.
+     Banked as Idea #4003 (Work Wave 30-Min, Dec 24, 2026). Built builder-update-20min Dec 24, 2026 02:41 MST; poster Idea #4026.
+     Source: ONLY the Dec 24, 2026 01:36 MST watcher guard pack record in the daily memory.
+     Counts only the rows in this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} DUPLICATE-WATCHER CULL 01:36 RECEIPT — DEC 24, 2026 (INTERNAL ONLY) Internal receipt only — never published. This card prints only the Dec 24, 2026 01:36 MST guard-pack record: the verdict, the duplicate cull and the roster restarts exactly as recorded. No watcher health is claimed beyond that run. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision -->
+<div class="duplicate-watcher-cull-receipt-card" id="{{PREFIX}}box">
+  <img class="duplicate-watcher-cull-receipt-card-poster" src="assets/duplicate-watcher-cull-receipt-poster-2026-12-24.png" alt="DUPLICATE-WATCHER CULL 01:36 RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="duplicate-watcher-cull-receipt-card-title">DUPLICATE-WATCHER CULL 01:36 RECEIPT — DEC 24, 2026 (INTERNAL ONLY)</p>
+  <ul class="duplicate-watcher-cull-receipt-card-rows">
+    <li data-state="dcull-verdict">01:36 MST DEC 24, 2026 — VERDICT RESTARTED, exactly as recorded in the daily memory for that guard-pack run.</li>
+    <li data-state="dcull-dog2">DOG 2 BIT — duplicate watchers: 2 instances of the watcher were running at that check.</li>
+    <li data-state="dcull-kept-killed">OLDEST KEPT, DUPLICATE KILLED — kept oldest pid 15127, killed pid 15153, exactly as recorded.</li>
+    <li data-state="dcull-roster">ROSTER LEGS RESTARTED — dead roster legs restarted incl. leg-youtube (pid 15270) and leg-twitch (pid 15277), plus 24 channel/mirror pairs.</li>
+    <li data-state="dcull-stage-null">STAGE NULL AT THAT RUN — stage platform null (none live) per auto-stage-state.json at that read. No LIVE claimed.</li>
+  </ul>
+  <p class="duplicate-watcher-cull-receipt-card-note">Internal receipt only — never published. This card prints only the Dec 24, 2026 01:36 MST guard-pack record: the verdict, the duplicate cull and the roster restarts exactly as recorded. No watcher health is claimed beyond that run. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="duplicate-watcher-cull-receipt-card-status" id="{{PREFIX}}status" role="status">DUPLICATE-WATCHER CULL RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="DUPLICATE-WATCHER CULL RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 24, 2026 01:36 MST RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

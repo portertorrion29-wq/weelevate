@@ -1,0 +1,24 @@
+<!-- COMPONENT: ionos-callback-rejection-receipt — Idea #4085 (banked Dec 24, 2026, work-wave-30min).
+     Built builder-update-20min Dec 24, 2026 05:41 MST; poster Idea #4102.
+     Receipt for the IONOS plan-move state in the goal record: the callback form has
+     rejected every submission to move the paid Unlimited plan onto the live site, so
+     only Torrion's own call to IONOS can do it. Stated plain — no form resubmission
+     claimed as a route, no plan change claimed, no new submission sent from this card.
+     The card counts only its own lines on this page. Saves/sends nothing; never prints LIVE. -->
+<div class="ionos-callback-rejection-receipt" id="{{PREFIX}}box">
+  <img class="ionos-callback-rejection-receipt-poster" src="assets/ionos-callback-rejection-receipt-poster-2026-12-24.png" alt="IONOS PLAN MOVE — CALLBACK REJECTION RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="ionos-callback-rejection-receipt-title">IONOS PLAN MOVE — CALLBACK REJECTION RECEIPT</p>
+  <ul class="ionos-callback-rejection-receipt-rows">
+    <li data-line="form" data-state="rejected">CALLBACK FORM — REJECTED EVERY SUBMISSION. The form route to move the paid Unlimited plan onto the live site has rejected every submission on record. No resubmission from this page is claimed as a route.</li>
+    <li data-line="route" data-state="his-call">ONLY ROUTE — TORRION'S OWN CALL. Moving the plan is a call only Torrion can make to IONOS. That call has not been recorded as made, and no plan change is claimed here.</li>
+    <li data-line="site" data-state="running">LIVE SITE — KEEPS RUNNING. The house site keeps serving on the build the house owns while the plan state stands exactly as recorded. Nothing about this receipt changes the site, the plan, or the bill.</li>
+    <li data-line="rule">RECEIPT RULE — STANDING. A line changes here only when its own dated record changes it. Nothing is upgraded, nothing is backdated, and no submission, call, or plan change is ever printed that the record does not carry. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="ionos-callback-rejection-receipt-note">Receipt only: counted from the lines printed in this box on this page — never a house-wide total, never a plan or billing claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="ionos-callback-rejection-receipt-status" id="{{PREFIX}}status" role="status">IONOS RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="IONOS RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 FORM REJECTED, ROUTE IS TORRION'S OWN CALL, NO PLAN CHANGE CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

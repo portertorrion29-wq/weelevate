@@ -1,0 +1,25 @@
+<!-- COMPONENT: resilient-player-failover-receipt-card — Idea #4341 (banked Dec 26, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 26, 2026 22:01 MST; poster Idea #4346-poster (same round, creative surge).
+     Receipt for the resilient player published Dec 26, 2026 ~21:48 MST (commit 42c4dec): each behavior line is
+     printed only from its own public-door verification (Dec 26, 2026 reports + this round's re-check:
+     /player-failover.js HTTP 200 at exactly 25,006 B on www.low-squad-website.com, failover reference on the hub).
+     The fallback NEVER claims LIVE. Saves/sends/collects nothing; no phone numbers. -->
+<div class="resilient-player-failover-receipt-card" id="{{PREFIX}}box">
+  <img class="resilient-player-failover-receipt-card-poster" src="assets/resilient-player-failover-poster-2026-12-26.png" alt="LOW SQUAD RESILIENT PLAYER FAILOVER RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="resilient-player-failover-receipt-card-title">RESILIENT PLAYER — FAILOVER RECEIPT — DEC 26, 2026</p>
+  <ul class="resilient-player-failover-receipt-card-rows">
+    <li data-line="script" data-state="verified">SCRIPT LIVE — player-failover.js serves on the public door at exactly 25,006 B (HTTP 200), published as commit 42c4dec Dec 26, 2026 and re-verified this round, Dec 26, 2026, 22:01 MST.</li>
+    <li data-line="wired" data-state="verified">WIRED — the failover reference rides the LIVE stage, the home page, embed-live and feed-embed on the public site (verified Dec 26, 2026, ~21:48 MST).</li>
+    <li data-line="chain" data-state="verified">THE CHAIN — the verified live holder plays first; a source that does not load in about 8 seconds falls through the Big Four in order: YouTube → Kick → Twitch → Rumble. The player connects no matter what — one platform failing never takes the stage down.</li>
+    <li data-line="fallback" data-state="verified">FALLBACK — when nothing is live, the newest DROP from the house feed plays muted under the badge “NOT LIVE — PLAYING THE LATEST DROP.” The fallback never prints LIVE.</li>
+    <li data-line="swapback" data-state="verified">SWAP-BACK — a background retry keeps watching and swaps the stage back to the live source on its own the moment one confirms.</li>
+    <li data-line="tonight" data-state="idle">TONIGHT — this round's live-status read idle: nobody live, no holder. The honest fallback state is the state tonight; no LIVE is claimed on this card.</li>
+  </ul>
+  <p class="resilient-player-failover-receipt-card-note">Receipt only: lines counted from this box on this page — never a house-wide total, never a LIVE claim. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="resilient-player-failover-receipt-card-status" id="{{PREFIX}}status" role="status">RESILIENT PLAYER FAILOVER RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="RESILIENT PLAYER FAILOVER RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 SCRIPT 25,006 B PUBLIC, BIG FOUR FALL-THROUGH, NOT-LIVE FALLBACK BADGE, AUTO SWAP-BACK. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

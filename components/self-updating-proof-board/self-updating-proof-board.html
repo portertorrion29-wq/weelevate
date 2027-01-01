@@ -1,0 +1,28 @@
+<!-- COMPONENT: self-updating-proof-board — Idea #4305 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 26, 2026 23:21 MST; poster Idea #4374 (same round, creative surge).
+     Proof board for Torrion's Dec 25 order ("make it to where everything can update without
+     you"): each surface below counts as self-updating ONLY from its own dated public-door
+     verification in SELF-UPDATE-INVENTORY.md — never from its spec, never from another
+     surface's check. Roof sync is printed agent-dependent and NOT counted. Tonight's own
+     reads: hub HTTP 200 (Spotify 334 / FB Group 408, no phone); live-status.json stamped
+     2026-12-27 06:18:20 UTC, mode idle, holder null — nobody live, no LIVE claimed.
+     Saves/sends nothing; no phone numbers; no face image. -->
+<div class="self-updating-proof-board" id="{{PREFIX}}box">
+  <img class="self-updating-proof-board-poster" src="assets/self-updating-proof-board-poster-2026-12-26.png" alt="LOW SQUAD SELF-UPDATING PROOF BOARD poster" width="1200" height="630" loading="lazy">
+  <p class="self-updating-proof-board-title">SELF-UPDATING — PROOF BOARD — DEC 26, 2026</p>
+  <ul class="self-updating-proof-board-rows">
+    <li data-line="feed-poll" data-state="verified">60-SECOND FEED POLL — VERIFIED PUBLIC DEC 26, ~18:37 MST. The site-wide engine (commit ed6ad17) polls feed-data.json every 60 seconds in the visitor's own browser; the public door served self-update.js at exactly 15,680 bytes with the engine wired on all six covered pages. The reader layer refreshes itself — no agent run sits in that loop.</li>
+    <li data-line="stage-gate" data-state="verified">STAGE EXPAND / COLLAPSE — VERIFIED AGENT-FREE DEC 26. Between two public reads about 80 seconds apart, with no agent run in between, the local auto-stage watcher flipped the public live gate itself and landed its own commit (0dd54cc) on top of the engine commit. The stage takes over when a live is confirmed and stands down when it ends — the watcher, not a session, moves it.</li>
+    <li data-line="live-status" data-state="verified">LIVE-STATUS.JSON — MOVED TO LOCAL PROCESS DEC 26 EVENING. The watcher now writes and self-commits the public status file itself (watcher-authored commits a764d4e at 01:57:37 UTC and 43f62f9 at 02:14:59 UTC). Tonight's read (2026-12-27 06:18:20 UTC) stamps mode idle, holder null — fresh, and honestly not live.</li>
+    <li data-line="mirror-cards" data-state="verified">LIVE-MIRROR CARDS — SOURCE-DRIVEN, VERIFIED IN THE DEC 26 INVENTORY. The TV guide and music players are official platform embeds: the visitor's browser reads the platform directly at play time (inventory legs 8 and 9), and the Wall reads and writes its realtime store directly (leg 11). Nothing refreshes them because nothing needs to — the source itself is the update.</li>
+    <li data-line="hourly-workflow" data-state="verified">GITHUB HOURLY FEED WORKFLOW — REPO-SCHEDULED, WITH READERS. The hourly Actions workflow fetches the LOW SQUAD Entertainment YouTube RSS and commits feed.json itself; the Dec 26 engine gave that file its missing readers (the engine polls it every 5 minutes). By the Dec 26 ~22:25 MST website-does-it-all pass, the four house workflows run live on their schedules.</li>
+    <li data-line="roof-sync" data-state="not-counted">ROOF SYNC — AGENT-DEPENDENT, NOT COUNTED. New pages, new cards and staging builds still reach the live domain through crew roof syncs. That leg is printed here as agent-dependent on purpose: on the extended 23-leg basis (Dec 26, ~22:25 MST) 7 legs still ride an agent or a named pending step, and this house is NOT called fully self-updating while they remain.</li>
+  </ul>
+  <p class="self-updating-proof-board-note">Board only: lines counted from this box on this page — never a house-wide total. A surface flips only on its own dated public check. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="self-updating-proof-board-status" id="{{PREFIX}}status" role="status">SELF-UPDATING PROOF BOARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="SELF-UPDATING PROOF BOARD: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 EACH SURFACE COUNTED ONLY FROM ITS OWN DATED PUBLIC CHECK; ROOF SYNC PRINTED AGENT-DEPENDENT, NOT COUNTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

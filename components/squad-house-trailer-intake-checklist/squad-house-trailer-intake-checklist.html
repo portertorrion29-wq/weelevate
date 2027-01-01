@@ -1,0 +1,26 @@
+<!-- COMPONENT: squad-house-trailer-intake-checklist — Idea #4035 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 03:41 MST; poster Idea #4050.
+     Honest standing ONLY: Squad House Residence $65K plan for 1-2 trailers on one lot, $0 raised.
+     A claim or position is never a deed. Homes On Wheels Alliance emailed Dec 23, 2026 that it
+     cannot provide, broker, or promote donated RVs — so no broker is promised here.
+     This is a CHECKLIST card, not a form: it collects nothing, saves/sends nothing, no phone numbers. -->
+<div class="squad-house-trailer-intake-checklist" id="{{PREFIX}}box">
+  <img class="squad-house-trailer-intake-checklist-poster" src="assets/trailer-intake-checklist-poster-2026-12-24.png" alt="SQUAD HOUSE TRAILER DONATION INTAKE CHECKLIST poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-trailer-intake-checklist-title">SQUAD HOUSE — TRAILER DONATION INTAKE CHECKLIST</p>
+  <ul class="squad-house-trailer-intake-checklist-rows">
+    <li data-check="title">TITLE — is there a title for the trailer or RV, and whose name is on it? No title on record, no intake moves forward — stated plain, never worked around.</li>
+    <li data-check="condition">CONDITION — roof, floor, heat, water, and road-worthiness described honestly, damage included. A rough unit is still read with respect; its state is never dressed up.</li>
+    <li data-check="location">LOCATION — city and state of the unit or lot, and whether it can be moved or must stay where it sits.</li>
+    <li data-check="photos">PHOTOS — outside, inside, roof, and any damage, requested with the offer so the checklist is checked against what is real, not a description alone.</li>
+    <li data-check="standing">HONEST STANDING — Squad House Residence: $65K plan for one to two trailers on one lot, $0 raised so far. An offer, a claim, or a position is never printed as a deed or as land owned.</li>
+    <li data-check="no-broker">NO BROKER PROMISED — Homes On Wheels Alliance emailed Dec 23, 2026 that it cannot provide, broker, or promote donated RVs. This checklist is the house's own intake only.</li>
+    <li data-check="squads-rule">THE SQUAD'S RULE — We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.</li>
+  </ul>
+  <p class="squad-house-trailer-intake-checklist-note">Checklist only: it collects nothing and promises nothing beyond a plain, honest read. $65K plan / $0 raised. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-trailer-intake-checklist-status" id="{{PREFIX}}status" role="status">TRAILER INTAKE CHECKLIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-check]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-check"));});
+st.textContent="TRAILER INTAKE CHECKLIST: "+rows.length+" CHECKS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. COLLECTS NOTHING. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,32 @@
+<!-- COMPONENT: feed-pip-dock — dock a playing house video in Picture-in-Picture.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 09:34 MST).
+     What: watches ONE named shell ({{SHELL}}); its button docks the shell's
+       currently playing native <video> (or the first house video if none is
+       playing yet) into the browser's Picture-in-Picture window via the
+       documented requestPictureInPicture route, so the visitor keeps
+       watching while they scroll the rest of the house. A second tap on the
+       button while docked exits Picture-in-Picture. Platform players inside
+       iframes are counted and reported NOT DOCKABLE — cross-origin players
+       are never claimed dockable. Counts come from the DOM.
+     Honest limits: no Picture-in-Picture support (or a video with PiP
+       disabled) prints DOCK UNAVAILABLE and claims nothing; a rejected dock
+       request is printed as failed, never as docked. Never prints LIVE
+       unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-pip-dock" id="{{PREFIX}}box">
+  <p class="feed-pip-dock-title">{{TITLE}}</p>
+  <p class="feed-pip-dock-note">{{NOTE}}</p>
+  <p class="feed-pip-dock-actions"><button type="button" class="feed-pip-dock-btn" id="{{PREFIX}}dock">DOCK THE PLAYING HOUSE VIDEO — PICTURE-IN-PICTURE</button></p>
+  <p class="feed-pip-dock-status" id="{{PREFIX}}status" role="status">FEED PIP DOCK HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);var btn=document.getElementById(P+"dock");if(!st||!shell||!btn)return;
+function status(extra){var vids=shell.querySelectorAll("video");var frames=shell.querySelectorAll("iframe").length;var docked=document.pictureInPictureElement?1:0;st.textContent="FEED PIP DOCK: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" IN #"+SHELL+" CAN DOCK, "+docked+" DOCKED RIGHT NOW. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT DOCKABLE \u2014 CROSS-ORIGIN PLAYERS ARE NEVER CLAIMED DOCKABLE. "+(extra||"TAP THE BUTTON AND THE PLAYING HOUSE VIDEO FOLLOWS YOU WHILE YOU SCROLL.")+" NEVER LIVE UNVERIFIED.";}
+if(!document.pictureInPictureEnabled||typeof HTMLVideoElement==="undefined"||!HTMLVideoElement.prototype.requestPictureInPicture){st.textContent="FEED PIP DOCK: DOCK UNAVAILABLE \u2014 THIS BROWSER DOES NOT OFFER PICTURE-IN-PICTURE FOR HOUSE VIDEOS, SO NOTHING IS CLAIMED DOCKED. NEVER LIVE UNVERIFIED.";btn.disabled=true;return;}
+btn.addEventListener("click",function(){if(document.pictureInPictureElement){document.exitPictureInPicture().then(function(){status("UNDOCKED \u2014 THE VIDEO IS BACK IN THE RIVER. ");}).catch(function(){status("UNDOCK FAILED \u2014 THE BROWSER KEPT THE DOCK; NOTHING ELSE IS CLAIMED. ");});return;}var vids=Array.prototype.slice.call(shell.querySelectorAll("video"));var v=vids.filter(function(x){return !x.paused&&!x.ended;})[0]||vids[0];if(!v){status("NO HOUSE VIDEO IN THIS SHELL TO DOCK. ");return;}if(v.disablePictureInPicture){status("DOCK UNAVAILABLE \u2014 THIS HOUSE VIDEO HAS PICTURE-IN-PICTURE DISABLED; NOTHING IS CLAIMED DOCKED. ");return;}v.requestPictureInPicture().then(function(){status("DOCKED \u2014 THE HOUSE VIDEO NOW PLAYS IN PICTURE-IN-PICTURE WHILE YOU SCROLL. ");}).catch(function(){status("DOCK FAILED \u2014 THE BROWSER REFUSED THE REQUEST, SO NOTHING IS CLAIMED DOCKED. ");});});
+document.addEventListener("enterpictureinpicture",function(){status("DOCKED \u2014 THE HOUSE VIDEO NOW PLAYS IN PICTURE-IN-PICTURE WHILE YOU SCROLL. ");});
+document.addEventListener("leavepictureinpicture",function(){status("UNDOCKED \u2014 THE VIDEO IS BACK IN THE RIVER. ");});
+status();if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

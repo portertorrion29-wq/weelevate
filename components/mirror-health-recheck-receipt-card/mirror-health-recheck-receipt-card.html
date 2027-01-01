@@ -1,0 +1,25 @@
+<!-- COMPONENT: mirror-health-recheck-receipt-card — Idea #4258 (banked Dec 26, 2026, builder-update-20min, creative surge).
+     Built builder-update-20min Dec 26, 2026 18:41 MST; poster Idea #4269.
+     Gated follow-on to Idea #4215: the gate was a dated post-Dec 26 mirror re-check record — THIS round is that record
+     (Dec 26, 2026 18:41 MST public curl pass over the 5 named mirrors). Each mirror is printed only with the state
+     THAT pass returned for it; a mirror whose pass disagreed with itself is printed UNSETTLED, never refreshed.
+     Banned grey-beanie asset never used or reproduced. Saves/sends/collects nothing; no phone numbers; no LIVE claim. -->
+<div class="mirror-health-recheck-receipt-card" id="{{PREFIX}}box">
+  <img class="mirror-health-recheck-receipt-card-poster" src="assets/mirror-health-recheck-receipt-poster-2026-12-26.png" alt="LOW SQUAD MIRROR HEALTH RE-CHECK RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="mirror-health-recheck-receipt-card-title">MIRROR HEALTH — RE-CHECK RECEIPT — DEC 26, 2026, 18:41 MST PASS</p>
+  <ul class="mirror-health-recheck-receipt-card-rows">
+    <li data-line="netlify" data-state="current">NETLIFY — CURRENT. This pass returned HTTP 200 serving the approved photo (ceo-face-poster-v2). Current on this check only.</li>
+    <li data-line="neocities" data-state="stale">NEOCITIES — STALE THIS PASS. This pass returned HTTP 200 serving the old poster name (ceo-face-poster.jpg), not the approved v2 — that differs from the Dec 23, 2026 record, and this pass is what prints here. Refresh owed; never marked refreshed ahead of its own check.</li>
+    <li data-line="codeberg" data-state="stale">CODEBERG — STALE. The first fetch this round returned HTTP 200 serving the old banned poster; a retry timed out. Stale stands; the banned picture itself is never used or reproduced here.</li>
+    <li data-line="github" data-state="unsettled">GITHUB PAGES — UNSETTLED THIS PASS. Fetches this round disagreed (HTTP 200 with no poster reference, then HTTP 404 at the root) — no current or stale state is printed for it from a split pass. Re-check owed.</li>
+    <li data-line="statichost" data-state="unsettled">STATICHOST — UNSETTLED THIS PASS. Fetches this round disagreed (one returned the approved v2 reference, one returned HTTP 200 with no poster reference) — it is NOT carried forward as stale from Dec 23 and NOT marked refreshed either. Re-check owed.</li>
+    <li data-line="main" data-state="verified">MAIN SITE — www.low-squad-website.com re-verified live this round, Dec 26, 2026: approved ceo-face-poster-v2 served, Spotify 334 on the page, no phone number, no LIVE claimed; DBMG read-only HTTP 200, no edit attempted.</li>
+  </ul>
+  <p class="mirror-health-recheck-receipt-card-note">Receipt only: counted from the lines printed in this box on this page — never a house-wide total, never a mirror-refreshed claim ahead of that mirror's own settled public check. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 410. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="mirror-health-recheck-receipt-card-status" id="{{PREFIX}}status" role="status">MIRROR HEALTH RE-CHECK RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="MIRROR HEALTH RE-CHECK RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026 PASS: 1 CURRENT / 2 STALE / 2 UNSETTLED, MAIN SITE VERIFIED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

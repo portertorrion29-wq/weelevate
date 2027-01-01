@@ -1,0 +1,26 @@
+<!-- COMPONENT: squad-house-january-trailer-donation-intake-checklist-card — Idea #4509 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 16:21 MST; poster Idea #4769 (same round, creative surge).
+     One-page intake checklist card for donated trailer/RV/lot offers. Each field fills only from a
+     dated offer record. HONEST STATE: no dated January trailer/RV/lot offer record is on file, so the
+     January intake rows stand OPEN; $65K plan / $0 raised stated straight; a claim is a position,
+     never a deed; no donation is claimed accepted from a checklist line. No phone numbers.
+     Saves/sends nothing. -->
+<div class="squad-house-january-trailer-donation-intake-checklist-card" id="{{PREFIX}}box">
+  <img class="squad-house-january-trailer-donation-intake-checklist-card-poster" src="assets/squad-house-january-trailer-donation-intake-checklist-poster-2026-12-27.png" alt="SQUAD HOUSE JANUARY TRAILER-DONATION INTAKE CHECKLIST poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-january-trailer-donation-intake-checklist-card-title">SQUAD HOUSE — JANUARY TRAILER-DONATION INTAKE CHECKLIST CARD</p>
+  <ul class="squad-house-january-trailer-donation-intake-checklist-card-rows">
+    <li data-line="january-intake" data-state="open-no-record">JANUARY INTAKE ROWS — OPEN: no dated January trailer, RV or lot offer record is on file, so no offer, donor or item is printed here. A field fills only from its own dated offer record.</li>
+    <li data-line="offer-fields" data-state="from-dated-record-only">CHECKLIST FIELDS, FROM THE RECORD ONLY: offer type (trailer / RV / lot), its dated record, its lot-fit line from the official record, and its route — donated RVs first, then donated trailer or lot leads. A field with no dated record stays blank, never guessed.</li>
+    <li data-line="plan-line" data-state="65k-0-raised">THE PLAN, STRAIGHT: Squad House Residence — $65K plan, $0 raised, 1–2 trailers on one lot. This checklist raises nothing and moves no money; it only records offers as their records read.</li>
+    <li data-line="position-not-deed" data-state="never-a-deed">POSITION IS NEVER A DEED: an offer, a lead or a lot position is never printed as land owned, a donation received, or a home placed. Ownership counts only from its own dated official record.</li>
+    <li data-line="acceptance" data-state="not-claimed">NO DONATION CLAIMED ACCEPTED: a checklist line never claims a trailer, RV or lot was accepted, delivered or housed. Acceptance counts only when its own dated acceptance record shows it.</li>
+  </ul>
+  <p class="squad-house-january-trailer-donation-intake-checklist-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="squad-house-january-trailer-donation-intake-checklist-card-note">Counted from the rows in this box only. A field fills only from its own dated offer record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #SquadHouse #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-january-trailer-donation-intake-checklist-card-status" id="{{PREFIX}}status" role="status">TRAILER-DONATION INTAKE CHECKLIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="TRAILER-DONATION INTAKE: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY INTAKE ROWS OPEN, NO DATED OFFER RECORD ON FILE, NO DONATION CLAIMED ACCEPTED, POSITION NEVER A DEED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

@@ -1,0 +1,36 @@
+<!-- COMPONENT: feed-theater — theater mode for one named feed shell.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 23:34 MST).
+     What: one button toggles the class feed-theater-on on ONE named shell.
+     In theater mode the shell widens to the full page width and its cards
+     grow (the .feed-theater-on rules in shared style.css). A second tap
+     removes the class and restores the shipped layout exactly — nothing is
+     deleted, moved, or reloaded. The status line prints THEATER ON / OFF
+     from the class itself, counted at tap time.
+     Tokens: {{PREFIX}} unique id prefix · {{TITLE}} · {{NOTE}} · {{SHELL}} shell id.
+     Rules:
+       - LAYOUT ONLY: it plays, pauses, resizes media files, and repairs nothing.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - TRANSIENT: saves nothing, sends nothing, stores nothing — a reload
+         returns the shipped layout.
+     Styles: .feed-theater* rules live in shared style.css (dated section
+     Dec 27, 2026 — feed-theater); feed-theater.css here is the reference extract. -->
+<div class="feed-theater" id="{{PREFIX}}box">
+  <p class="feed-theater-title">{{TITLE}}</p>
+  <p class="feed-theater-note">{{NOTE}}</p>
+  <p class="feed-theater-row"><button type="button" class="feed-theater-btn" id="{{PREFIX}}toggle">THEATER MODE</button></p>
+  <p class="feed-theater-status" id="{{PREFIX}}status" role="status">THEATER IS OFF ON THIS PAGE — THE SHELL RIDES AT ITS SHIPPED WIDTH.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}", SHELL = "{{SHELL}}";
+  var status = document.getElementById(P + "status");
+  var btn = document.getElementById(P + "toggle");
+  var shell = document.getElementById(SHELL);
+  if (!status || !btn) return;
+  if (!shell) { status.textContent = "THEATER UNAVAILABLE: THE NAMED SHELL IS NOT ON THIS PAGE. NOTHING IS CLAIMED."; btn.disabled = true; return; }
+  btn.addEventListener("click", function () {
+    var on = shell.classList.toggle("feed-theater-on");
+    status.textContent = on ? "THEATER ON: THE SHELL NOW RIDES AT FULL PAGE WIDTH AND ITS CARDS GROW. LAYOUT ONLY — NOTHING PLAYED, PAUSED, OR MADE LIVE HERE." : "THEATER OFF: THE SHELL IS BACK AT ITS SHIPPED WIDTH. LAYOUT ONLY — NOTHING WAS DELETED OR MOVED.";
+  });
+})();
+</script>

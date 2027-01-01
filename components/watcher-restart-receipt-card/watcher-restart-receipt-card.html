@@ -1,0 +1,29 @@
+<!-- COMPONENT: watcher-restart-receipt-card — Watcher VM-Wipe Restart Receipt Card.
+     Banked as Idea #3933 (queued-next in the roof-sync-true-up-receipt-card README); built website-upgrade-check-2h run Dec 23, 2026 23:34 MST.
+     Facts on this card are ONLY what this run verified live: lowsquad-mediamtx.service active (running since
+     Dec 24, 2026 06:26:17 UTC = Dec 23, 2026 11:26 PM MT) with listeners 1935/8888/8889 open; Owncast listening
+     on 8080/1936; the auto-stage watcher (v3.6) restarted at 06:26:55 UTC the same night and its process is
+     running, state platform null; the public /live page fetched this run reads "NOT LIVE RIGHT NOW — THE INTRO
+     IS PLAYING". House record: a late Dec 22 VM replacement wiped the systemd units and they were restored
+     from workspace sources — restarts after a wipe are the known pattern, and this receipt proves the current
+     post, not uptime history. Watcher leg reads from this machine are error-prone (Twitch/Kick IncompleteRead,
+     YouTube 403, Rumble bot-walled 403) and read as UNKNOWN, never offline and never live — printed on the card.
+     No stream key, path token, or phone number appears. Counts only the rows in this box (page-local).
+     Saves/sends nothing; no face image. Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="watcher-restart-receipt-card" id="{{PREFIX}}box">
+  <img class="watcher-restart-receipt-card-poster" src="assets/watcher-restart-receipt-poster-2026-12-23.png" alt="WATCHER RESTART RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="watcher-restart-receipt-card-title">{{TITLE}}</p>
+  <ul class="watcher-restart-receipt-card-rows">
+    <li data-state="mediamtx-restarted">SERVER BACK ON POST: MediaMTX is active under its systemd unit, running since Dec 23, 2026 11:26 PM MT, with listeners 1935 / 8888 / 8889 open — verified live this run, not assumed.</li>
+    <li data-state="watcher-restarted">WATCHER BACK ON POST: the auto-stage watcher restarted the same night (11:26 PM MT) and its process is running now, holding the stage at platform null — nobody live, stage on the intro, exactly as the public /live page reads.</li>
+    <li data-state="owncast-up">OWNCAST UP TOO: Owncast is listening on 8080 / 1936 alongside the main pipe — the whole broadcast floor came back together, each piece verified in place.</li>
+    <li data-state="leg-limits-named">LEG LIMITS NAMED PLAIN: watcher reads from this machine are error-prone — some legs truncate, some are bot-walled — and every blocked read counts as UNKNOWN, never as proven-offline and never upgraded to live. The receipt prints the limit with the result.</li>
+  </ul>
+  <p class="watcher-restart-receipt-card-note">{{NOTE}}</p>
+  <p class="watcher-restart-receipt-card-status" id="{{PREFIX}}status" role="status">WATCHER RESTART RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="WATCHER RESTART RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FACTS FROM THE DEC 23, 2026 11:34 PM MT CHECK ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,26 @@
+<!-- COMPONENT: tags-js-public-collection-proof-card — Idea #4351 (banked Dec 26, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 26, 2026 22:21 MST; poster (same round, creative surge).
+     Proof card for the Dec 26, 2026 ~22:15 MST tags.js push (commit acb371b): GA4 + Meta Pixel IDs filled in
+     both copies, consent-safe defaults unchanged. This round's own public re-check (Dec 26, 2026, 22:24 UTC):
+     https://www.low-squad-website.com/tags.js still returns the homepage HTML fallback (3,025-line homepage
+     extract, same as the hub) — the IDs are NOT served publicly yet, so collection is NOT live. Deploy lag is
+     printed as a dated state, never upgraded to a live claim. IDs themselves are not printed on this card.
+     Saves/sends/collects nothing; no phone numbers. -->
+<div class="tags-js-public-collection-proof-card" id="{{PREFIX}}box">
+  <img class="tags-js-public-collection-proof-card-poster" src="assets/tags-js-public-collection-proof-poster-2026-12-26.png" alt="LOW SQUAD TAGS.JS PUBLIC COLLECTION PROOF poster" width="1200" height="630" loading="lazy">
+  <p class="tags-js-public-collection-proof-card-title">TAGS.JS — PUBLIC COLLECTION PROOF — DEC 26, 2026</p>
+  <ul class="tags-js-public-collection-proof-card-rows">
+    <li data-line="push" data-state="recorded">THE PUSH — Dec 26, 2026, ~22:15 MST: tags.js was filled with the house GA4 measurement ID and Meta Pixel ID (dataset “LOW SQUAD Website”) in both copies and pushed to origin/main as commit acb371b. The ID values live in the file, not on this card.</li>
+    <li data-line="consent" data-state="standing">CONSENT-SAFE — the loader's defaults stand unchanged: Consent Mode v2 denied-by-default and Meta consent revoked until a visitor grants it. Filling the IDs did not loosen a single default.</li>
+    <li data-line="public" data-state="lagging">PUBLIC DOOR — NOT SERVING YET. This round's re-check, Dec 26, 2026, 22:24 UTC: the public /tags.js URL still returns the homepage HTML fallback instead of the script — the same state recorded at the push. Deploy lag, printed as lag.</li>
+    <li data-line="collection" data-state="not-live">COLLECTION — NOT LIVE. Until the public file serves the script with its IDs, no GA4 or Meta Pixel collection is claimed from this door — not live, not counted, not backdated.</li>
+    <li data-line="rule" data-state="standing">PROOF RULE — STANDING. This card flips only on a dated public fetch that serves /tags.js as the script itself. A push, a repo copy, or a staging copy never counts as the public door serving it.</li>
+  </ul>
+  <p class="tags-js-public-collection-proof-card-note">Proof only: lines counted from this box on this page — never a house-wide total, never a collection claim. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="tags-js-public-collection-proof-card-status" id="{{PREFIX}}status" role="status">TAGS.JS PUBLIC COLLECTION PROOF HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="TAGS.JS PUBLIC COLLECTION PROOF: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 PUSH acb371b RECORDED, PUBLIC DOOR STILL ON HTML FALLBACK AT 22:24 UTC DEC 26, COLLECTION NOT LIVE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

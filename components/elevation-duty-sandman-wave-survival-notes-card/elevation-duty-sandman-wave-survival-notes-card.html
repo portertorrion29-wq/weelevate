@@ -1,0 +1,26 @@
+<!-- COMPONENT: elevation-duty-sandman-wave-survival-notes-card — Idea #4523 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 20:21 MST; poster Idea #4861 (same round, creative surge).
+     Player notes for the Sandman's Nightmare Wave in Elevation Duty v0.6 'Cover Is Life': notes drawn
+     only from the verified v0.6 record (full cover system, crouch and prone, the Sandman's Nightmare
+     Wave — goal record + the Dec 23, 2026 cover-tutorial card built from that same record). Version
+     printed true (v0.6). No tip is claimed that a playtest record did not prove; no January regression
+     pass is claimed. No phone numbers. Saves/sends nothing. -->
+<div class="elevation-duty-sandman-wave-survival-notes-card" id="{{PREFIX}}box">
+  <img class="elevation-duty-sandman-wave-survival-notes-card-poster" src="assets/elevation-duty-sandman-wave-survival-notes-poster-2026-12-27.png" alt="ELEVATION DUTY SANDMAN WAVE SURVIVAL NOTES poster" width="1200" height="630" loading="lazy">
+  <p class="elevation-duty-sandman-wave-survival-notes-card-title">ELEVATION DUTY — SANDMAN WAVE SURVIVAL NOTES (v0.6 'COVER IS LIFE')</p>
+  <ul class="elevation-duty-sandman-wave-survival-notes-card-rows">
+    <li data-note="cover-note" data-state="from-v06-record">COVER NOTE: v0.6 ships a full cover system. Fight from cover in the Sandman's Nightmare Wave — break line of sight before you reload or heal up. (From the verified v0.6 record only.)</li>
+    <li data-note="crouch-note" data-state="from-v06-record">CROUCH NOTE: v0.6 adds crouch alongside the cover system. Crouch to move between cover when the wave pushes. (From the verified v0.6 record only.)</li>
+    <li data-note="prone-note" data-state="from-v06-record">PRONE NOTE: v0.6 adds prone alongside crouch. Drop prone to shrink your profile when cover is thin. (From the verified v0.6 record only.)</li>
+    <li data-note="wave-note" data-state="named-wave-v06">WAVE NOTE: the Sandman's Nightmare Wave is the v0.6 named wave in Elevation Duty, the separate Arizona warzone shooter — public alpha, distinct from Elevation City and Elevation: After Dark.</li>
+    <li data-note="proof-note" data-state="no-unproven-tip-claimed">PROOF NOTE, STATED PLAIN: every note on this card comes from the verified v0.6 record. No tip is printed that a playtest record did not prove, and no January regression pass is claimed on this card.</li>
+  </ul>
+  <p class="elevation-duty-sandman-wave-survival-notes-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="elevation-duty-sandman-wave-survival-notes-card-note">Notes counted from this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Public alpha — fullscreen, Report Bug, version and patch notes ride the games pages. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="elevation-duty-sandman-wave-survival-notes-card-status" id="{{PREFIX}}status" role="status">SANDMAN WAVE SURVIVAL NOTES HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-note]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-note")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="SANDMAN WAVE SURVIVAL NOTES: COVER FIRST, CROUCH TO MOVE, PRONE TO SURVIVE \u2014 FROM THE VERIFIED v0.6 RECORD ONLY, NO UNPROVEN TIP CLAIMED. "+rows.length+" NOTES ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

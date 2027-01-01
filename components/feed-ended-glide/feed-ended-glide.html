@@ -1,0 +1,31 @@
+<!-- COMPONENT: feed-ended-glide — when a house film ends, the river glides on.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 03:34 MST).
+     What: watches ONE named shell ({{SHELL}}) for native <video> elements.
+       When a non-looping video reaches its natural end (the ended event —
+       never a mid-footage cut), the glide marks it data-ended-state="ended",
+       counts it from the DOM, and glides the NEXT card in the shell into
+       view once (smooth scroll, or instant for reduced-motion visitors).
+       Looping videos are counted LOOPING BY DESIGN and never glide — a loop
+       never fires ended. Videos still playing or not yet started are counted
+       and never touched. At the last card there is no next card: the status
+       says END OF THIS SHELL plainly and nothing wraps silently.
+     Honest limits: an iframe platform player's ended state cannot be read
+       from the host page — iframe players are counted and reported as
+       NOT MONITORED. Their own documented end-glides (YouTube/TikTok) stay
+       theirs. Never prints LIVE unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-ended-glide" id="{{PREFIX}}box">
+  <p class="feed-ended-glide-title">{{TITLE}}</p>
+  <p class="feed-ended-glide-note">{{NOTE}}</p>
+  <p class="feed-ended-glide-status" id="{{PREFIX}}status" role="status">FEED ENDED GLIDE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var glided=new WeakSet();
+function cards(){return Array.prototype.slice.call(shell.querySelectorAll("section,article,.feed-card2,div"));}
+function status(extra){var vids=shell.querySelectorAll("video");var ended=shell.querySelectorAll('[data-ended-state="ended"]').length;var loops=0;vids.forEach(function(v){if(v.loop)loops++;});var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED ENDED GLIDE: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" MONITORED IN #"+SHELL+" \u2014 "+ended+" REACHED ITS NATURAL END AND GLIDED THE RIVER ON, "+loops+" LOOPING BY DESIGN (NEVER GLIDE), "+(vids.length-ended-loops)+" NOT ENDED \u2014 NEVER TOUCHED MID-FOOTAGE. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT MONITORED \u2014 THIS GLIDE NEVER CLAIMS OTHERWISE. "+(extra||"A FILM GLIDES ONLY AT ITS TRUE END, ONCE, NEVER A LOOP.")+" NEVER LIVE UNVERIFIED.";}
+function onEnded(e){var v=e.target;if(!v||v.tagName!=="VIDEO")return;if(glided.has(v))return;glided.add(v);v.setAttribute("data-ended-state","ended");var all=Array.prototype.slice.call(shell.querySelectorAll("video"));var idx=all.indexOf(v);var next=all[idx+1];if(next){var target=next.closest("section,article,div")||next;var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;try{target.scrollIntoView({behavior:reduce?"auto":"smooth",block:"center"});}catch(err){try{target.scrollIntoView();}catch(e2){}}status("A HOUSE FILM ENDED AND THE RIVER GLIDED TO THE NEXT CARD. ");}else{status("A HOUSE FILM ENDED AT THE LAST CARD \u2014 END OF THIS SHELL, NOTHING WRAPPED. ");}}
+shell.addEventListener("ended",onEnded,true);status();if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

@@ -1,0 +1,7 @@
+.self-updating-proof-board{border:2px solid #9AFF2B;background:#000;color:#fff;padding:16px;margin:16px 0}
+.self-updating-proof-board-poster{width:100%;height:auto;display:block}
+.self-updating-proof-board-title{color:#9AFF2B;font-weight:800;letter-spacing:.08em}
+.self-updating-proof-board-rows li{margin:8px 0}
+.self-updating-proof-board-rows a{color:#9AFF2B}
+.self-updating-proof-board-note{color:#ddd}
+.self-updating-proof-board-status{color:#9AFF2B}

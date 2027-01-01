@@ -1,0 +1,51 @@
+<!-- COMPONENT: feed-position — river position meter for one named feed shell.
+     Banked Dec 28, 2026 (builder-capability-expansion-2h run, 01:34 MST).
+     What: an IntersectionObserver watches the cards inside ONE named shell;
+     as a card enters view the meter prints CARD X OF Y and the percent
+     through the river, both counted from the cards themselves at move time,
+     and a bar fills to the same percent. BACK TO THE TOP scrolls the first
+     card back into view. No IntersectionObserver prints POSITION
+     UNAVAILABLE and claims nothing.
+     Tokens: {{PREFIX}} unique id prefix · {{TITLE}} · {{NOTE}} · {{SHELL}} shell id.
+     Rules:
+       - POSITION ONLY: it plays, pauses, and repairs nothing.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - TRANSIENT: saves nothing, sends nothing, stores nothing.
+     Styles: .feed-position* rules live in shared style.css (dated section
+     Dec 28, 2026 — feed-position); feed-position.css here is the reference extract. -->
+<div class="feed-position" id="{{PREFIX}}box">
+  <p class="feed-position-title">{{TITLE}}</p>
+  <p class="feed-position-note">{{NOTE}}</p>
+  <div class="feed-position-track"><div class="feed-position-fill" id="{{PREFIX}}fill"></div></div>
+  <p class="feed-position-row"><button type="button" class="feed-position-btn" id="{{PREFIX}}top">BACK TO THE TOP OF THE RIVER</button></p>
+  <p class="feed-position-status" id="{{PREFIX}}status" role="status">POSITION NOT MEASURED YET ON THIS PAGE.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}", SHELL = "{{SHELL}}";
+  var status = document.getElementById(P + "status");
+  var fill = document.getElementById(P + "fill");
+  var btn = document.getElementById(P + "top");
+  var shell = document.getElementById(SHELL);
+  if (!status || !fill) return;
+  if (!shell) { status.textContent = "POSITION UNAVAILABLE: THE NAMED SHELL IS NOT ON THIS PAGE. NOTHING IS CLAIMED."; if (btn) btn.disabled = true; return; }
+  function cards() { return Array.prototype.slice.call(shell.querySelectorAll("[data-feed-card], section, article, .card")); }
+  var cur = -1;
+  function paint() {
+    var n = cards().length;
+    if (!n) { status.textContent = "POSITION UNAVAILABLE: NO CARDS ARE IN THE NAMED SHELL. NOTHING IS CLAIMED."; return; }
+    var i = cur < 0 ? 0 : cur, pct = Math.round(100 * (i + 1) / n);
+    fill.style.width = pct + "%";
+    status.textContent = "CARD " + (i + 1) + " OF " + n + " — " + pct + "% THROUGH THE RIVER, COUNTED FROM THE CARDS ON THIS PAGE. A POSITION IS NOT A VIEW, A PLAY, OR A LIVE.";
+  }
+  if ("IntersectionObserver" in window) {
+    var io = new IntersectionObserver(function (es) {
+      es.forEach(function (en) { if (en.isIntersecting) { var i = cards().indexOf(en.target); if (i >= 0 && i !== cur) { cur = i; paint(); } } });
+    }, { threshold: 0.6 });
+    cards().forEach(function (c) { io.observe(c); });
+    if (window.MutationObserver) new MutationObserver(function () { cards().forEach(function (c) { io.observe(c); }); paint(); }).observe(shell, { childList: true, subtree: true });
+  } else { status.textContent = "POSITION UNAVAILABLE: THIS BROWSER HAS NO INTERSECTION OBSERVER. NOTHING IS CLAIMED."; }
+  if (btn) btn.addEventListener("click", function () { var cs = cards(); if (cs.length) { cur = 0; cs[0].scrollIntoView({ behavior: "smooth", block: "start" }); paint(); } });
+  paint();
+})();
+</script>

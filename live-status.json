@@ -1,0 +1,59 @@
+{
+ "version": "3.6.6",
+ "at": "2027-01-01 11:48:35",
+ "mode": "live",
+ "cycle_seconds": 20,
+ "holder": "youtube",
+ "sticky": null,
+ "platforms": {
+  "rumble": {
+   "state": "unknown",
+   "signals": {
+    "direct": "unknown",
+    "mirror": "cached"
+   }
+  },
+  "youtube": {
+   "state": "live",
+   "strength": "dual",
+   "signals": {
+    "channel_page": "live",
+    "handle_page": "live"
+   }
+  },
+  "kick": {
+   "state": "live",
+   "strength": "single",
+   "signals": {
+    "api_livestream": "unknown",
+    "api_channel": "live"
+   }
+  },
+  "twitch": {
+   "state": "offline",
+   "strength": "dual",
+   "signals": {
+    "decapi": "offline",
+    "page": "unknown",
+    "preview": "unknown",
+    "gql": "offline"
+   }
+  },
+  "instagram": {
+   "state": "offline",
+   "strength": "single",
+   "signals": {
+    "insights": "offline",
+    "archive": "offline"
+   }
+  }
+ },
+ "why": "YOUTUBE holds the stage \u2014 live confirmed by cross-checked signals.",
+ "leg_sources": {
+  "youtube": "legfile",
+  "kick": "legfile",
+  "twitch": "legfile",
+  "rumble": "legfile",
+  "instagram": "legfile"
+ }
+}

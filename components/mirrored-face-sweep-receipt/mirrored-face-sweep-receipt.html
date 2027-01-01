@@ -1,0 +1,24 @@
+<!-- COMPONENT: mirrored-face-sweep-receipt — Idea #4311 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 01:21 MST; poster Idea #4424 (same round, creative surge).
+     Every row carries ONLY that mirror's own dated fetch state: a mirror flips to clean only on
+     its own fetch serving ceo-face-poster-v2. Rows not re-fetched this round keep their last
+     dated state and are NOT flipped by this round. The banned grey-beanie picture is never used.
+     Library instance only (components.html). Saves nothing, sends nothing, never prints LIVE. -->
+<div class="mirrored-face-sweep-receipt" id="{{PREFIX}}box">
+  <img class="mirrored-face-sweep-receipt-poster" src="assets/mirrored-face-sweep-poster-2026-12-27.png" alt="LOW SQUAD MIRRORED-FACE SWEEP RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="mirrored-face-sweep-receipt-title">MIRRORED-FACE SWEEP — RECEIPT, PER-MIRROR FETCHES ONLY</p>
+  <ul class="mirrored-face-sweep-receipt-rows">
+    <li data-line="main-house" data-state="clean-this-round">MAIN HOUSE — CLEAN, VERIFIED THIS ROUND. Fetch Dec 27, 2026 01:21 MST: www.low-squad-website.com answered HTTP 200 and serves the approved ceo-face-poster-v2.jpg; the banned grey-beanie picture is not served. This row flips on this fetch alone.</li>
+    <li data-line="netlify-github-neocities" data-state="clean-carried">NETLIFY / GITHUB PAGES / NEOCITIES — CLEAN AT THEIR OWN DATES. Verified clean Dec 23, 2026 and refreshed + verified Dec 26, 2026. NOT re-fetched this round: their rows stand at those dates and are not flipped, extended, or re-claimed by this round. The per-mirror flip receipt (Idea #4425) builds only from a fresh fetch of each mirror itself.</li>
+    <li data-line="codeberg-statichost" data-state="stale-owed">CODEBERG + STATICHOST — STALE, REFRESH OWED. Both mirrors still served the banned grey-beanie picture on Dec 23, 2026. No fetch this round shows them clean, so no clean claim is printed — the refresh stays owed until a fetch of each mirror itself serves ceo-face-poster-v2.</li>
+    <li data-line="weelevate" data-state="older-build">WEELEVATE.WEB.APP — OLDER BUILD. The Dec 26, 2026 23:34 MST roof fetch found it answering with an older build; its face asset was not separately verified on that fetch, so this row stays open — neither clean nor banned is claimed for it here.</li>
+    <li data-line="dbmg" data-state="no-claim">DBMG DOOR — NO FACE CLAIM. The DBMG builder door is read-only and serves an app shell; a shell fetch cannot show which face asset renders, so this receipt prints no face state for it. No edit attempted.</li>
+  </ul>
+  <p class="mirrored-face-sweep-receipt-note">Per-mirror receipts only: counted from the rows printed in this box on this page — never a house-wide total, never another mirror's claim. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="mirrored-face-sweep-receipt-status" id="{{PREFIX}}status" role="status">MIRRORED-FACE SWEEP RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="MIRRORED-FACE SWEEP: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 MAIN HOUSE CLEAN ON ITS DEC 27 FETCH; CODEBERG + STATICHOST STALE/OWED; NO MIRROR FLIPPED WITHOUT ITS OWN FETCH. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

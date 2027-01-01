@@ -1,0 +1,20 @@
+<!-- COMPONENT: squad-house-follow-up-aging-board — Idea #4313 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 02:01 MST; poster Idea #4443 (same round, creative surge).
+     Aging from the banked record ONLY: Frank Steele / SLC Lions — no reply in 4 days to the Dec 20 follow-up as of Dec 25;
+     Club 24 Rotary — no reply in 4 days to the Dec 19 follow-up as of Dec 24. No new reply is claimed this round.
+     Library instance only (components.html, INTERNAL). Letters drafted only; no-double-send check before any send. Saves/sends nothing. -->
+<div class="squad-house-follow-up-aging-board" id="{{PREFIX}}box">
+  <img class="squad-house-follow-up-aging-board-poster" src="assets/squad-house-follow-up-aging-poster-2026-12-27.png" alt="LOW SQUAD SQUAD HOUSE FOLLOW-UP AGING poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-follow-up-aging-board-title">SQUAD HOUSE — FOLLOW-UP AGING BOARD (INTERNAL)</p>
+  <ul class="squad-house-follow-up-aging-board-rows">
+    <li data-line="frank-steele-slc-lions" data-state="no-reply-banked">FRANK STEELE / SLC LIONS — NO REPLY ON RECORD. Last contact on record: follow-up sent Dec 20, 2026. Banked record (Dec 25): no reply in 4 days to that follow-up. Aging at this round (Dec 27): 7 days since the Dec 20 follow-up, counted from the dates on record only — no new reply is claimed this round. Next follow-up slot: a fresh letter may be DRAFTED only; the no-double-send check runs before any send, and nothing was sent this round.</li>
+    <li data-line="club-24-rotary" data-state="no-reply-banked">CLUB 24 ROTARY — NO REPLY ON RECORD. Last contact on record: follow-up sent Dec 19, 2026. Banked record (Dec 24): no reply in 4 days to that follow-up. Aging at this round (Dec 27): 8 days since the Dec 19 follow-up, counted from the dates on record only — no new reply is claimed this round. Next follow-up slot: a fresh letter may be DRAFTED only; the no-double-send check runs before any send, and nothing was sent this round.</li>
+  </ul>
+  <p class="squad-house-follow-up-aging-board-note">Squad House Residence: $65K plan / $0 raised, stated straight. A thread flips to REPLIED only from its own dated reply record (gated receipt, Idea #4444) — aging alone never flips a row, and no reply, meeting, donation or land is claimed from an unanswered follow-up. Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #SquadHouseResidence #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-follow-up-aging-board-status" id="{{PREFIX}}status" role="status">SQUAD HOUSE FOLLOW-UP AGING HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="SQUAD HOUSE FOLLOW-UP AGING: "+rows.length+" THREADS ON THIS PAGE ("+names.join(" / ")+") \u2014 FRANK STEELE / SLC LIONS 7 DAYS SINCE DEC 20 FOLLOW-UP, CLUB 24 ROTARY 8 DAYS SINCE DEC 19 FOLLOW-UP, NO REPLY ON RECORD FOR EITHER. LETTERS DRAFTED ONLY, NOTHING SENT. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

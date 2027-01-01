@@ -1,0 +1,17 @@
+<!-- COMPONENT: after-dark-playtest-intake-receipt-card - Idea #4951 (banked Dec 28, 2026 00:21 MST - builder-update-20min).
+     Built builder-update-20min Dec 28, 2026 00:41 MST; poster Idea #4962 (same round, creative surge).
+     RECEIPT: counts only the after-dark-playtest-intake-card instances actually on the page it runs on,
+     listed by box id, page total only - never house-wide, never a playtest-pass claim. The intake itself
+     (Idea #4944) claims no pass until a dated record lands; this receipt claims even less: only that an
+     intake instance stands on this page. No phone numbers. Saves nothing, sends nothing, never prints LIVE. -->
+<div class="after-dark-playtest-intake-receipt-card" id="{{PREFIX}}box">
+  <img class="after-dark-playtest-intake-receipt-card-poster" src="assets/after-dark-playtest-intake-receipt-poster-2026-12-28.png" alt="ELEVATION: AFTER DARK PLAYTEST INTAKE RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="after-dark-playtest-intake-receipt-card-title">ELEVATION: AFTER DARK - PLAYTEST INTAKE RECEIPT (INTERNAL)</p>
+  <p class="after-dark-playtest-intake-receipt-card-line">This receipt counts only the After Dark playtest intake instances actually on this page, listed by box id. Total for this page only - never a house-wide total, never a claim that a playtest pass ran, a defect was found, or a fix landed.</p>
+  <ul class="after-dark-playtest-intake-receipt-card-list" id="{{PREFIX}}list"></ul>
+  <p class="after-dark-playtest-intake-receipt-card-note">True numbers as carried: Spotify 334 / DROPS 64 of 200 / 204 channels / FB Group 408 / crew 98. #LOWSQUAD #ElevationAfterDark #AfterDark #TunnelEverything #TunnelVision #FYP</p>
+  <p class="after-dark-playtest-intake-receipt-card-status" id="{{PREFIX}}status" role="status">RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var list=document.getElementById(P+"list");var st=document.getElementById(P+"status");if(!list||!st)return;var ds=document.querySelectorAll(".after-dark-playtest-intake-card");for(var i=0;i<ds.length;i++){var li=document.createElement("li");li.textContent="AFTER DARK INTAKE INSTANCE "+(ds[i].id||"(no id)")+" - COUNTED FROM THIS PAGE.";list.appendChild(li);}st.textContent="AFTER DARK INTAKE INSTANCES ON THIS PAGE: "+ds.length+" - COUNTED FROM THE INSTANCES THEMSELVES. THIS RECEIPT NEVER PRINTS A HOUSE-WIDE TOTAL AND NEVER CLAIMS A PLAYTEST PASS.";})();
+</script>

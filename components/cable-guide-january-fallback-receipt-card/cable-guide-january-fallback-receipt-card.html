@@ -1,0 +1,23 @@
+<!-- COMPONENT: cable-guide-january-fallback-receipt-card — Idea #4465 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 03:41 MST; poster Idea #4485 (same round, creative surge).
+     Fallback receipt for the cable guide's NBA/GMA playlist fallbacks (Dec 26, 2026 repair pass:
+     both live streams off air at source, switched to uploads playlists with honest labels; public
+     flip verified Dec 26 23:01 MST; re-verified on the live tv.html fetch this round).
+     Fallback state counted only from the guide's own dated served record; no schedule claimed
+     beyond what the guide serves. Saves nothing, sends nothing, never prints LIVE unverified. -->
+<div class="cable-guide-january-fallback-receipt-card" id="{{PREFIX}}box">
+  <img class="cable-guide-january-fallback-receipt-card-poster" src="assets/cable-guide-january-fallback-receipt-poster-2026-12-27.png" alt="LOW SQUAD CABLE GUIDE FALLBACK RECEIPTS poster" width="1200" height="630" loading="lazy">
+  <p class="cable-guide-january-fallback-receipt-card-title">CABLE GUIDE — JANUARY NBA / GMA FALLBACK RECEIPTS</p>
+  <ul class="cable-guide-january-fallback-receipt-card-rows">
+    <li data-line="ch9-nba-fallback" data-state="fallback-active-served">CH 9 NBA — FALLBACK ACTIVE (served record). Dec 26, 2026 repair pass: the NBA live stream was off air at the source, so the guide switched CH 9 to the NBA uploads playlist, honestly labeled on the tile ("their newest games, highlights and shows play here until it returns"). Re-verified on the live guide fetch Dec 27, 2026 03:41 MST — the fallback label is what the guide serves today. No live game is claimed while the source stream is down.</li>
+    <li data-line="ch27-gma-fallback" data-state="fallback-active-served">CH 27 GMA NEWS — FALLBACK ACTIVE (served record). Same Dec 26, 2026 repair pass: GMA's live stream was down at the source, so the guide switched CH 27 to the GMA uploads playlist, honestly labeled ("their latest newscasts play here until it's back"). Re-verified on the live guide fetch Dec 27, 2026 03:41 MST. No live newscast is claimed while the source stream is down.</li>
+    <li data-line="receipt-rule" data-state="standing">RECEIPT RULE — a channel prints PLAYING or FALLBACK only from the guide's own dated served record for that fetch. No schedule, showtime, or return date is claimed beyond what the guide serves; when a source live stream returns, the guide's next dated record is what flips the line back.</li>
+  </ul>
+  <p class="cable-guide-january-fallback-receipt-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="cable-guide-january-fallback-receipt-card-status" id="{{PREFIX}}status" role="status">CABLE GUIDE FALLBACK RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="CABLE GUIDE FALLBACK RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 NBA + GMA FALLBACKS ACTIVE PER THE GUIDE'S OWN SERVED RECORD, NO SCHEDULE CLAIMED BEYOND WHAT THE GUIDE SERVES. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

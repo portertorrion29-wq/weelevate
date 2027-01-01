@@ -1,0 +1,26 @@
+<!-- COMPONENT: mirror-settled-recheck-receipt-card — Idea #4270 (banked Dec 26, 2026, builder-update-20min creative surge).
+     Built builder-update-20min Dec 26, 2026 19:21 MST; poster Idea #4285.
+     GATED follow-on to the mirror health re-check receipt (Idea #4258): builds only from a dated pass in
+     which GitHub Pages and StaticHost each return one consistent state across two fetches in the same pass.
+     That pass is this round's: Dec 26, 2026, 19:23-19:25 MST — GitHub Pages 200 + approved
+     ceo-face-poster-v2.jpg on both fetches (CURRENT); StaticHost old build (1,103 lines, ceo-portrait.jpg,
+     no v2 reference) on both fetches (STALE). No other mirror is settled by this card; the #4258 receipt
+     stands exactly as printed for the 18:41 pass. Banned grey-beanie asset never used or reproduced.
+     Saves/sends/collects nothing; no phone numbers; no LIVE claim. -->
+<div class="mirror-settled-recheck-receipt-card" id="{{PREFIX}}box">
+  <img class="mirror-settled-recheck-receipt-card-poster" src="assets/mirror-settled-recheck-receipt-poster-2026-12-26.png" alt="LOW SQUAD MIRROR SETTLED RE-CHECK RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="mirror-settled-recheck-receipt-card-title">MIRROR SETTLED RE-CHECK — RECEIPT — DEC 26, 2026, 19:23–19:25 MST</p>
+  <ul class="mirror-settled-recheck-receipt-card-rows">
+    <li data-line="github" data-state="current">GITHUB PAGES — SETTLED CURRENT. Two fetches in this pass, one state: the /lowsquad-mirror/ door answered 200 and served the approved ceo-face-poster-v2.jpg both times. Current means this pass only — it settles nothing about the next pass.</li>
+    <li data-line="statichost" data-state="stale">STATICHOST — SETTLED STALE. Two fetches in this pass, one state: the old build both times (1,103 lines, 192-page index, ceo-portrait.jpg, no v2 poster reference). Stale is the settled state — a refresh is owed, and no refresh is claimed from this card.</li>
+    <li data-line="scope" data-state="standing">SCOPE — TWO MIRRORS ONLY. Netlify (current, single fetch), Neocities (current this pass after stale at 18:41 — flipped between passes) and Codeberg (fetch rejected 403 this pass; stale on the Dec 23 + 18:41 record) are NOT settled here. Each settles only on its own two-fetch pass.</li>
+    <li data-line="prior" data-state="standing">PRIOR RECEIPT — STANDS. The Dec 26, 2026, 18:41 MST receipt (Idea #4258) stands exactly as printed for its own pass: Netlify current / Neocities stale / Codeberg stale / GitHub Pages unsettled / StaticHost unsettled. This card resolves only the two gated lines, from this pass only. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="mirror-settled-recheck-receipt-card-note">Settled receipt only: counted from the lines printed in this box on this page — never a house-wide total, never a refresh claim ahead of a mirror's own public check. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="mirror-settled-recheck-receipt-card-status" id="{{PREFIX}}status" role="status">MIRROR SETTLED RE-CHECK RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="MIRROR SETTLED RE-CHECK RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: GITHUB PAGES SETTLED CURRENT, STATICHOST SETTLED STALE, TWO MIRRORS ONLY. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

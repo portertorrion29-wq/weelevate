@@ -1,0 +1,31 @@
+<!-- COMPONENT: feed-mute-sync — one sound on in the river, everything else muted.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 05:34 MST).
+     What: watches ONE named shell ({{SHELL}}) for native <video> elements and
+       enforces the house mute-first law (site-wide live-mirror + mute, Dec 23):
+       the river starts MUTED; at most ONE house video in the shell may carry
+       sound at a time. When a video is unmuted (volumechange with
+       muted=false), every OTHER video in the shell is muted at once and each
+       enforced mute is marked data-mute-sync="muted-by-sync" and counted from
+       the DOM. A video the visitor unmutes keeps its sound — the sync never
+       fights the visitor's own tap, it only keeps the rest of the river
+       quiet. Re-sync runs on load and whenever the shell's videos change.
+     Honest limits: an iframe platform player's mute state cannot be read or
+       set from the host page — iframe players are counted and reported as
+       NOT MONITORED; their own chrome owns their sound. Never prints LIVE
+       unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-mute-sync" id="{{PREFIX}}box">
+  <p class="feed-mute-sync-title">{{TITLE}}</p>
+  <p class="feed-mute-sync-note">{{NOTE}}</p>
+  <p class="feed-mute-sync-status" id="{{PREFIX}}status" role="status">FEED MUTE SYNC HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var enforced=0;
+function status(extra){var vids=shell.querySelectorAll("video");var sound=0;vids.forEach(function(v){if(!v.muted)sound++;});var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED MUTE SYNC: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" MONITORED IN #"+SHELL+" \u2014 "+sound+" WITH SOUND ON, "+(vids.length-sound)+" MUTED, "+enforced+" MUTE"+(enforced===1?"":"S")+" ENFORCED BY THIS SYNC SO FAR. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT MONITORED \u2014 THIS SYNC NEVER CLAIMS OTHERWISE. "+(extra||"THE RIVER STARTS MUTED; ONE SOUND ON AT A TIME, YOUR TAP DECIDES WHICH.")+" NEVER LIVE UNVERIFIED.";}
+function sync(source){var vids=Array.prototype.slice.call(shell.querySelectorAll("video"));vids.forEach(function(v){if(v!==source&&!v.muted){v.muted=true;v.setAttribute("data-mute-sync","muted-by-sync");enforced++;}});status();}
+shell.addEventListener("volumechange",function(e){var v=e.target;if(v&&v.tagName==="VIDEO"&&!v.muted){sync(v);}},true);
+status();if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

@@ -1,0 +1,25 @@
+<!-- COMPONENT: academy-january-daily-check-in-door-receipt-card — Idea #4517 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 18:41 MST; poster Idea #4826 (same round, creative surge).
+     Door receipt card for the Academy's January daily check-in door. Door state printed ONLY from the
+     door's own served record — this round's own public fetch (Dec 27, 2026 18:41 MST: hub
+     www.low-squad-website.com HTTP 200). Free peer support, lived experience, never posed as licensed
+     therapy. No check-in is claimed held from a card line; no dated January check-in record is on file,
+     so the January row prints OPEN. No phone numbers. Saves/sends nothing. -->
+<div class="academy-january-daily-check-in-door-receipt-card" id="{{PREFIX}}box">
+  <img class="academy-january-daily-check-in-door-receipt-card-poster" src="assets/academy-january-daily-check-in-door-poster-2026-12-27.png" alt="ACADEMY JANUARY DAILY CHECK-IN DOOR RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="academy-january-daily-check-in-door-receipt-card-title">ACADEMY — JANUARY DAILY CHECK-IN DOOR RECEIPT CARD</p>
+  <ul class="academy-january-daily-check-in-door-receipt-card-rows">
+    <li data-line="door-served" data-state="served-this-round">CHECK-IN DOOR — SERVED THIS ROUND: the house answered HTTP 200 on this round's own public fetch (Dec 27, 2026, 18:41 MST) and the Academy carries the daily check-in door in its recovery lane. No door state is printed beyond that served record.</li>
+    <li data-line="january-check-ins" data-state="open-no-dated-january-check-in-record">JANUARY CHECK-INS — OPEN: no dated January check-in record is on file, so this card counts no January check-in and claims no check-in held from a card line. A check-in counts only when its own dated house record lands.</li>
+    <li data-line="free-peer-support" data-state="standing-wording">FREE PEER SUPPORT — peer support is free and sessions are recordable; peer support is lived experience, never posed as licensed therapy.</li>
+    <li data-line="tunnel-line" data-state="everything-tunnels-home">TUNNEL: every door tunnels home through low-squad-website.com. If a piece does not tunnel home, it does not ship. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="academy-january-daily-check-in-door-receipt-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="academy-january-daily-check-in-door-receipt-card-note">Counted from the rows in this box only. A door line flips only on the door's own dated served record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="academy-january-daily-check-in-door-receipt-card-status" id="{{PREFIX}}status" role="status">DAILY CHECK-IN DOOR RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="DAILY CHECK-IN DOOR RECEIPT: JANUARY ROW OPEN \u2014 NO DATED JANUARY CHECK-IN RECORD ON FILE, NO CHECK-IN CLAIMED FROM A CARD LINE. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

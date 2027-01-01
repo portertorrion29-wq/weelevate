@@ -1,0 +1,25 @@
+<!-- COMPONENT: court-week-dec-29-arrival-checklist-card — Idea #4495 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 12:21 MST; poster Idea #4677 (same round, creative surge).
+     INTERNAL-ONLY arrival checklist for court week Dec 29, 2026. Every line is carried from the
+     house record only: prep check Dec 28 ~7:52 PM MT; court Dec 29, 2026, 1 PM MT, S-35 Judge Blanch;
+     NORA Zoom Dec 29, 2026, 2 PM MT. The case number is OWED and the court-paper photo is OWED —
+     both printed OPEN here, never invented. No pending-case detail is printed anywhere in this card.
+     Library instance on components.html ONLY, following the #4463 post-court intake precedent.
+     No phone numbers. Saves/sends nothing. -->
+<div class="court-week-dec-29-arrival-checklist-card" id="{{PREFIX}}box">
+  <img class="court-week-dec-29-arrival-checklist-card-poster" src="assets/court-week-dec-29-arrival-checklist-poster-2026-12-27.png" alt="COURT-WEEK DEC 29 ARRIVAL CHECKLIST poster" width="1200" height="630" loading="lazy">
+  <p class="court-week-dec-29-arrival-checklist-card-title">COURT-WEEK DEC 29 — ARRIVAL CHECKLIST CARD (INTERNAL)</p>
+  <ul class="court-week-dec-29-arrival-checklist-card-rows">
+    <li data-line="prep-check" data-state="scheduled-dec-28">PREP CHECK — Dec 28, 2026, ~7:52 PM MT: the standing prep check before court day, carried from the house record. Nothing about the case itself is printed here.</li>
+    <li data-line="court" data-state="dec-29-1pm">COURT — Dec 29, 2026, 1:00 PM MT, S-35, Judge Blanch. Arrival line only: date, time and courtroom as the house record carries them; no pending-case detail in any copy.</li>
+    <li data-line="nora-zoom" data-state="dec-29-2pm">NORA ZOOM — Dec 29, 2026, 2:00 PM MT, after court. Zoom stays invite-only; no join link or passcode is printed on this card or anywhere public.</li>
+    <li data-line="case-number" data-state="owed-open">CASE NUMBER — OWED, OPEN: no case number is on file in the house record, and none is invented here. The owed item is the case number itself or a photo of the court paper, ahead of the Dec 28 prep check.</li>
+  </ul>
+  <p class="court-week-dec-29-arrival-checklist-card-note">Counted from the rows in this box only. A row flips only on its own dated house record. Internal only — this card never ships to a public surface. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="court-week-dec-29-arrival-checklist-card-status" id="{{PREFIX}}status" role="status">COURT-WEEK ARRIVAL CHECKLIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="COURT-WEEK ARRIVAL CHECKLIST: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 PREP CHECK DEC 28, COURT DEC 29 1 PM MT, NORA ZOOM DEC 29 2 PM MT; CASE NUMBER OWED AND PRINTED OPEN, NO CASE DETAIL PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

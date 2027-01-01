@@ -1,0 +1,24 @@
+<!-- COMPONENT: feed-january-founder-quote-rotation-card — Idea #4473 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 06:01 MST; poster Idea #4537 (same round, creative surge).
+     Receipt strip for THE FEED's January founder-quote rotation. Banked quotes only, verified on the
+     Boss Quote Board (boss-quotes.html) and the house record: the boss line, the felons line, the
+     regardless line, and the house chant. No dated January rotation record is on file — January has
+     not run — so January rows print OPEN. Each dated card counts only from the morning-note slot's own
+     rotation record; strip count printed true after each fill; nothing invented. Saves nothing, sends nothing. -->
+<div class="feed-january-founder-quote-rotation-card" id="{{PREFIX}}box">
+  <img class="feed-january-founder-quote-rotation-card-poster" src="assets/feed-january-founder-quote-rotation-poster-2026-12-27.png" alt="LOW SQUAD FEED JANUARY FOUNDER QUOTE ROTATION poster" width="1200" height="630" loading="lazy">
+  <p class="feed-january-founder-quote-rotation-card-title">THE FEED — JANUARY FOUNDER QUOTE ROTATION RECEIPTS</p>
+  <ul class="feed-january-founder-quote-rotation-card-rows">
+    <li data-line="banked-pool" data-state="banked">BANKED POOL — banked quotes only, word for word from the Boss Quote Board and the house record: &ldquo;Sometimes you gotta take orders from a boss to be a boss.&rdquo; / &ldquo;Felons live for those that can&rsquo;t live for theirself.&rdquo; / &ldquo;We&rsquo;re going to do it regardless. They can watch us or help us or move.&rdquo; — plus the house chant. Nothing enters this pool that he did not actually say.</li>
+    <li data-line="january-rows" data-state="open">JANUARY ROWS — OPEN. No dated January founder-quote rotation record is on file yet — January has not run. Each January row fills only from its own dated record in the morning-note slot; an open row is a slot, never a quote served, and the strip count prints true only after a fill.</li>
+    <li data-line="rotation-record" data-state="standing">ROTATION RECORD RULE — each dated card is counted only from the morning-note slot&rsquo;s own rotation record for that date. No card is claimed rotated, posted, or seen from a strip line alone.</li>
+    <li data-line="no-invention" data-state="standing">NO INVENTED QUOTES — no paraphrase is printed as a quote, no line is extended, and no new founder line is coined on this strip. A quote that is not banked does not ship.</li>
+  </ul>
+  <p class="feed-january-founder-quote-rotation-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="feed-january-founder-quote-rotation-card-status" id="{{PREFIX}}status" role="status">FEED JANUARY FOUNDER QUOTE ROTATION RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="FEED JANUARY FOUNDER QUOTE ROTATION RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 BANKED QUOTES ONLY, JANUARY ROWS OPEN, EACH DATED CARD COUNTED ONLY FROM THE MORNING-NOTE SLOT'S OWN ROTATION RECORD, NOTHING INVENTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

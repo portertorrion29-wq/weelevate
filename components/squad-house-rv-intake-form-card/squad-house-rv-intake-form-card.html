@@ -1,0 +1,31 @@
+<!-- COMPONENT: squad-house-rv-intake-form-card — Idea #4526 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 21:21 MST; poster Idea #4882 (same round, creative surge).
+     On-device-only intake form card for donated trailer / RV / lot offers for Squad House Residence.
+     Fields stay on the visitor's device: the form has no action, no submit sends anything, and the
+     status line says so plain. Delivery route printed plain: the house Gmail door (the visitor sends
+     their own note from their own mail if they choose). $65K plan / $0 raised stated straight.
+     Position is never printed as land owned; no trailer, RV or lot is claimed held or owned.
+     No phone numbers. Saves nothing to any server, sends nothing. -->
+<div class="squad-house-rv-intake-form-card" id="{{PREFIX}}box">
+  <img class="squad-house-rv-intake-form-card-poster" src="assets/squad-house-rv-intake-poster-2026-12-27.png" alt="SQUAD HOUSE DONATED RV INTAKE poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-rv-intake-form-card-title">SQUAD HOUSE — DONATED RV / TRAILER / LOT INTAKE (ON DEVICE ONLY)</p>
+  <p class="squad-house-rv-intake-form-card-line">Squad House Residence: $65K plan / $0 raised, stated straight. Donated RVs and trailers come first in the plan. A position, an offer, or a listing is never land owned — nothing on this card claims a trailer, RV, or lot is held or owned.</p>
+  <form class="squad-house-rv-intake-form-card-form" id="{{PREFIX}}form">
+    <label>What is offered <input type="text" id="{{PREFIX}}kind" placeholder="RV / trailer / lot / other"></label>
+    <label>General area (city / county only, no exact address) <input type="text" id="{{PREFIX}}area" placeholder="City / county"></label>
+    <label>Condition in one line <input type="text" id="{{PREFIX}}cond" placeholder="Runs / needs work / parked"></label>
+    <label>Your note <textarea id="{{PREFIX}}note" rows="3" placeholder="Anything the house should know"></textarea></label>
+    <button type="button" id="{{PREFIX}}draft">MAKE MY DRAFT NOTE (STAYS ON THIS DEVICE)</button>
+  </form>
+  <p class="squad-house-rv-intake-form-card-route">DELIVERY ROUTE, PRINTED PLAIN: this card sends nothing. If you want the house to see your draft, copy it and send it from your own mail to the house Gmail door on the Squad House page. Nothing is collected here.</p>
+  <textarea class="squad-house-rv-intake-form-card-draft" id="{{PREFIX}}draftbox" rows="4" readonly placeholder="Your draft note will appear here, on this device only."></textarea>
+  <p class="squad-house-rv-intake-form-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="squad-house-rv-intake-form-card-note">True numbers as carried: Squad House $65K plan / $0 raised / Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #SquadHouse #TunnelEverything #TunnelVision #FYP</p>
+  <p class="squad-house-rv-intake-form-card-status" id="{{PREFIX}}status" role="status">INTAKE CARD READY — NOTHING FILLED, NOTHING SENT.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var btn=document.getElementById(P+"draft");var st=document.getElementById(P+"status");var out=document.getElementById(P+"draftbox");if(!btn||!st||!out)return;
+btn.addEventListener("click",function(){var k=(document.getElementById(P+"kind")||{}).value||"";var a=(document.getElementById(P+"area")||{}).value||"";var c=(document.getElementById(P+"cond")||{}).value||"";var n=(document.getElementById(P+"note")||{}).value||"";
+out.value="SQUAD HOUSE DONATED OFFER — Offered: "+k+" | Area: "+a+" | Condition: "+c+" | Note: "+n;
+st.textContent="DRAFT MADE ON THIS DEVICE ONLY — NOTHING SENT, NOTHING SAVED TO ANY SERVER. COPY IT AND SEND IT FROM YOUR OWN MAIL TO THE HOUSE GMAIL DOOR IF YOU CHOOSE.";});})();
+</script>

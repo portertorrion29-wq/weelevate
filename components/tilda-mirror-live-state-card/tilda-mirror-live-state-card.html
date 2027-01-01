@@ -1,0 +1,30 @@
+<!-- COMPONENT: tilda-mirror-live-state-card — Tilda mirror live state card.
+     Banked as Idea #3888 (Work Wave 30-Min, Dec 23, 2026); built builder-update-20min Dec 24, 2026 00:21 MST; poster Idea #3961.
+     Source: Tilda mirror on record live Dec 23, 2026 at https://lowsquad.tilda.ws (under the 42, free; 3 nav labels
+     Russian cosmetic gap on record). This round's public check (browser text fetch, 2026-12-24 07:22 UTC): page
+     resolves, title "LOW SQUAD — The Main Connection", body carries Night Owl 9 PM CT, CEO LOW-KEY, Elevation Pill
+     Recovery, Squad House $65K goal, Spotify 334 and ~400 members. The Tilda page itself prints FB Group 408 —
+     STALE vs the true 410 verified on the hub this round; named here, not hidden. No homepage or Linktree link
+     surfaced in this round's text extract of the Tilda page — printed as NOT SURFACED IN EXTRACT, not as absent
+     from the rendered page. The 3 Russian nav labels are carried from the Dec 23 record only — the text extract
+     did not surface nav labels this round. No content claimed beyond the public check.
+     The card counts only the rows actually in this box (page-local). Saves/sends nothing; no phone numbers; no face image.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="tilda-mirror-live-state-card" id="{{PREFIX}}box">
+  <img class="tilda-mirror-live-state-card-poster" src="assets/tilda-mirror-live-state-poster-2026-12-24.png" alt="TILDA MIRROR LIVE STATE poster" width="1200" height="630" loading="lazy">
+  <p class="tilda-mirror-live-state-card-title">{{TITLE}}</p>
+  <ul class="tilda-mirror-live-state-card-rows">
+    <li data-state="page-resolves">PAGE RESOLVES TRUE: https://lowsquad.tilda.ws answered this round (Dec 24, 2026 00:21 MST check) with the title LOW SQUAD — The Main Connection, Night Owl 9 PM CT, CEO LOW-KEY, Elevation Pill Recovery and the Squad House $65K goal all present in the public text.</li>
+    <li data-state="account-lane">ACCOUNT LANE: live Dec 23, 2026 under the 42 on the free Tilda plan, as banked — no paid tier or card claimed for this door.</li>
+    <li data-state="nav-labels">NAV LABELS: 3 nav labels in Russian are the cosmetic gap on record from Dec 23. This round's text extract did not surface the nav labels, so no label is quoted or claimed fixed here.</li>
+    <li data-state="homepage-link">HOMEPAGE LINK STATE: no link back to low-squad-website.com and no Linktree link surfaced in this round's text extract of the Tilda page — printed as NOT SURFACED IN EXTRACT, a two-way-door gap still owed, not as proven absent from the rendered page.</li>
+    <li data-state="numbers-printed">NUMBERS AS PRINTED ON TILDA: Spotify 334 (true) and ~400 members print on the mirror; its Facebook Group line prints 408 — STALE against the true 410 verified on the hub this round. True-up owed on the Tilda side; the stale print is named, never hidden.</li>
+  </ul>
+  <p class="tilda-mirror-live-state-card-note">{{NOTE}}</p>
+  <p class="tilda-mirror-live-state-card-status" id="{{PREFIX}}status" role="status">TILDA MIRROR STATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="TILDA MIRROR STATE: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, MIRROR CHECKED PUBLIC THIS ROUND. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

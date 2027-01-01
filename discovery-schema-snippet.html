@@ -1,0 +1,62 @@
+<!-- LOW SQUAD — discovery JSON-LD snippet (staged 2026-12-26)
+     WHERE IT GOES: inside the <head> of index.html (homepage), MERGED into the
+     existing application/ld+json @graph block that is already there — do NOT
+     paste a second standalone block. The only change vs. the live block: the
+     Organization "sameAs" list below is the full merged list (existing 13 URLs
+     + Facebook, Twitch, Patreon, Pinterest and Bigo from the house
+     social-links block). Everything else matches the live block. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://www.low-squad-website.com/#website",
+      "name": "LOW SQUAD",
+      "alternateName": "LOW SQUAD — HOME BASE",
+      "url": "https://www.low-squad-website.com/",
+      "publisher": { "@id": "https://www.low-squad-website.com/#organization" },
+      "inLanguage": "en",
+      "potentialAction": {
+        "@type": "SearchAction",
+        "target": {
+          "@type": "EntryPoint",
+          "urlTemplate": "https://www.low-squad-website.com/find.html?q={search_term_string}"
+        },
+        "query-input": "required name=search_term_string"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://www.low-squad-website.com/#organization",
+      "name": "LOW SQUAD",
+      "url": "https://www.low-squad-website.com/",
+      "logo": "https://www.low-squad-website.com/icons/icon-512.png",
+      "slogan": "Watch, react, go live. Together.",
+      "foundingDate": "2023",
+      "description": "LOW SQUAD is a community-first video, reaction and live-streaming platform founded by Torrion Porter (CEO LOW-KEY) — watch, react, go live, together. Home of DBMG (Dope Boy Music Group), the LOW SQUAD Podcast and Elevation Pill Recovery. Nobody gets left behind means NOBODY.",
+      "founder": { "@id": "https://www.low-squad-website.com/ceo.html#person" },
+      "sameAs": [
+        "https://linktr.ee/lowsquad",
+        "https://www.youtube.com/@LOWSQUAD602",
+        "https://www.instagram.com/dequanpee",
+        "https://www.tiktok.com/@dequanpeee",
+        "https://www.facebook.com/61560428769970",
+        "https://www.twitch.tv/lowhancho",
+        "https://kick.com/torrion29",
+        "https://x.com/lowkeylocco29",
+        "https://www.threads.net/@dequanpee",
+        "https://rumble.com/user/Dequanpee",
+        "https://open.spotify.com/show/7u7QqjFqAwVIlSfOm41Xmy",
+        "https://pca.st/stx72yyq",
+        "https://www.patreon.com/c/lowsquad",
+        "https://www.pinterest.com/lowsquadofficial/",
+        "https://www.bigo.tv/user/1016p",
+        "https://www.linkedin.com/in/torrion-porter-a9024a349",
+        "https://myspace.com/lowsquad",
+        "https://www.ted.com/profiles/50177605"
+      ]
+    }
+  ]
+}
+</script>

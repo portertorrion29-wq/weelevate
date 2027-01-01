@@ -1,0 +1,23 @@
+<!-- COMPONENT: squad-house-january-trailer-donation-door-receipt-card — Idea #4486 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 09:41 MST; poster Idea #4616 (same round, creative surge).
+     Receipt card for the Squad House donated-trailer door. Each row filled ONLY from its own dated
+     donation-door record — no dated donation-door record is on file, so the January rows stand OPEN.
+     $65K plan / $0 raised stated straight. Donated RVs/trailers first. No trailer or lot is claimed
+     held or owned here — a claim is a position, never a deed. No phone numbers. Saves/sends nothing. -->
+<div class="squad-house-january-trailer-donation-door-receipt-card" id="{{PREFIX}}box">
+  <img class="squad-house-january-trailer-donation-door-receipt-card-poster" src="assets/squad-house-january-trailer-donation-door-poster-2026-12-27.png" alt="SQUAD HOUSE JANUARY TRAILER-DONATION DOOR RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-january-trailer-donation-door-receipt-card-title">SQUAD HOUSE — JANUARY TRAILER-DONATION DOOR RECEIPT CARD</p>
+  <ul class="squad-house-january-trailer-donation-door-receipt-card-rows">
+    <li data-line="door-served" data-state="served-this-round">DONATION DOOR — SERVED THIS ROUND: the public Squad House page answered HTTP 200 on this round's own fetch (Dec 27, 2026, 09:41 MST) and its served record carries the Squad House plan. No door state is printed beyond that served record.</li>
+    <li data-line="plan-straight" data-state="standing-figures">THE PLAN, STRAIGHT — $65K plan / $0 raised. Donated RVs and trailers come first. Nothing on this card says money moved.</li>
+    <li data-line="january-rows" data-state="open-no-record">JANUARY DONATION ROWS — OPEN: no dated donation-door record is on file, so no donated trailer, RV, or lot is counted here. A row fills only from its own dated record.</li>
+    <li data-line="position-never-deed" data-state="no-claim">POSITION, NEVER A DEED — no trailer or lot is claimed held or owned from a door line alone. A claim is a position, never a deed.</li>
+  </ul>
+  <p class="squad-house-january-trailer-donation-door-receipt-card-note">Counted from the rows in this box only. A donation row flips only on its own dated donation-door record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-january-trailer-donation-door-receipt-card-status" id="{{PREFIX}}status" role="status">TRAILER-DONATION DOOR RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="TRAILER-DONATION DOOR RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 DOOR SERVED FROM ITS OWN DEC 27, 2026 FETCH; $65K PLAN / $0 RAISED STATED STRAIGHT; JANUARY ROWS OPEN, NO TRAILER OR LOT CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

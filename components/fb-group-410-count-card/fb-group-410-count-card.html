@@ -1,0 +1,25 @@
+<!-- COMPONENT: fb-group-410-count-card — Facebook Group member-count card.
+     Banked as Idea #3886 (Work Wave); built builder-update-20min Dec 23, 2026 22:41 MST; poster Idea #3925.
+     Source on record only: the house record for Dec 23, 2026 carries the Facebook Group at 410 members
+     (up from 408 on Dec 15); the Group is "elevation in every way ....", the group's Facebook home, in the
+     daily fresh-post and automatic cross-post rotation with all 8 Facebook Pages. The public hub copy still
+     prints 408 — that stale print is named on the card, never silently swapped, and no live recount is claimed.
+     The card counts only the rows actually in this box (page-local). Saves/sends nothing; no phone numbers; no face image.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="fb-group-410-count-card" id="{{PREFIX}}box">
+  <img class="fb-group-410-count-card-poster" src="assets/fb-group-410-poster-2026-12-23.png" alt="FACEBOOK GROUP 410 MEMBERS poster" width="1200" height="630" loading="lazy">
+  <p class="fb-group-410-count-card-title">{{TITLE}}</p>
+  <ul class="fb-group-410-count-card-rows">
+    <li data-state="count-410">MEMBER COUNT ON RECORD: 410 members, carried in the Dec 23, 2026 house record for the Facebook Group "elevation in every way ...." — up from 408 on Dec 15. Printed true from that record only; no live recount is claimed by this card.</li>
+    <li data-state="hub-stale-408">HUB PRINT STALE, NAMED: the public hub copy fetched this round still prints 408. The 410 figure lives in this staging card until a roof sync carries it to the public door — never silently swapped.</li>
+    <li data-state="rotation">ROTATION ON RECORD: the Group rides the daily fresh-post and automatic cross-post rotation with all 8 Facebook Pages; Cinema Episode 1 and the Lexus video landed on all 8 Pages Dec 23 on record.</li>
+    <li data-state="one-pack">ONE PACK: ~400 members across the house, One Pack, Night Owl Sessions live nightly 9 PM CT. Nobody gets left behind means NOBODY.</li>
+  </ul>
+  <p class="fb-group-410-count-card-note">{{NOTE}}</p>
+  <p class="fb-group-410-count-card-status" id="{{PREFIX}}status" role="status">FB GROUP COUNT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="FB GROUP COUNT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, COUNT 410 FROM THE DEC 23 HOUSE RECORD ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

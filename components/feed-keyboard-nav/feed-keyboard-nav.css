@@ -1,0 +1,8 @@
+/* feed-keyboard-nav — reference extract. Live rules are the
+   .feed-keyboard-nav* section in shared style.css (Dec 27, 2026). */
+.feed-keyboard-nav{border:2px solid #9AFF2B;border-radius:12px;padding:12px;background:#0d0f0e}
+.feed-keyboard-nav-title{font-weight:800;margin:0 0 6px}
+.feed-keyboard-nav-note{color:#ccc;line-height:1.5;margin:6px 0}
+.feed-keyboard-nav-row{margin:8px 0 0}
+.feed-keyboard-nav-btn{background:#9AFF2B;color:#000;border:0;border-radius:8px;padding:8px 14px;font-weight:800;cursor:pointer}
+.feed-keyboard-nav-status{color:#ccc;font-size:.9em;line-height:1.5;margin:10px 0 0}

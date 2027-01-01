@@ -1,0 +1,24 @@
+<!-- COMPONENT: elevation-city-low-sol-playable-first-frame-receipt-card — Idea #4487 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 10:01 MST; poster Idea #4622 (same round, creative surge).
+     Receipt card for Elevation City's Low Sol zone first playable frame. Playable-vs-staged is printed
+     ONLY from the build's own zone record on elevation-city.html: Low Wind is playable first; Low Sol
+     is a STAGED zone (online worlds staged as zones now, shared leaderboards next). No playable
+     first-frame record for Low Sol is on file, so that row stands OPEN and no zone is claimed playable
+     from a receipt line alone. Report Bug door carried. No phone numbers. Saves/sends nothing. -->
+<div class="elevation-city-low-sol-playable-first-frame-receipt-card" id="{{PREFIX}}box">
+  <img class="elevation-city-low-sol-playable-first-frame-receipt-card-poster" src="assets/elevation-city-low-sol-playable-first-frame-poster-2026-12-27.png" alt="ELEVATION CITY LOW SOL PLAYABLE-FIRST-FRAME RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="elevation-city-low-sol-playable-first-frame-receipt-card-title">ELEVATION CITY — LOW SOL PLAYABLE-FIRST-FRAME RECEIPT CARD</p>
+  <ul class="elevation-city-low-sol-playable-first-frame-receipt-card-rows">
+    <li data-line="zone-record" data-state="staged-zone">ZONE RECORD, FROM THE BUILD ITSELF — the Elevation City page's own zone record prints Low Wind playable first, with Crown City and Low Sol carried as zones. Low Sol is a staged zone (online worlds staged as zones now; shared leaderboards next).</li>
+    <li data-line="first-frame" data-state="open-no-record">LOW SOL FIRST PLAYABLE FRAME — OPEN: no dated playable-first-frame record for Low Sol is on file, so no first frame is counted here. A frame counts only from its own dated playtest record.</li>
+    <li data-line="no-claim" data-state="no-playable-claim">NO PLAYABLE CLAIM FROM A RECEIPT LINE — this card never upgrades a staged zone to playable. Playable is printed only when the build's own zone record says so, the way it already does for Low Wind.</li>
+    <li data-line="report-bug" data-state="door-carried">REPORT BUG DOOR — CARRIED: when something breaks in any zone, the house door is Report Bug on the game page; a fix counts only when it is re-playtested.</li>
+  </ul>
+  <p class="elevation-city-low-sol-playable-first-frame-receipt-card-note">Counted from the rows in this box only. A zone row flips only on its own dated zone/playtest record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="elevation-city-low-sol-playable-first-frame-receipt-card-status" id="{{PREFIX}}status" role="status">LOW SOL FIRST-FRAME RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="LOW SOL FIRST-FRAME RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 ZONE RECORD FROM THE BUILD ITSELF: LOW WIND PLAYABLE FIRST, LOW SOL STAGED; FIRST-FRAME ROW OPEN, NO ZONE CLAIMED PLAYABLE FROM THIS CARD. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

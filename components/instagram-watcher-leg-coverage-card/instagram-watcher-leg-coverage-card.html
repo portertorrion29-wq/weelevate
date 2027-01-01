@@ -1,0 +1,27 @@
+<!-- COMPONENT: instagram-watcher-leg-coverage-card — Idea #4300 (banked Dec 26, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 26, 2026 20:21 MST; poster Idea #4303.
+     Coverage stated exactly from the Dec 26, 2026 record: the Instagram watcher leg was applied live,
+     probes @dequanpee about every 240 seconds and correctly read not-live; live-status.json carries
+     platforms.instagram as offline; the stage stayed on Kick untouched. @lowsquadentertainment is NOT
+     linked in the connector and is NOT covered — coverage is never widened by assumption. The public
+     Instagram Live surface (commit 3a5353e) is a full-size takeover card with the approved real photo and
+     a tap into the live — never a fake player — and Instagram takes the stage only when it is the ONLY
+     confirmed live. No Instagram stream key was retrieved, held or used.
+     Saves/sends/collects nothing; no phone numbers; no LIVE claim for Instagram. -->
+<div class="instagram-watcher-leg-coverage-card" id="{{PREFIX}}box">
+  <img class="instagram-watcher-leg-coverage-card-poster" src="assets/instagram-watcher-leg-coverage-poster-2026-12-26.png" alt="LOW SQUAD INSTAGRAM WATCHER LEG COVERAGE poster" width="1200" height="630" loading="lazy">
+  <p class="instagram-watcher-leg-coverage-card-title">INSTAGRAM WATCHER LEG — COVERAGE — DEC 26, 2026</p>
+  <ul class="instagram-watcher-leg-coverage-card-rows">
+    <li data-line="covered" data-state="covered">COVERED — @DEQUANPEE ONLY. The watcher leg (leg-instagram) was applied live Dec 26, 2026 and probes @dequanpee about every 240 seconds. Its Dec 26 read was not-live, and live-status.json carries platforms.instagram as OFFLINE — no LIVE is claimed for Instagram from this card.</li>
+    <li data-line="notcovered" data-state="not-covered">NOT COVERED — @LOWSQUADENTERTAINMENT. That account is not linked in the connector, so the leg does not probe it and this card does not cover it. It joins coverage only when it is actually linked — never by assumption, never by name similarity.</li>
+    <li data-line="surface" data-state="standing">PUBLIC SURFACE — TAP DOOR, NEVER A FAKE PLAYER. live.html, index.html and embed-live.html carry the full-size LIVE ON INSTAGRAM takeover card (approved real photo, tap into the live) from commit 3a5353e; Instagram takes the stage only when it is the ONLY confirmed live. The Dec 26 stage stayed on Kick, untouched by the leg.</li>
+    <li data-line="key" data-state="standing">NO STREAM KEY. No Instagram stream key was retrieved, held or used for this wiring — detection runs on the connector's live-video signals for @dequanpee only, with the Live Archive as an end veto. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="instagram-watcher-leg-coverage-card-note">Coverage card only: counted from the lines printed in this box on this page — never a house-wide total, never a viewer or live claim. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="instagram-watcher-leg-coverage-card-status" id="{{PREFIX}}status" role="status">INSTAGRAM WATCHER LEG COVERAGE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="INSTAGRAM WATCHER LEG COVERAGE: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: @DEQUANPEE COVERED (PROBED ~240S, READS OFFLINE), @LOWSQUADENTERTAINMENT NOT COVERED, NO STREAM KEY HELD. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

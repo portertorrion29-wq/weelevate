@@ -1,0 +1,26 @@
+<!-- COMPONENT: elevation-city-low-wind-january-rain-route-test-card — Idea #4498 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 13:01 MST; poster Idea #4694 (same round, creative surge).
+     Staging test card for a January rain-route drive in playable Low Wind (Elevation City, Street Story
+     campaign — Low Wind playable first, ahead of Low Lake City, Crown City and Low Sol, per the game page).
+     HONEST STATE: no dated rain-route playtest record is on file in the house record, so route, input
+     sequence and pass/fail are all printed OPEN here — never invented. No route is claimed shipped,
+     passed or playable-in-rain from a card line. A pass counts only from its own dated playtest record.
+     No phone numbers. Saves/sends nothing. -->
+<div class="elevation-city-low-wind-january-rain-route-test-card" id="{{PREFIX}}box">
+  <img class="elevation-city-low-wind-january-rain-route-test-card-poster" src="assets/elevation-city-low-wind-january-rain-route-test-poster-2026-12-27.png" alt="ELEVATION CITY LOW WIND JANUARY RAIN-ROUTE TEST poster" width="1200" height="630" loading="lazy">
+  <p class="elevation-city-low-wind-january-rain-route-test-card-title">ELEVATION CITY — LOW WIND JANUARY RAIN-ROUTE TEST CARD</p>
+  <ul class="elevation-city-low-wind-january-rain-route-test-card-rows">
+    <li data-line="world" data-state="playable-first">LOW WIND — PLAYABLE FIRST: Low Wind is the playable-first world of the Elevation City Street Story campaign, ahead of Low Lake City, Crown City and Low Sol, as printed on the game page. That is the campaign state, not a play count.</li>
+    <li data-line="route" data-state="open-no-record">RAIN ROUTE — OPEN: no dated rain-route playtest record is on file, so no route is printed here. The route line fills only from its own dated playtest record.</li>
+    <li data-line="inputs" data-state="open-no-record">INPUT SEQUENCE — OPEN: no input sequence is printed without the dated playtest record that ran it. Nothing is staged as tested that was not driven.</li>
+    <li data-line="pass-fail" data-state="open-no-record">PASS / FAIL — OPEN: no pass and no fail is claimed. A rain-route pass counts only when a dated in-house playtest record says so, and a fix counts only when it is re-playtested.</li>
+    <li data-line="shipped" data-state="not-claimed">NOT CLAIMED SHIPPED: this card claims no rain route shipped, no rain handling tuned and no January weather feature live. The game itself stays public alpha, playable first in Low Wind, exactly as the house record carries it.</li>
+  </ul>
+  <p class="elevation-city-low-wind-january-rain-route-test-card-note">Counted from the rows in this box only. A row flips only on its own dated playtest record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #ElevationCity #TunnelEverything #TunnelVision</p>
+  <p class="elevation-city-low-wind-january-rain-route-test-card-status" id="{{PREFIX}}status" role="status">RAIN-ROUTE TEST CARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="RAIN-ROUTE TEST: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 LOW WIND PLAYABLE FIRST; ROUTE, INPUTS AND PASS/FAIL OPEN, NO DATED PLAYTEST RECORD ON FILE, NO ROUTE CLAIMED SHIPPED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

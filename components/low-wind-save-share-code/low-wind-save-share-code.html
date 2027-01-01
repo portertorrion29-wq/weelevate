@@ -1,0 +1,30 @@
+<!-- COMPONENT: low-wind-save-share-code — Idea #4036 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 04:01 MST; poster Idea #4057.
+     Works ONLY on the player's own on-device Low Wind session record
+     (localStorage key lowsquad-low-wind-session-note-v1 — the same record the
+     Low Wind session note on elevation-city.html saves: zones / broke / retest).
+     EXPORT turns that record, on this device only, into a copyable code.
+     IMPORT accepts a code the player pastes, validates its shape, and writes it
+     back to that same key on this device only. Nothing is uploaded, no account,
+     no server, and no leaderboard is claimed — shared leaderboards stay 'next'. -->
+<div class="low-wind-save-share-code" id="{{PREFIX}}box">
+  <img class="low-wind-save-share-code-poster" src="assets/low-wind-save-share-poster-2026-12-24.png" alt="LOW WIND SAVE-SHARE CODE poster" width="1200" height="630" loading="lazy">
+  <p class="low-wind-save-share-code-title">LOW WIND — SAVE-SHARE CODE</p>
+  <p>Low Wind is playable first in the Elevation City Street Story campaign. Your progress note lives on <b>your own device only</b>. Export it as a code, carry the code yourself, and import it on your own device — nothing is uploaded, no account is needed, and no leaderboard is claimed from a code. Shared leaderboards stay <b>next</b>, as printed on the game page.</p>
+  <p><button type="button" id="{{PREFIX}}export">EXPORT MY CODE</button> <button type="button" id="{{PREFIX}}copy">COPY CODE</button> <button type="button" id="{{PREFIX}}import">IMPORT CODE</button> <button type="button" id="{{PREFIX}}clear">CLEAR CODE BOX</button></p>
+  <p><label for="{{PREFIX}}code">YOUR SAVE-SHARE CODE</label><br>
+  <textarea id="{{PREFIX}}code" rows="4" cols="60" placeholder="Export writes your code here. Paste a code here, then IMPORT CODE."></textarea></p>
+  <p class="low-wind-save-share-code-note">On-device only: export reads this device's record, import writes this device's record, and the code itself is the only thing that moves — carried by you. #LOWSQUAD #ElevationCity #LowWind #TunnelEverything #TunnelVision</p>
+  <p class="low-wind-save-share-code-status" id="{{PREFIX}}status" role="status">SAVE-SHARE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var KEY="lowsquad-low-wind-session-note-v1";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");var ta=document.getElementById(P+"code");if(!box||!st||!ta)return;
+function say(m){st.textContent=m;}
+function enc(o){return "LOWSQUAD-LOWWIND-1."+btoa(unescape(encodeURIComponent(JSON.stringify(o))));}
+function dec(s){s=String(s||"").trim();if(s.indexOf("LOWSQUAD-LOWWIND-1.")!==0)return null;try{var o=JSON.parse(decodeURIComponent(escape(atob(s.slice(18)))));if(!o||typeof o!=="object")return null;return {zones:String(o.zones||""),broke:String(o.broke||""),retest:String(o.retest||"")};}catch(e){return null;}}
+document.getElementById(P+"export").addEventListener("click",function(){var raw=null;try{raw=localStorage.getItem(KEY);}catch(e){}if(!raw){ta.value="";say("EXPORT: NO LOW WIND RECORD ON THIS DEVICE YET — PLAY LOW WIND AND SAVE A SESSION NOTE FIRST. NOTHING UPLOADED.");return;}var o=null;try{o=JSON.parse(raw);}catch(e){}if(!o||typeof o!=="object"){say("EXPORT: THE RECORD ON THIS DEVICE IS NOT A VALID LOW WIND NOTE. NOTHING UPLOADED.");return;}ta.value=enc(o);say("EXPORT: CODE WRITTEN FROM THIS DEVICE'S RECORD ONLY. COPY IT AND CARRY IT YOURSELF — NOTHING WAS UPLOADED, NO LEADERBOARD CLAIMED.");});
+document.getElementById(P+"copy").addEventListener("click",function(){if(!ta.value.trim()){say("COPY: THE CODE BOX IS EMPTY — EXPORT FIRST.");return;}var done=function(){say("COPY: CODE COPIED BY YOUR OWN CLIPBOARD. IT MOVES ONLY WHERE YOU CARRY IT.");};if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(ta.value).then(done,function(){ta.select();say("COPY: CODE SELECTED — COPY IT WITH YOUR OWN KEYS.");});}else{ta.select();say("COPY: CODE SELECTED — COPY IT WITH YOUR OWN KEYS.");}});
+document.getElementById(P+"import").addEventListener("click",function(){var o=dec(ta.value);if(!o){say("IMPORT: THAT IS NOT A VALID LOW WIND SAVE-SHARE CODE — NOTHING WAS WRITTEN.");return;}try{localStorage.setItem(KEY,JSON.stringify(o));}catch(e){say("IMPORT: THIS DEVICE REFUSED THE WRITE — NOTHING WAS WRITTEN.");return;}say("IMPORT: CODE WRITTEN TO THIS DEVICE ONLY. REOPEN THE LOW WIND SESSION NOTE TO SEE IT. NOTHING UPLOADED, NO LEADERBOARD CLAIMED.");});
+document.getElementById(P+"clear").addEventListener("click",function(){ta.value="";say("CLEAR: CODE BOX EMPTIED. YOUR SAVED LOW WIND RECORD ON THIS DEVICE WAS NOT TOUCHED.");});
+say("SAVE-SHARE READY ON THIS PAGE: EXPORT AND IMPORT WORK ONLY ON THIS DEVICE'S OWN LOW WIND RECORD ("+KEY+"). NOTHING UPLOADED, NO ACCOUNT, NO LEADERBOARD CLAIMED.");})();
+</script>

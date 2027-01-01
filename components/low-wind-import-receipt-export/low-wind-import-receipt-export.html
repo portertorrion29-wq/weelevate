@@ -1,0 +1,37 @@
+<!-- COMPONENT: low-wind-import-receipt-export — Idea #4084 (banked Dec 24, 2026, work-wave-30min 04:50 MST).
+     Built builder-update-20min Dec 24, 2026 05:21 MST; poster Idea #4090.
+     Follow-on export for the Low Wind save-share import receipt (Idea #4058):
+     after the receipt counts a code's fields, this box lets the visitor copy that
+     plain-text receipt — fields filled/empty exactly as counted, source named
+     (code pasted or this device's record) — with their own clipboard only.
+     COPIED prints only after the clipboard write resolves. The export never
+     becomes a play, share, or house count. Saves/sends nothing; never prints LIVE. -->
+<div class="low-wind-import-receipt-export" id="{{PREFIX}}box">
+  <img class="low-wind-import-receipt-export-poster" src="assets/low-wind-import-receipt-export-poster-2026-12-24.png" alt="LOW WIND IMPORT RECEIPT EXPORT poster" width="1200" height="630" loading="lazy">
+  <p class="low-wind-import-receipt-export-title">LOW WIND — IMPORT RECEIPT EXPORT</p>
+  <p>Count a Low Wind save-share code here — <b>zones</b>, <b>broke</b> and <b>retest</b>, filled or empty exactly as the code itself carried them — then copy that plain-text receipt out with <b>your own clipboard</b>. The source is named on the receipt: code pasted on this page, or this device's record. An export is never a play count, never a share count, and never a house count.</p>
+  <p><button type="button" id="{{PREFIX}}countcode">COUNT FROM CODE</button> <button type="button" id="{{PREFIX}}countdevice">COUNT FROM THIS DEVICE</button> <button type="button" id="{{PREFIX}}copy">COPY RECEIPT</button> <button type="button" id="{{PREFIX}}clear">CLEAR</button></p>
+  <p><label for="{{PREFIX}}code">A LOW WIND SAVE-SHARE CODE TO COUNT</label><br>
+  <textarea id="{{PREFIX}}code" rows="4" cols="60" placeholder="Paste a LOWSQUAD-LOWWIND-1. code here, then COUNT FROM CODE. Counting never imports it."></textarea></p>
+  <p><label for="{{PREFIX}}receipt">THE PLAIN-TEXT RECEIPT — FILLED IN ONLY BY A COUNT ON THIS PAGE</label><br>
+  <textarea id="{{PREFIX}}receipt" rows="6" cols="60" readonly placeholder="No receipt yet — run a count first, then COPY RECEIPT."></textarea></p>
+  <ul class="low-wind-import-receipt-export-rows">
+    <li data-field="zones">ZONES — printed on the receipt filled or empty, exactly as counted.</li>
+    <li data-field="broke">BROKE — printed on the receipt filled or empty, exactly as counted.</li>
+    <li data-field="retest">RETEST — printed on the receipt filled or empty, exactly as counted.</li>
+    <li data-field="rule">EXPORT RULE — STANDING. COPIED prints only after your own clipboard write resolves. A copied receipt never becomes a play, share, or house count, and no leaderboard is claimed — shared leaderboards stay <b>next</b>. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="low-wind-import-receipt-export-note">On-device only: the count and the copy both happen on this page — nothing is uploaded or sent. #LOWSQUAD #ElevationCity #LowWind #TunnelEverything #TunnelVision</p>
+  <p class="low-wind-import-receipt-export-status" id="{{PREFIX}}status" role="status">RECEIPT EXPORT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var KEY="lowsquad-low-wind-session-note-v1";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");var ta=document.getElementById(P+"code");var rc=document.getElementById(P+"receipt");if(!box||!st||!ta||!rc)return;
+function say(m){st.textContent=m;}
+function dec(s){s=String(s||"").trim();if(s.indexOf("LOWSQUAD-LOWWIND-1.")!==0)return null;try{var o=JSON.parse(decodeURIComponent(escape(atob(s.slice(18)))));if(!o||typeof o!=="object")return null;return {zones:String(o.zones||""),broke:String(o.broke||""),retest:String(o.retest||"")};}catch(e){return null;}}
+function report(src,o){var f=["zones","broke","retest"];var filled=f.filter(function(k){return o[k].trim();});var empty=f.filter(function(k){return !o[k].trim();});var lines=["LOW SQUAD — LOW WIND SAVE-SHARE IMPORT RECEIPT","SOURCE: "+src];f.forEach(function(k){lines.push(k.toUpperCase()+": "+(o[k].trim()?o[k]:"(empty)"));});lines.push("COUNT: "+filled.length+" OF 3 FIELDS FILLED ("+(filled.join(" / ")||"none")+") — "+empty.length+" EMPTY ("+(empty.join(" / ")||"none")+").");lines.push("COUNTED FROM THE CODE ITSELF ONLY. NOTHING WRITTEN, NOTHING UPLOADED, NO PLAY / SHARE / HOUSE COUNT CLAIMED, NO LEADERBOARD CLAIMED.");rc.value=lines.join("\n");say("RECEIPT READY ("+src+"): "+filled.length+" OF 3 FIELDS FILLED. COPY IT WITH COPY RECEIPT — YOUR OWN CLIPBOARD ONLY.");}
+document.getElementById(P+"countcode").addEventListener("click",function(){var o=dec(ta.value);if(!o){rc.value="";say("COUNT FROM CODE: THAT IS NOT A VALID LOW WIND SAVE-SHARE CODE — NO RECEIPT WRITTEN, NOTHING COUNTED.");return;}report("CODE PASTED ON THIS PAGE",o);});
+document.getElementById(P+"countdevice").addEventListener("click",function(){var raw=null;try{raw=localStorage.getItem(KEY);}catch(e){}if(!raw){rc.value="";say("COUNT FROM THIS DEVICE: NO LOW WIND RECORD ON THIS DEVICE YET — IMPORT A CODE WITH THE SAVE-SHARE CARD FIRST. NO RECEIPT WRITTEN.");return;}var o=null;try{o=JSON.parse(raw);}catch(e){}if(!o||typeof o!=="object"){rc.value="";say("COUNT FROM THIS DEVICE: THE RECORD ON THIS DEVICE IS NOT A VALID LOW WIND NOTE. NO RECEIPT WRITTEN.");return;}report("THIS DEVICE'S RECORD",{zones:String(o.zones||""),broke:String(o.broke||""),retest:String(o.retest||"")});});
+document.getElementById(P+"copy").addEventListener("click",function(){if(!rc.value){say("COPY RECEIPT: NO RECEIPT TO COPY YET — RUN A COUNT FIRST.");return;}if(!navigator.clipboard||!navigator.clipboard.writeText){say("COPY RECEIPT: THIS BROWSER GIVES NO CLIPBOARD WRITE HERE — THE RECEIPT STAYS IN ITS BOX, NOTHING SENT.");return;}navigator.clipboard.writeText(rc.value).then(function(){say("COPIED: THE RECEIPT IS ON YOUR CLIPBOARD. THE EXPORT IS NOT A PLAY, SHARE, OR HOUSE COUNT.");},function(){say("COPY FAILED ON THIS BROWSER — THE RECEIPT STAYS IN ITS BOX, NOTHING SENT.");});});
+document.getElementById(P+"clear").addEventListener("click",function(){ta.value="";rc.value="";say("CLEAR: CODE BOX AND RECEIPT BOX EMPTIED. YOUR SAVED LOW WIND RECORD ON THIS DEVICE WAS NOT TOUCHED.");});
+say("RECEIPT EXPORT READY ON THIS PAGE: COUNT A CODE, THEN COPY THE PLAIN-TEXT RECEIPT WITH YOUR OWN CLIPBOARD. COPIED PRINTS ONLY AFTER THE WRITE RESOLVES.");})();
+</script>

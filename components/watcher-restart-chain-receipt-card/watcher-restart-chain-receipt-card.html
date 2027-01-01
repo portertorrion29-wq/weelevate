@@ -1,0 +1,30 @@
+<!-- COMPONENT: watcher-restart-chain-receipt-card — internal-only receipt card.
+     Banked as Idea #3984 (work-wave-30min Dec 24, 2026 01:20 MST). Built builder-update-20min Dec 24, 2026 01:21 MST; poster Idea #3988.
+     Source: ONLY the Dec 24, 2026 01:00-01:09 MST watcher record in today's daily memory. 01:00: auto-stage-all.py
+     main process DEAD at check (only platform_leg/video/surface watcher children alive, log fresh to 08:01:19 UTC);
+     restarted via nohup, verified alive PID 39996. 01:01: guard pack VERDICT RESTARTED — watcher dead, restarted
+     PID 40032 plus 17 roster watchers; stage platform null. 01:05: guard-pack run terminated by SIGTERM after ~162s,
+     no stdout/stderr, no VERDICT line — no verdict could be read from that run; watcher not touched by hand.
+     01:09: guard pack VERDICT RESTARTED — no running watcher process, restarted PID 2193 plus full roster; stage
+     platform null/none. 01:21 builder round: auto-stage-state/live-status read idle at 08:21 UTC, PID 2193 alive.
+     INTERNAL receipt: staging instances only, never pushed to the live domain as a public claim. Counts only the
+     rows in this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="watcher-restart-chain-receipt-card" id="{{PREFIX}}box">
+  <img class="watcher-restart-chain-receipt-card-poster" src="assets/watcher-restart-chain-receipt-poster-2026-12-24.png" alt="WATCHER RESTART CHAIN RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="watcher-restart-chain-receipt-card-title">{{TITLE}}</p>
+  <ul class="watcher-restart-chain-receipt-card-rows">
+    <li data-state="chain-0100-dead-restart-39996">01:00 MST DEC 24, 2026 — auto-stage-all.py main process was DEAD at check (only its platform_leg / video / surface watcher children alive, log fresh to 08:01:19 UTC). Restarted via nohup and verified alive as PID 39996.</li>
+    <li data-state="chain-0101-verdict-restarted-40032">01:01 MST — GUARD PACK VERDICT: RESTARTED. Dog 1 found the watcher process dead; pack restarted it as PID 40032 plus 17 roster watchers. Stage platform in auto-stage-state.json: null (none live — no LIVE claimed).</li>
+    <li data-state="chain-0105-sigterm-no-verdict">01:05 MST — a guard-pack run was terminated by SIGTERM after ~162s with no stdout/stderr and no VERDICT line, so no HEALTHY/RESTARTED verdict could be read from that run and no dog/WARN reason was available. The watcher was not touched by hand per pack rules.</li>
+    <li data-state="chain-0109-verdict-restarted-2193">01:09 MST — GUARD PACK VERDICT: RESTARTED. No running watcher process; pack restarted the watcher as PID 2193 plus the full roster. Stage platform null/none at that read.</li>
+    <li data-state="chain-0121-alive-idle">01:21 MST BUILDER ROUND: PID 2193 verified alive, live-status idle at 08:21 UTC — YouTube/Kick/Twitch offline, Rumble unknown, nobody live. That is the last verified-alive check this card may cite; no watcher health is claimed beyond it.</li>
+  </ul>
+  <p class="watcher-restart-chain-receipt-card-note">{{NOTE}}</p>
+  <p class="watcher-restart-chain-receipt-card-status" id="{{PREFIX}}status" role="status">WATCHER RESTART CHAIN RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="WATCHER RESTART CHAIN RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 24 01:00-01:21 MST RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

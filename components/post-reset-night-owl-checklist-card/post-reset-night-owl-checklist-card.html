@@ -1,0 +1,26 @@
+<!-- COMPONENT: post-reset-night-owl-checklist-card — Idea #4259 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 26, 2026 19:01 MST; poster Idea #4276.
+     Dated checklist for the first Night Owl after the Dec 26 reset (~6:02 PM MT, house record).
+     Each step is marked done-or-gap ONLY from tonight's own record as it stood at build time:
+     the 9 PM CT session had not happened yet, so no LIVE is printed and the session step is a gap
+     that fills only from that night's confirmed record. Stage state is read from the watcher record
+     served to the house (18:57 MST: platform kick, watcher pid 30630 after guard-pack restart).
+     Saves/sends/collects nothing; no phone numbers; no LIVE claim. -->
+<div class="post-reset-night-owl-checklist-card" id="{{PREFIX}}box">
+  <img class="post-reset-night-owl-checklist-card-poster" src="assets/post-reset-night-owl-checklist-poster-2026-12-26.png" alt="LOW SQUAD POST-RESET FIRST NIGHT OWL CHECKLIST poster" width="1200" height="630" loading="lazy">
+  <p class="post-reset-night-owl-checklist-card-title">POST-RESET FIRST NIGHT OWL — CHECKLIST — DEC 26, 2026</p>
+  <ul class="post-reset-night-owl-checklist-card-rows">
+    <li data-line="reset" data-state="done">RESET — DONE. The allowance reset landed Dec 26, 2026, ~6:02 PM MT on the house record; tonight is the first Night Owl since the pause. Skipped runs are not made up — tonight starts clean.</li>
+    <li data-line="stage" data-state="done">STAGE STATE — READ. The watcher record at 18:57 MST, Dec 26, 2026 reads platform KICK (guard pack restarted the watcher onto current code, pid 30630). That is the stage state as served — it changes only when a new watcher record replaces it.</li>
+    <li data-line="bigfour" data-state="done">BIG FOUR DOORS — STANDING. Rumble, YouTube, Twitch and Kick each carry their own door on the house stage pages, grouped as the Big Four. A door standing is not a live claimed — no platform is printed LIVE from this card.</li>
+    <li data-line="intro" data-state="done">INTRO SLATE — STANDING. When no live is confirmed, the stage carries the house intro slate, never a LIVE label. The slate is the honest offline state until a live is confirmed on its own record.</li>
+    <li data-line="session" data-state="gap">TONIGHT'S SESSION — GAP, NOT YET DUE. Night Owl Sessions run nightly at 9 PM CT; at this card's build time (Dec 26, 2026, 19:01 MST) tonight's session had not happened yet. This line fills only from tonight's own confirmed record — never ahead of it. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="post-reset-night-owl-checklist-card-note">Checklist only: counted from the lines printed in this box on this page — never a house-wide total, never a LIVE, session-held or attendance claim ahead of its record. True numbers as carried: Spotify 334 / DROPS 64 of 200. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="post-reset-night-owl-checklist-card-status" id="{{PREFIX}}status" role="status">POST-RESET NIGHT OWL CHECKLIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="POST-RESET NIGHT OWL CHECKLIST: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: RESET DONE, STAGE READ KICK (18:57 MST), SESSION GAP NOT YET DUE, NO LIVE CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

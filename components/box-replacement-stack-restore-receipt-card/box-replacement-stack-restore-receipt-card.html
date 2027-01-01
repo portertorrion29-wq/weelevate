@@ -1,0 +1,25 @@
+<!-- COMPONENT: box-replacement-stack-restore-receipt-card — Idea #4325 (banked Dec 26, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 26, 2026 21:41 MST; poster Idea #4339.
+     Receipt for the Dec 26, 2026 box replacement (wipe #10) and the lowsquad-restore.sh
+     recovery, each line from the memory-fix record (~/workspace/rtmp-server/memory-fix-2026-12-26.md)
+     only: 5 units installed, all four services active within ~30s, ports verified at 21:12 MST,
+     stage stayed Kick. Guard-pack completion on the new box was PARTIAL in that record — printed
+     as partial, never upgraded by assumption. Saves/sends/collects nothing; no phone numbers. -->
+<div class="box-replacement-stack-restore-receipt-card" id="{{PREFIX}}box">
+  <img class="box-replacement-stack-restore-receipt-card-poster" src="assets/box-replacement-stack-restore-receipt-poster-2026-12-26.png" alt="LOW SQUAD BOX REPLACEMENT STACK RESTORE RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="box-replacement-stack-restore-receipt-card-title">BOX REPLACEMENT — STACK RESTORE RECEIPT — DEC 26, 2026</p>
+  <ul class="box-replacement-stack-restore-receipt-card-rows">
+    <li data-line="wipe10" data-state="replaced">~21:06–21:09 MST — BOX REPLACED (WIPE #10). Between 04:06 and ~04:09 UTC the VM was replaced: the cell leader changed, all four house service units were gone, and the fleet relaunched from house infrastructure. The stage file still read Kick through the replacement. Whether the platform replaced the cell under memory pressure or the box tipped is not observable from inside — this line claims the replacement only, not its cause.</li>
+    <li data-line="restore2110" data-state="restored">~21:10 MST — RESTORE RAN. The proven one-run recovery (lowsquad-restore.sh) installed 5 units, and all four services were active within about 30 seconds. Restore claimed only where the record verifies it.</li>
+    <li data-line="ports2112" data-state="verified">21:12 MST — PORTS VERIFIED. 1935 / 1936 / 8080 / 8888 / 5678 listening; Owncast HTTP 200, n8n HTTP 200, MediaMTX HLS answering; broadcast ffmpeg back at 119–139 MB; main watcher pid 1962 alive and stamping fresh; stage still Kick.</li>
+    <li data-line="cause" data-state="recorded">ROOT CAUSE — TWO BALLOONS, ONE BOX. A full clone against the ~11 GB site repo (pack-objects past 1.6 GB, twice in one hour) plus the broadcast ffmpeg long-run balloon (224 MB to 3,457 MB at 21:05 MST) — the fleet itself fits at ~2.3 GB warmed. Rules live in the memory-fix record; no new fix is claimed by this card.</li>
+    <li data-line="partial" data-state="partial">GUARD PACK — PARTIAL, PRINTED AS PARTIAL. On the new box the guard pack's first run was still in progress at the record's last check, its completion stamp not yet past 21:05 MST. A full restore of the fleet counts only from a later dated run record — never from this receipt. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="box-replacement-stack-restore-receipt-card-note">Receipt only: counted from the lines printed in this box on this page, each from the Dec 26, 2026 memory-fix record — never a house-wide total and never a health claim beyond the record named. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="box-replacement-stack-restore-receipt-card-status" id="{{PREFIX}}status" role="status">BOX REPLACEMENT STACK RESTORE RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="BOX REPLACEMENT STACK RESTORE RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: WIPE #10, RESTORE 5 UNITS / 4 SERVICES ACTIVE ~30S, PORTS VERIFIED 21:12 MST (PID 1962, STAGE KICK), GUARD PACK PARTIAL AS PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

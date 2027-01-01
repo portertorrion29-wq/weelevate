@@ -1,0 +1,26 @@
+<!-- COMPONENT: radio-january-azuracast-dj-account-setup-checklist-card — Idea #4519 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 19:21 MST; poster Idea #4838 (same round, creative surge).
+     Tap-ready checklist for the AzuraCast one-DJ-account setup: the exact screens in order, the
+     staged steps separated plainly from Torrion's-tap steps, and the AGPL unmodified-first line
+     intact. No AzuraCast DJ account has been created from this card and no stream is claimed
+     playing from a checklist line — CH 2 Icecast radio stays printed OFFLINE until its own
+     playing verification. No phone numbers. Saves/sends nothing. -->
+<div class="radio-january-azuracast-dj-account-setup-checklist-card" id="{{PREFIX}}box">
+  <img class="radio-january-azuracast-dj-account-setup-checklist-card-poster" src="assets/radio-january-azuracast-dj-account-setup-checklist-poster-2026-12-27.png" alt="RADIO JANUARY AZURACAST DJ ACCOUNT SETUP CHECKLIST poster" width="1200" height="630" loading="lazy">
+  <p class="radio-january-azuracast-dj-account-setup-checklist-card-title">RADIO — JANUARY AZURACAST DJ ACCOUNT SETUP CHECKLIST</p>
+  <ul class="radio-january-azuracast-dj-account-setup-checklist-card-rows">
+    <li data-line="staged-steps" data-state="staged-in-order">STAGED (crew side, in order): 1) AzuraCast admin sign-in screen. 2) Stations &rarr; the LOW SQUAD station row. 3) Broadcasters / DJs &rarr; Add DJ. 4) DJ name + mount point fields filled from the house record only. These screens are staged and waiting — nothing on this card creates the account.</li>
+    <li data-line="torrion-tap" data-state="password-is-torrions-tap">TORRION'S TAP (his hands only): the DJ account password is set by Torrion on the setup screen itself — passwords are never typed, held, or repeated by the crew. Until that tap lands, the account prints NOT CREATED on this card.</li>
+    <li data-line="agpl-line" data-state="agpl-unmodified-first">AGPL LINE, INTACT: AzuraCast runs unmodified first under its AGPL license — the house takes the stock build as it ships before any house touch, and this checklist changes no license term.</li>
+    <li data-line="stream-state" data-state="ch2-offline-no-live-claimed">STREAM STATE, STATED PLAIN: no stream is claimed playing from a checklist line. CH 2 Icecast radio prints OFFLINE until its own playing verification lands; the house stage prints LIVE only when a live is verified, never from a card.</li>
+    <li data-line="tunnel-line" data-state="everything-tunnels-home">TUNNEL: the radio tunnels home through low-squad-website.com. If a piece does not tunnel home, it does not ship. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="radio-january-azuracast-dj-account-setup-checklist-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="radio-january-azuracast-dj-account-setup-checklist-card-note">Checklist state counted from this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="radio-january-azuracast-dj-account-setup-checklist-card-status" id="{{PREFIX}}status" role="status">DJ ACCOUNT SETUP CHECKLIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="DJ ACCOUNT SETUP CHECKLIST: STEPS STAGED IN ORDER, PASSWORD STEP IS TORRION'S TAP, AGPL UNMODIFIED-FIRST LINE INTACT, NO ACCOUNT CREATED, NO STREAM CLAIMED PLAYING. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

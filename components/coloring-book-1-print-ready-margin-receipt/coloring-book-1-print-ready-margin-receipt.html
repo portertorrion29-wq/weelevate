@@ -1,0 +1,25 @@
+<!-- COMPONENT: coloring-book-1-print-ready-margin-receipt — Idea #4524 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 20:41 MST; poster Idea #4872 (same round, creative surge).
+     Receipt for Coloring Book 1 (Guardian Realm: Heroes of the Realm, kids 4-8): counts ONLY pages whose
+     margins/trim passed the KDP spec check on their own ledger lines. Denominator printed true: 50 designs
+     (coloring-books.html ledger: 8 of 50 designs DONE and QC-passed, pages 9-50 queued in manuscript order).
+     QC-passed is NOT a margin/trim pass: no page carries its own margin/trim pass line on file, so the
+     margin/trim count is 0 and the row stays OPEN. No upload claimed. No phone numbers. Saves/sends nothing. -->
+<div class="coloring-book-1-print-ready-margin-receipt" id="{{PREFIX}}box">
+  <img class="coloring-book-1-print-ready-margin-receipt-poster" src="assets/coloring-book-1-print-ready-margin-receipt-poster-2026-12-27.png" alt="COLORING BOOK 1 PRINT-READY MARGIN RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="coloring-book-1-print-ready-margin-receipt-title">COLORING BOOK 1 — PRINT-READY MARGIN RECEIPT (GUARDIAN REALM: HEROES OF THE REALM)</p>
+  <ul class="coloring-book-1-print-ready-margin-receipt-rows">
+    <li data-line="denominator" data-state="printed-true-50">DENOMINATOR, PRINTED TRUE: Book 1 is 50 designs. The house page ledger on this page marks 8 of 50 designs DONE and QC-passed; pages 9–50 stay queued in manuscript order.</li>
+    <li data-line="margin-trim-pass" data-state="open-no-pass-line">MARGIN / TRIM PASS — OPEN, 0 COUNTED. A page counts on this receipt only on its own margin/trim pass line against the KDP spec check. No page carries that pass line on file, so no page is counted here — a DONE / QC-passed ledger line is not a margin/trim pass line.</li>
+    <li data-line="upload" data-state="no-upload-claimed">UPLOAD — NOT CLAIMED. Nothing on this receipt claims a KDP upload, a print-ready inside PDF, or a finished book. The receipt counts pass lines only.</li>
+    <li data-line="proof-note" data-state="counted-from-ledger-lines-only">PROOF NOTE, STATED PLAIN: this receipt flips only when a dated margin/trim pass line lands for a named page on its own ledger line. Until then the row above stays OPEN at 0 of 50.</li>
+  </ul>
+  <p class="coloring-book-1-print-ready-margin-receipt-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="coloring-book-1-print-ready-margin-receipt-note">Receipt counted from this box and the Book 1 ledger lines only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="coloring-book-1-print-ready-margin-receipt-status" id="{{PREFIX}}status" role="status">MARGIN RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="COLORING BOOK 1 MARGIN RECEIPT: DENOMINATOR 50 PRINTED TRUE \u2014 MARGIN/TRIM PASS 0 COUNTED, ROW OPEN (NO PASS LINE ON FILE), NO UPLOAD CLAIMED. "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

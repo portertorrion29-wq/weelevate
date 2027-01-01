@@ -1,0 +1,24 @@
+<!-- COMPONENT: mirror-health-public-summary-card — Idea #4215 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 26, 2026 18:21 MST; poster Idea #4257.
+     Public-safe summary of the mirror record only: counts and states exactly as the Dec 23, 2026
+     mirror reports recorded them, plus the main site's own re-verification this round (Dec 26, 2026).
+     No mirror named refreshed ahead of its public check; banned grey-beanie asset never used or reproduced.
+     Saves/sends/collects nothing; no phone numbers; no LIVE claim. -->
+<div class="mirror-health-public-summary-card" id="{{PREFIX}}box">
+  <img class="mirror-health-public-summary-card-poster" src="assets/mirror-health-public-summary-poster-2026-12-26.png" alt="LOW SQUAD MIRROR HEALTH PUBLIC SUMMARY poster" width="1200" height="630" loading="lazy">
+  <p class="mirror-health-public-summary-card-title">MIRROR HEALTH — PUBLIC SUMMARY — AS OF DEC 23, 2026 RECORD</p>
+  <ul class="mirror-health-public-summary-card-rows">
+    <li data-line="count" data-state="counted">THE COUNT — 5 mirrors on the house record: 3 current, 2 stale. The count is the record's own — it changes only when a new dated public check of the mirrors replaces it.</li>
+    <li data-line="current" data-state="current">CURRENT — Netlify, GitHub Pages and Neocities: refreshed with the approved photo (ceo-face-poster-v2, the approved black-durag photo) per the Dec 23, 2026 mirror reports.</li>
+    <li data-line="stale" data-state="stale">STALE — Codeberg and StaticHost: still stale on the Dec 23, 2026 record, still serving the old banned poster at that check. They are named stale here, never refreshed — a mirror is marked refreshed only after its own public check says so.</li>
+    <li data-line="main" data-state="verified">MAIN SITE — www.low-squad-website.com re-verified live this round, Dec 26, 2026: serving the approved photo, Spotify 334 on the page, no phone number, no LIVE claimed.</li>
+    <li data-line="numbers" data-state="true">TRUE NUMBERS — Spotify 334 / DROPS 64 of 200 / FB Group 410. Printed exactly as the house record carries them; nothing rounded up, nothing added.</li>
+  </ul>
+  <p class="mirror-health-public-summary-card-note">Summary only: counted from the lines printed in this box on this page — never a house-wide total, never a mirror-refreshed claim ahead of a public check. The gated re-check receipt (Idea #4258) builds only from a dated post-Dec 26 mirror re-check record. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="mirror-health-public-summary-card-status" id="{{PREFIX}}status" role="status">MIRROR HEALTH PUBLIC SUMMARY HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="MIRROR HEALTH PUBLIC SUMMARY: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 5 MIRRORS ON RECORD, 3 CURRENT / 2 STALE PER DEC 23, 2026; MAIN SITE RE-VERIFIED DEC 26, 2026. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,27 @@
+<!-- COMPONENT: dailymotion-partner-welcome-card — Dailymotion Partner welcome state card.
+     Banked as Idea #3887 (Work Wave); duplicate banked as #3930; built builder-update-20min Dec 24, 2026 00:01 MST; poster Idea #3954.
+     Source on record only: Dailymotion Partner welcome emailed Dec 23, 2026 to the Porter 29 account lane
+     (house record, MEMORY.md Dec 23). The house Dailymotion user door is https://www.dailymotion.com/user/lowsquad
+     (Global Signup Wave 1, Google sign-in, Dec 19). Legacy embeds 403 without a registered Player ID per the
+     W-21 sweep carried in #3930 — Player ID migration state printed as NOT VERIFIED REGISTERED on this card.
+     No upload or monetization is claimed beyond the welcome itself. Public user page re-fetched this round: HTTP 200.
+     The card counts only the rows actually in this box (page-local). Saves/sends nothing; no phone numbers; no face image.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="dailymotion-partner-welcome-card" id="{{PREFIX}}box">
+  <img class="dailymotion-partner-welcome-card-poster" src="assets/dailymotion-partner-welcome-poster-2026-12-24.png" alt="DAILYMOTION PARTNER WELCOME poster" width="1200" height="630" loading="lazy">
+  <p class="dailymotion-partner-welcome-card-title">{{TITLE}}</p>
+  <ul class="dailymotion-partner-welcome-card-rows">
+    <li data-state="welcome-dec23">WELCOME STATE: Dailymotion Partner welcome emailed Dec 23, 2026 — welcome on record, stated plain from that email record only.</li>
+    <li data-state="account-lane">ACCOUNT LANE: the welcome was sent to the Porter 29 account lane, as banked. The house user door on record is dailymotion.com/user/lowsquad (Google sign-in, claimed Dec 19); its public page answered HTTP 200 this round.</li>
+    <li data-state="player-id">PLAYER ID MIGRATION: legacy embeds 403 without a registered Player ID per the W-21 sweep on record — no registered Player ID is verified on this card, so no Dailymotion player is faked or printed as playing here.</li>
+    <li data-state="no-claims">NO UPLOAD / NO MONETIZATION CLAIMED: nothing beyond the welcome itself is claimed — no video counted uploaded and no partner revenue claimed from this card.</li>
+    <li data-state="next-steps">NEXT STEPS, FROM THE PARTNER RECORD ONLY: register the Player ID on the partner side before any embed lane ships, then verify any embed actually plays publicly before it joins THE MIRROR.</li>
+  </ul>
+  <p class="dailymotion-partner-welcome-card-note">{{NOTE}}</p>
+  <p class="dailymotion-partner-welcome-card-status" id="{{PREFIX}}status" role="status">DAILYMOTION PARTNER STATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="DAILYMOTION PARTNER STATE: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, WELCOME FROM THE DEC 23 RECORD ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

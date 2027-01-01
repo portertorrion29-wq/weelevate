@@ -1,0 +1,25 @@
+<!-- COMPONENT: coloring-book-2-january-cover-variant-qc-card — Idea #4501 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-growth-daily Dec 27, 2026 13:56 MST; poster Idea #4717 (same rep, creative surge).
+     QC card for Coloring Book 2 cover variants (Guardian Realm: Realm Quests — Color & Play Activity Book;
+     KDP lane record Dec 16, 2026: fantasy, kids 8-12, 40 coloring + mazes/word games, ~106 pp planned).
+     Each variant is checked only against the 300 DPI pure black/white standard from its own QC record.
+     HONEST STATE: no cover-variant QC record is on file in the lane record, so every variant row prints
+     OPEN — matched-or-open per variant, and no cover is claimed final from a QC line. No phone numbers.
+     Saves nothing, sends nothing. -->
+<div class="coloring-book-2-january-cover-variant-qc-card" id="{{PREFIX}}box">
+  <img class="coloring-book-2-january-cover-variant-qc-card-poster" src="assets/coloring-book-2-january-cover-variant-qc-poster-2026-12-27.png" alt="COLORING BOOK 2 JANUARY COVER VARIANT QC poster" width="1200" height="630" loading="lazy">
+  <p class="coloring-book-2-january-cover-variant-qc-card-title">COLORING BOOK 2 — JANUARY COVER VARIANT QC CARD</p>
+  <ul class="coloring-book-2-january-cover-variant-qc-card-rows">
+    <li data-line="variant-record" data-state="open-no-record">VARIANT RECORD — OPEN: no cover-variant QC record is on file for Coloring Book 2, so no variant is named, counted or matched on this card. A variant enters only from its own QC record.</li>
+    <li data-line="standard" data-state="standing-300dpi-pure-bw">STANDARD — 300 DPI, PURE BLACK/WHITE: each variant is checked against the 300 DPI pure black/white standard from its own QC record only. A variant that fails that standard stays open, never passed by assumption.</li>
+    <li data-line="matched-or-open" data-state="per-variant">MATCHED-OR-OPEN, PER VARIANT: every variant prints matched or open from its own record — never from a sketch, a spine line, or another variant's pass.</li>
+    <li data-line="final-claim" data-state="not-claimed">NO COVER CLAIMED FINAL: this card claims no cover final, print-ready or listed from a QC line. A cover counts as final only when its own dated QC record shows it passed.</li>
+  </ul>
+  <p class="coloring-book-2-january-cover-variant-qc-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="coloring-book-2-january-cover-variant-qc-card-status" id="{{PREFIX}}status" role="status">COVER VARIANT QC HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="COVER VARIANT QC: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 VARIANT RECORD OPEN, NO VARIANT MATCHED, NO COVER CLAIMED FINAL. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

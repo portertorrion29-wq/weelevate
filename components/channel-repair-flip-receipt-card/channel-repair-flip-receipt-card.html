@@ -1,0 +1,28 @@
+<!-- COMPONENT: channel-repair-flip-receipt-card — Idea #4362 (banked Dec 26, 2026, builder-update-20min).
+     Built builder-update-20min Dec 26, 2026 23:01 MST; poster (same round, creative surge).
+     Gated receipt for the Dec 26 channel-repair finisher (commit 3eb42f6). Gate met by this
+     round's own public fetches (Dec 26, 2026, ~23:03 MST / 06:03 UTC Dec 27):
+     tv.html HTTP 200 (169,683 B via /tv) serves the CH 16 pin wD1SgNMa0I4 with the old pin
+     dFS9zcQ2Rv4 at count 0; channel-registry.json HTTP 200 (126,137 B) carries the NBA and
+     GMA uploads-playlist fallbacks; the hub index carries the new pin and the NBA fallback;
+     shorts.html HTTP 200 (53,118 B) serves house MP4 player tiles in place of the dead
+     Rumble tile. The 22:37 MST line (host deploy pending, public still pre-repair) was true
+     at its check and stands as the dated before-state. Saves/sends nothing; no phone numbers. -->
+<div class="channel-repair-flip-receipt-card" id="{{PREFIX}}box">
+  <img class="channel-repair-flip-receipt-card-poster" src="assets/channel-repair-flip-receipt-poster-2026-12-26.png" alt="LOW SQUAD CHANNEL REPAIR PUBLIC FLIP RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="channel-repair-flip-receipt-card-title">CHANNEL REPAIR — PUBLIC FLIP RECEIPT — DEC 26, 2026</p>
+  <ul class="channel-repair-flip-receipt-card-rows">
+    <li data-line="tv-pin" data-state="served">TV PIN — SERVED. Public fetch Dec 26, 2026, ~23:03 MST: tv.html answers HTTP 200 (169,683 bytes) carrying the repaired CH 16 pin wD1SgNMa0I4 — the old pin dFS9zcQ2Rv4 reads count 0 on the served page.</li>
+    <li data-line="registry" data-state="served">REGISTRY — SERVED. channel-registry.json answers HTTP 200 (126,137 bytes) with the NBA and GMA uploads-playlist fallbacks in place (UUWJ2lWNubArHWmf3FIHbfcQ / UUqYw-CTd1dU2yGI71sEyqNw), the honest latest-videos routes from the finisher.</li>
+    <li data-line="index" data-state="served">INDEX — SERVED. The hub index itself carries the new CH 16 pin and the NBA playlist fallback — the repair reached the front door, not just the TV room.</li>
+    <li data-line="shorts" data-state="served">SHORTS — SERVED. shorts.html answers HTTP 200 (53,118 bytes) with house MP4 player tiles standing where the dead Rumble tile sat — a playing house tile, never a fake player.</li>
+    <li data-line="before-state" data-state="dated">BEFORE-STATE — KEPT DATED. The 22:37 MST poll line (10 polls, host deploy pending, public still pre-repair) was true at its check; this receipt's later dated fetch is what flips the state — pushed was never printed as served.</li>
+  </ul>
+  <p class="channel-repair-flip-receipt-card-note">Receipt only: lines counted from this box on this page — never a house-wide total. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Stage read idle this round — no LIVE claimed. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="channel-repair-flip-receipt-card-status" id="{{PREFIX}}status" role="status">CHANNEL REPAIR FLIP RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="CHANNEL REPAIR FLIP RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 PUBLIC TV / REGISTRY / INDEX / SHORTS SERVING THE 3eb42f6 REPAIRS AT ~23:03 MST DEC 26. PUSHED WAS NEVER PRINTED AS SERVED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

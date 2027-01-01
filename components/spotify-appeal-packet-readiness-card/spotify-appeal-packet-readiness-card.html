@@ -1,0 +1,21 @@
+<!-- COMPONENT: spotify-appeal-packet-readiness-card — Idea #4307 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 00:01 MST; poster Idea #4392 (same round, creative surge).
+     INTERNAL-ONLY readiness card. Nothing is submitted by this card. Perjury attestation,
+     signature and submit are Torrion's taps only. Library instance only (components.html) —
+     never wired to a public visitor page. Saves nothing, sends nothing. -->
+<div class="spotify-appeal-packet-readiness-card" id="{{PREFIX}}box">
+  <img class="spotify-appeal-packet-readiness-card-poster" src="assets/spotify-appeal-packet-poster-2026-12-27.png" alt="LOW SQUAD SPOTIFY APPEAL PACKET poster" width="1200" height="630" loading="lazy">
+  <p class="spotify-appeal-packet-readiness-card-title">SPOTIFY APPEAL PACKET — READINESS — INTERNAL ONLY</p>
+  <ul class="spotify-appeal-packet-readiness-card-rows">
+    <li data-line="packet" data-state="prepped">PACKET PREPPED — 3 AUTO-REMOVED NEW-SHOW TRACKS, APPEAL REF 635ea65f. Official forms' pre-filled state is recorded here as readiness only — no form is filed, sent, or submitted by this card.</li>
+    <li data-line="ceo-taps" data-state="awaiting-ceo">CEO TAPS ONLY — ATTESTATION, SIGNATURE, SUBMIT. The perjury attestation, the signature, and the submit step stay in Torrion's hands only. Until his tap lands, this slot stays unsubmitted on purpose.</li>
+    <li data-line="routenote" data-state="awaiting-word">ROUTENOTE FREE LANE — OPTION, AWAITING THE CEO'S WORD. The RouteNote free lane noted from Squad Co's Dec 25 message stands as an option only; no move is made on it until Torrion gives his word.</li>
+  </ul>
+  <p class="spotify-appeal-packet-readiness-card-note">Internal card only: lines counted from this box on this page — never a house-wide total. Saves nothing, sends nothing, submits nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="spotify-appeal-packet-readiness-card-status" id="{{PREFIX}}status" role="status">SPOTIFY APPEAL PACKET CARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="SPOTIFY APPEAL PACKET: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 INTERNAL ONLY; NOTHING SUBMITTED; ATTESTATION, SIGNATURE AND SUBMIT AWAIT THE CEO. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

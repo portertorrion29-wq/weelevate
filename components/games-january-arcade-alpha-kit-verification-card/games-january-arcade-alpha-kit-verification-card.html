@@ -1,0 +1,29 @@
+<!-- COMPONENT: games-january-arcade-alpha-kit-verification-card — Idea #4513 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 17:41 MST; poster Idea #4803 (same round, creative surge).
+     Verification card for THE ARCADE alpha kit across all three games. Each kit item — fullscreen,
+     Report Bug, version + patch notes, progress saves — is checked per game ONLY from that game's own
+     record on the house pages: Elevation City 4 of 4 (elevation-city.html), Elevation Duty 4 of 4
+     (games.html, v0.6 'Cover Is Life'), Elevation: After Dark 0 of 4 printed on the record, so none is
+     claimed for it. January verification rows print OPEN — no dated January playtest record on file, and
+     no kit item is claimed working in January from a card line or from another game's check. Playable vs
+     staged printed true: all three public alpha; online worlds staged as zones now, shared leaderboards
+     next. No phone numbers. Saves/sends nothing. -->
+<div class="games-january-arcade-alpha-kit-verification-card" id="{{PREFIX}}box">
+  <img class="games-january-arcade-alpha-kit-verification-card-poster" src="assets/games-january-arcade-alpha-kit-verification-poster-2026-12-27.png" alt="GAMES JANUARY ARCADE ALPHA KIT VERIFICATION poster" width="1200" height="630" loading="lazy">
+  <p class="games-january-arcade-alpha-kit-verification-card-title">GAMES — JANUARY ARCADE ALPHA KIT VERIFICATION CARD</p>
+  <ul class="games-january-arcade-alpha-kit-verification-card-rows">
+    <li data-line="elevation-city" data-state="4-of-4-on-record-january-open">ELEVATION CITY — 4 OF 4 ON ITS OWN RECORD, JANUARY ROW OPEN: fullscreen, Report Bug, version + patch notes and progress saves all print on elevation-city.html itself (Low Wind playable first in the Street Story campaign). No dated January playtest record is on file, so the January verification row stays OPEN — nothing is claimed re-verified in January from this card.</li>
+    <li data-line="elevation-duty" data-state="4-of-4-on-record-january-open">ELEVATION DUTY — 4 OF 4 ON ITS OWN RECORD, JANUARY ROW OPEN: the separate Arizona warzone shooter at v0.6 'Cover Is Life' (full cover system, crouch and prone, the Sandman's Nightmare Wave) carries all four kit items in its own games.html sections. January row OPEN on the same rule — a kit item is never claimed working from another game's check.</li>
+    <li data-line="after-dark" data-state="0-of-4-on-record-none-claimed">ELEVATION: AFTER DARK — 0 OF 4 PRINTED ON THE RECORD, NONE CLAIMED: its games.html section prints public alpha and grown adults only (the Butcher of Crestline and the Sandman of Phoenix) and no kit element, so this card claims no kit item for it. The January row opens only when After Dark's own page record prints the items.</li>
+    <li data-line="playable-vs-staged" data-state="zones-staged-leaderboards-next">PLAYABLE VS STAGED, PRINTED TRUE: all three games are released as public alpha on low-squad-website.com. Online worlds are staged as zones now, with shared leaderboards next — staged is never printed as playable, and playable is never printed from a staged line.</li>
+    <li data-line="fix-loop" data-state="reproduce-replaytest">THE FIX LOOP: a kit item that does not work as printed is fixed only when it is reproduced and re-playtested, reported through the Report Bug door on the game page. BUILD → RELEASE → PLAY → TEST → FIX → UPGRADE → REPEAT. This card never prints LIVE unverified.</li>
+  </ul>
+  <p class="games-january-arcade-alpha-kit-verification-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="games-january-arcade-alpha-kit-verification-card-note">Kit counted from this box and each game's own house-page record only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="games-january-arcade-alpha-kit-verification-card-status" id="{{PREFIX}}status" role="status">ARCADE ALPHA KIT VERIFICATION HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="ARCADE ALPHA KIT VERIFICATION: EACH KIT ITEM CHECKED PER GAME ONLY FROM THAT GAME'S OWN RECORD (ELEVATION CITY 4 OF 4 / ELEVATION DUTY 4 OF 4 / AFTER DARK 0 OF 4, NONE CLAIMED); JANUARY ROWS OPEN. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

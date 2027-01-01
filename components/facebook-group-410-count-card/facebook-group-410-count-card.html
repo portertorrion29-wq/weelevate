@@ -1,0 +1,25 @@
+<!-- COMPONENT: facebook-group-410-count-card — Facebook Group 410-member count card.
+     Banked Dec 23, 2026 — Idea #3886 (Work Wave 30-Min); built builder-update-20min Dec 23, 2026 22:21 MST; poster Idea #3913.
+     Count printed true from the house record this pass: the Facebook Group "elevation in every way ...." stands at
+     410 members as last recorded Dec 23, 2026 (FB Group 410 on record Dec 23; the Dec 23 omni publish sweep trued the
+     house surfaces up to 410, replacing the older 408 figure). Count is dated; no growth rate, reach, or engagement
+     claimed. The card counts only the state rows actually in its own box (page-local). Saves/sends nothing; no phone
+     numbers; no face image used; banned grey-beanie asset NOT used.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="facebook-group-410-count-card" id="{{PREFIX}}box">
+  <img class="facebook-group-410-count-card-poster" src="assets/facebook-group-410-count-poster-2026-12-23.png" alt="FACEBOOK GROUP 410 MEMBERS poster" width="1200" height="630" loading="lazy">
+  <p class="facebook-group-410-count-card-title">{{TITLE}}</p>
+  <ul class="facebook-group-410-count-card-rows">
+    <li data-state="group-name">GROUP — "elevation in every way ....": Torrion's Facebook Group for LOW SQUAD, the group's Facebook home, in the daily fresh-post and automatic cross-post rotation with all 8 Facebook Pages.</li>
+    <li data-state="member-count">MEMBER COUNT — 410 MEMBERS: printed true from the house record this pass, last recorded Dec 23, 2026; this figure replaces the older 408 figure wherever this card stands.</li>
+    <li data-state="count-dated">COUNT DATED, NOTHING INFLATED: the count carries its date (Dec 23, 2026); no growth rate, reach, or engagement figure is claimed by this card.</li>
+    <li data-state="door-both-ways">DOOR BOTH WAYS: the Group rides the house doors and Linktree; this card is the count receipt, not a new group — joining runs through the Facebook door on the visitor's own account.</li>
+  </ul>
+  <p class="facebook-group-410-count-card-note">{{NOTE}}</p>
+  <p class="facebook-group-410-count-card-status" id="{{PREFIX}}status" role="status">FACEBOOK GROUP 410 COUNT CARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="FACEBOOK GROUP COUNT: "+rows.length+" STATE ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 410 MEMBERS AS LAST RECORDED DEC 23, 2026, COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

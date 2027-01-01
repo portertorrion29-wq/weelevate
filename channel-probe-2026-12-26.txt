@@ -1,0 +1,211 @@
+CHANNEL PROBE — Dec 26, 2026 (cable repair re-run)
+Source set: live channel-registry.json (185 entries) + staged tv.html guide (CH 1-54), deduped to unique sources.
+Methods: YouTube live = channel /live page isLive check + RSS; pinned videos = oEmbed + watch-page isLive; playlists = channel RSS; embeds/doors = HTTP status; house files = live-site HEAD.
+================================================================
+[0] yt_live UCeY0bbntWzzVIaj2z3QigXg => OK-LIVE | rss=503 liveVideo=NgpfFUWr7Z0 ch="" latestUpload:  | CH 2:NBC NEWS NOW ;; REG[12]:NBC News Now (NBC News)
+[1] yt_live UCNye-wNBqNL5ZzHSJj3l8Bg => OK-LIVE | rss=503 liveVideo=gCNeDWCI0vo ch="" latestUpload:  | CH 3:AL JAZEERA ENGLISH ;; REG[13]:Al Jazeera English
+[2] yt_live UCknLrEdhRCp1aegoMqRaCZg => OK-LIVE | rss=503 liveVideo=LuKwFajn37U ch="" latestUpload:  | CH 4:DW NEWS ;; REG[14]:DW News
+[3] yt_live UC7fWeaHhqgM4Ry-RMpM2YYw => OK-LIVE | rss=503 liveVideo=inJSphFFhaw ch="" latestUpload:  | CH 5:TRT WORLD ;; REG[15]:TRT World
+[4] yt_live UC32TdiIsh_5X8tKr_9rKQyA => OK-LIVE | rss=503 liveVideo=V4C7VNfRATA ch="" latestUpload:  | CH 6:N+ UNIVISION ;; REG[16]:N+ Univision
+[5] yt_live UCSJ4gkVC6NrvII8umztf0Ow => OK-LIVE | rss=503 liveVideo=4t4AQ15yj1M ch="" latestUpload:  | CH 7:LOFI GIRL ;; REG[17]:Lofi Girl
+[6] yt_video ADEV7bZwCVY => OK-VOD | oembed=200 isLive=False title="❄️ Chillhop Essentials · Winter 2026 [relaxing lofi beats / " | CH 8:CHILLHOP — LO-FI MIX ;; REG[18]:Chillhop Music — Lo-Fi Mix
+[7] yt_live UCWJ2lWNubArHWmf3FIHbfcQ => UNKNOWN(rss=503,livepage=200) | rss=503 liveVideo= ch="NBA" latestUpload:  | CH 9:NBA
+[8] yt_live UCQfwfsi5VrQ8yKZ-UWmAEFg => OK-LIVE | rss=503 liveVideo=HvZt-nh9sGg ch="" latestUpload:  | CH 10:FRANCE 24 ENGLISH ;; REG[31]:France 24 English
+[9] yt_live UCg8EstMxdIh9koX74AaR7mQ => OK-LIVE | rss=503 liveVideo=LEpoi9_suAw ch="" latestUpload:  | CH 11:WILDBRAIN TOON TOWN ;; REG[98]:WildBrain Toon Town
+-- re-probe idx7 (NBA) supersedes earlier UNKNOWN --
+[7] yt_live UCWJ2lWNubArHWmf3FIHbfcQ => NOT-LIVE | livepage=200 liveVideo=zIs9AmappoI ch="NBA" canonical=['https://www.youtube.com/channel/UCWJ2lWNubArHWmf3FIHbfcQ'] | CH 9:NBA
+[10] yt_playlist UUF9m8RDIhX7H3_TkrJj5FrA => OK | channel UCF9m8RDIhX7H3_TkrJj5FrA page=200 ch="LOW SQUAD Entertainment" | CH 12:CEO LOW-KEY — MUSIC VIDEOS ;; REG[103]:CEO LOW-KEY — Music Videos (LOW SQUAD Entertainment)
+[11] yt_video DpJm1Jryd-Y => OK-LIVE | oembed=200 isLive=True title="Spinnin' Records 24/7 Live Station | Best Dance Music Videos" | CH 13:SPINNIN' RECORDS — 24/7 LIVE STATION ;; REG[104]:Spinnin' Records — 24/7 Live Station (Music Videos)
+[12] yt_video xf9Ejt4OmWQ => OK-LIVE | oembed=200 isLive=True title="Spinnin’ Records | 24/7 Live Radio | Best Dance Music" | CH 14:SPINNIN' RECORDS — 24/7 LIVE RADIO ;; REG[105]:Spinnin' Records — 24/7 Live Radio (Dance Music)
+[13] yt_video KQhNZQ_Uag8 => OK-LIVE | oembed=200 isLive=True title="LIVE: ABC News Live - 24/7 news, context and analysis" | CH 15:ABC NEWS LIVE ;; REG[19]:ABC News Live
+[14] yt_video dFS9zcQ2Rv4 => OK-VOD | oembed=200 isLive=False title="" | CH 16:LIVENOW FROM FOX
+[15] yt_video d-3QveG_Ilg => OK-LIVE | oembed=200 isLive=True title="FOX 13 News Live" | CH 17:FOX 13 NEWS UTAH — KSTU, SALT LAKE CITY ;; REG[107]:FOX 13 News Utah — KSTU Salt Lake City
+[16] yt_video IV_cer-SUCI => OK-LIVE | oembed=200 isLive=True title="LIVE: Tracking Monster Christmas Week Storm Threatening Over" | CH 18:FOX WEATHER ;; REG[108]:FOX Weather
+[17] yt_live UCoMdktPbSTixAyNGwb-UYkQ => OK-LIVE | livepage=200 liveVideo=53SxFKpbKDE ch="" canonical=['https://www.youtube.com/watch?v=53SxFKpbKDE'] | 🚪:CBS NEWS 24/7 — DOOR ;; CH 19:SKY NEWS ;; REG[20]:Sky News
+[18] yt_live UCSrZ3UV4jOidv8ppoVuvW9Q => OK-LIVE | livepage=200 liveVideo=pykpO5kQJ98 ch="" canonical=['https://www.youtube.com/watch?v=pykpO5kQJ98'] | CH 20:EURONEWS ;; REG[109]:Euronews
+[19] yt_live UCuFFtHWoLl5fauMMD5Ww2jA => OK-LIVE | livepage=200 liveVideo=GTaENpC2aF0 ch="" canonical=['https://www.youtube.com/watch?v=GTaENpC2aF0'] | CH 21:CBC NEWS ;; REG[110]:CBC News
+[20] yt_live UCVgO39Bk5sMo66-6o6Spn6Q => OK-LIVE | livepage=200 liveVideo=vOTiJkg1voo ch="" canonical=['https://www.youtube.com/watch?v=vOTiJkg1voo'] | CH 22:ABC NEWS AUSTRALIA ;; REG[111]:ABC News Australia
+[21] yt_live UC_gUM8rL-Lrg6O3adPW9K1g => OK-LIVE | livepage=200 liveVideo=pzhV8L7b2ko ch="" canonical=['https://www.youtube.com/watch?v=pzhV8L7b2ko'] | CH 23:WION
+[22] yt_live UCYPvAwZP8pZhSMW8qs7cVCw => OK-LIVE | livepage=200 liveVideo=tRFWRoh6tpI ch="" canonical=['https://www.youtube.com/watch?v=tRFWRoh6tpI'] | CH 24:INDIA TODAY ;; REG[113]:India Today
+[23] yt_live UCZFMm1mMw0F81Z37aaEzTUA => OK-LIVE | livepage=200 liveVideo=QoOa9H6sD3o ch="" canonical=['https://www.youtube.com/watch?v=QoOa9H6sD3o'] | CH 25:NDTV 24x7
+[24] yt_live UCE2606prvXQc_noEqKxVJXA => OK-LIVE | livepage=200 liveVideo=b4PdGSV-jG4 ch="" canonical=['https://www.youtube.com/watch?v=b4PdGSV-jG4'] | CH 26:ABS-CBN NEWS — ANC ;; REG[115]:ABS-CBN News — ANC
+[25] yt_live UCqYw-CTd1dU2yGI71sEyqNw => NOT-LIVE | livepage=200 liveVideo=jWsoMnufHd8 ch="GMA News" canonical=['https://www.youtube.com/channel/UCqYw-CTd1dU2yGI71sEyqNw'] | CH 27:GMA NEWS ;; REG[116]:GMA News
+[26] yt_playlist UUEJs1fTF3KszRJGxJY14VrA => OK | channel UCEJs1fTF3KszRJGxJY14VrA page=200 ch="NTN24" | CH 28:NTN24
+[27] yt_live UCFxHplbcoJK9m70c4VyTIxg => OK-LIVE | livepage=200 liveVideo=oPy8a-TCjzA ch="" canonical=['https://www.youtube.com/watch?v=oPy8a-TCjzA'] | CH 29:MILENIO ;; REG[118]:Milenio
+[28] yt_live UCuiLR4p6wQ3xLEm15pEn1Xw => OK-LIVE | livepage=200 liveVideo=8zTfUXSf9WI ch="" canonical=['https://www.youtube.com/watch?v=8zTfUXSf9WI'] | CH 30:RECORD NEWS ;; REG[119]:Record News
+[29] yt_live UCT4Jg8h03dD0iN3Pb5L0PMA => OK-LIVE | livepage=200 liveVideo=yZh3xsFqCt8 ch="" canonical=['https://www.youtube.com/watch?v=yZh3xsFqCt8'] | CH 31:DW ESPAÑOL ;; REG[120]:DW Español
+[30] yt_live UCLA_DiR1FfKNvjuUpBHmylQ => OK-LIVE | livepage=200 liveVideo=-7rurBIgjgw ch="" canonical=['https://www.youtube.com/watch?v=-7rurBIgjgw'] | CH 32:NASA TV
+[31] yt_live UCEAZeUIeJs0IjQiqTCdVSIg => OK-LIVE | livepage=200 liveVideo=KQp-e_XQnDE ch="" canonical=['https://www.youtube.com/watch?v=KQp-e_XQnDE'] | CH 33:YAHOO FINANCE ;; REG[122]:Yahoo Finance
+[32] yt_live UCu4XcDBdnZkV6-5z2f16M0g => OK-LIVE | livepage=200 liveVideo=MOstCtztFno ch="" canonical=['https://www.youtube.com/watch?v=MOstCtztFno'] | CH 34:REAL STORIES — DOCUMENTARIES ;; REG[123]:Real Stories — Documentaries
+[33] yt_live UCMJ4wAQ3-NcmPADJ7_GURpw => OK-LIVE | livepage=200 liveVideo=3CGGTwSf9Q4 ch="" canonical=['https://www.youtube.com/watch?v=3CGGTwSf9Q4'] | CH 35:DAYSTAR — FAITH ;; REG[124]:Daystar
+[34] yt_live UCcdwLMPsaU2ezNSJU1nFoBQ => OK-LIVE | livepage=200 liveVideo=X-95mg4mKfA ch="" canonical=['https://www.youtube.com/watch?v=X-95mg4mKfA'] | CH 36:PINKFONG — KIDS ;; REG[125]:Pinkfong — Kids Songs & Stories
+[35] yt_live UC1_E8NeF5QHY2dtdLRBCCLA => OK-LIVE | livepage=200 liveVideo=NQjabLGdP5g ch="" canonical=['https://www.youtube.com/watch?v=NQjabLGdP5g'] | CH 37:AFRICANEWS ;; REG[34]:Africanews
+[36] yt_live UCEXGDNclvmg6RW0vipJYsTQ => OK-LIVE | livepage=200 liveVideo=d4zDorDl5UE ch="" canonical=['https://www.youtube.com/watch?v=d4zDorDl5UE'] | CH 38:CHANNELS TV — NIGERIA ;; REG[36]:Channels TV
+[37] yt_live UCyEJX-kSj0kOOCS7Qlq2G7g => OK-LIVE | livepage=200 liveVideo=3Yt__A3PDi8 ch="" canonical=['https://www.youtube.com/watch?v=3Yt__A3PDi8'] | CH 39:ARISE NEWS ;; REG[35]:Arise News
+[38] yt_live UCgp4A6I8LCWrhUzn-5SbKvA => OK-LIVE | livepage=200 liveVideo=5qZKM7m1Moc ch="" canonical=['https://www.youtube.com/watch?v=5qZKM7m1Moc'] | CH 40:TVC NEWS — NIGERIA ;; REG[172]:TVC News Nigeria
+[39] yt_live UC83jt4dlz1Gjl58fzQrrKZg => OK-LIVE | livepage=200 liveVideo=-PWMxjBgr0k ch="" canonical=['https://www.youtube.com/watch?v=-PWMxjBgr0k'] | CH 41:CNA — SINGAPORE ;; REG[33]:CNA
+[40] yt_live UCSPEjw8F2nQDtmUKPFNF7_A => OK-LIVE | livepage=200 liveVideo=IimtbuqYIE8 ch="" canonical=['https://www.youtube.com/watch?v=IimtbuqYIE8'] | CH 42:NHK WORLD-JAPAN ;; REG[32]:NHK World-Japan
+[41] yt_live UC6RJ7-PaXg6TIH2BzZfTV7w => OK-LIVE | livepage=200 liveVideo=8mCGLodrLxc ch="" canonical=['https://www.youtube.com/watch?v=8mCGLodrLxc'] | CH 43:TIMES NOW ;; REG[173]:Times Now
+[42] yt_live UCt4t-jeY85JegMlZ-E5UWtA => OK-LIVE | livepage=200 liveVideo=vA3vSgZXpd4 ch="" canonical=['https://www.youtube.com/watch?v=vA3vSgZXpd4'] | CH 44:AAJ TAK ;; REG[174]:Aaj Tak
+[43] yt_live UC_vt34wimdCzdkrzVejwX9g => OK-LIVE | livepage=200 liveVideo=t3fvgmDDmdc ch="" canonical=['https://www.youtube.com/watch?v=t3fvgmDDmdc'] | CH 45:GEO NEWS ;; REG[175]:Geo News
+[44] yt_live UCIALMKvObZNtJ6AmdCLP7Lg => OK-LIVE | livepage=200 liveVideo=QB5BNdBFujE ch="" canonical=['https://www.youtube.com/watch?v=QB5BNdBFujE'] | CH 46:BLOOMBERG TELEVISION ;; REG[176]:Bloomberg Television
+[45] yt_live UC0vn8ISa4LKMunLbzaXLnOQ => OK-LIVE | livepage=200 liveVideo=EDbWwVR7i9Q ch="" canonical=['https://www.youtube.com/watch?v=EDbWwVR7i9Q'] | CH 47:GB NEWS ;; REG[177]:GB News
+[46] yt_live UCvdwhh_fDyWccR42-rReZLw => OK-LIVE | livepage=200 liveVideo=kJztbxPgMho ch="" canonical=['https://www.youtube.com/watch?v=kJztbxPgMho'] | CH 48:CNN BRASIL ;; REG[178]:CNN Brasil
+[47] yt_live UCUdOoVWuWmgo1wByzcsyKDQ => OK-LIVE | livepage=200 liveVideo=zTv0hCakAhg ch="" canonical=['https://www.youtube.com/watch?v=zTv0hCakAhg'] | CH 49:FRANCE 24 ESPAÑOL ;; REG[179]:France 24 Español
+[48] yt_live UCz8QaiQxApLq8sLNcszYyJw => OK-LIVE | livepage=200 liveVideo=KuqYKyoXY60 ch="" canonical=['https://www.youtube.com/watch?v=KuqYKyoXY60'] | CH 50:FIRSTPOST ;; REG[180]:Firstpost
+[49] yt_live UCW4gXUEypFeI3xgoQ27LFBA => OK-LIVE | livepage=200 liveVideo=pTooKFXna48 ch="" canonical=['https://www.youtube.com/watch?v=pTooKFXna48'] | CH 51:QVC — LIVE SHOPPING ;; REG[181]:QVC
+[50] yt_live UCKV0PostOmPjnXEbDgDYSFg => OK-LIVE | livepage=200 liveVideo=q-BvtDrTnxc ch="" canonical=['https://www.youtube.com/watch?v=q-BvtDrTnxc'] | CH 52:HSN — LIVE SHOPPING ;; REG[182]:HSN
+[51] yt_live UCRZPkuHwaoKwTP3CYPdVldg => OK-LIVE | livepage=200 liveVideo=Zns4k_dICzs ch="" canonical=['https://www.youtube.com/watch?v=Zns4k_dICzs'] | CH 53:LOVE NATURE ;; REG[183]:Love Nature
+[52] yt_live UC0YatYmg5JRYzXJPxIdRd8g => OK-LIVE | livepage=200 liveVideo=QXw3ryva6MI ch="" canonical=['https://www.youtube.com/watch?v=QXw3ryva6MI'] | CH 54:BEIN SPORTS ;; REG[184]:beIN Sports
+[53] local embed-live.html => OK | https://www.low-squad-website.com/embed-live.html status=200 | REG[0]:LOW SQUAD Live Stage (watcher-fed)
+[54] local broadcast.html => OK | https://www.low-squad-website.com/broadcast.html status=200 | REG[1]:LOW SQUAD Broadcast — CH 1 (24/7 linear)
+[55] local icecast:/lowsquad => DEAD | icecast local :8000/lowsquad status=-1 | REG[2]:LOW SQUAD Radio — CH 2 (Icecast /lowsquad)
+[56] yt_video d3YpHQU0tPo => OK-VOD | oembed=200 isLive=False title="LOWSQUAD REACTION!!!! 🔴 THE LIVE PREMIERE — CEO LOW-KEY | NI" | REG[3]:LOW SQUAD YouTube Flagship — Latest Videos Window ;; REG[91]:YouTube video tile — d3YpHQU0tPo
+[57] yt_playlist UUZ7SgzmMfkpfF0VJcV3oPxA => OK | channel UCZ7SgzmMfkpfF0VJcV3oPxA page=200 ch="LOW SQUAD" | REG[4]:LOW SQUAD YouTube — Latest Videos (playlist)
+[58] http https://player.twitch.tv/?channel=lowhancho&parent=www.low-squad-website.com&parent=low-squad-website.com&muted=true&autoplay=true => OK | status=200 final=https://player.twitch.tv/?channel=lowhancho&parent=www.low-squad-website.com&par | REG[5]:Twitch — @lowhancho
+[59] http https://player.kick.com/torrion29?autoplay=true&muted=true => OK | status=200 final=https://player.kick.com/torrion29?autoplay=true&muted=true | REG[6]:Kick — torrion29
+[60] http https://player.kick.com/lowsquadent?autoplay=true&muted=true => OK | status=200 final=https://player.kick.com/lowsquadent?autoplay=true&muted=true | REG[7]:Kick — lowsquadent
+[61] http https://rumble.com/embed/v7kdjpg/?pub=4 => DEAD | status=410 final=https://rumble.com/embed/v7kdjpg/?pub=4 | REG[8]:Rumble — Cinema Episode 1 (BOOM BOOM on Buckeye Road)
+[62] http https://rumble.com/embed/v7kdoy2/?pub=4 => HTTP--1 | status=-1 final=https://rumble.com/embed/v7kdoy2/?pub=4 | REG[9]:Rumble — Lexus For My Wife (film)
+[63] http https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2Fprofile.php%3Fid%3D61560428769970&tabs=timeline&width=500&height=600&small_header=false&adapt_container_width=true&hide_cover=false&show_facepile=true => OK | status=200 final=https://www.facebook.com/plugins/page.php?href=https%3A%2F%2Fwww.facebook.com%2F | REG[10]:Facebook — Main Page plugin
+[64] http https://www.bilibili.com/blackboard/live/live-activity-player.html?cid=7734200&quality=0 => OK | status=200 final=https://www.bilibili.com/blackboard/live/live-activity-player.html?cid=7734200&q | REG[11]:Bilibili — Live room player
+[65] http https://www.ewtn.com/tv/watch-live => OK | status=200 final=https://www.ewtn.com/live | REG[21]:EWTN
+[66] http https://www.youtube.com/channel/UCDVYQ4Zhbm3S2dlz7P1GBDg => OK | status=200 final=https://www.youtube.com/channel/UCDVYQ4Zhbm3S2dlz7P1GBDg | REG[22]:NFL
+[67] http https://www.youtube.com/channel/UCxcTeAKWJca6XyJ37_ZoKIQ => OK | status=200 final=https://www.youtube.com/channel/UCxcTeAKWJca6XyJ37_ZoKIQ | REG[23]:Pat McAfee Show
+[68] http https://www.youtube.com/channel/UCqZQlzSHbVJrwrn5XvzrzcA => OK | status=200 final=https://www.youtube.com/channel/UCqZQlzSHbVJrwrn5XvzrzcA | REG[24]:NBC Sports
+[69] http https://www.youtube.com/channel/UCw4dyfv39tfR77pkCtS4iaw => OK | status=200 final=https://www.youtube.com/channel/UCw4dyfv39tfR77pkCtS4iaw | REG[26]:Stadium
+[70] http https://www.youtube.com/channel/UCurvRE5fGcdUgCYWgh-BDsg => OK | status=200 final=https://www.youtube.com/channel/UCurvRE5fGcdUgCYWgh-BDsg | REG[27]:DAZN Boxing
+[71] http https://www.youtube.com/channel/UCo5E9pEhK_9kWG7-5HHcyRg => OK | status=200 final=https://www.youtube.com/channel/UCo5E9pEhK_9kWG7-5HHcyRg | REG[28]:Court TV
+[72] http https://www.youtube.com/channel/UCz8K1occVvDTYDfFo7N5EZw => OK | status=200 final=https://www.youtube.com/channel/UCz8K1occVvDTYDfFo7N5EZw | REG[29]:Law & Crime
+[73] http https://www.youtube.com/channel/UCblfuW_4rakIf2h6aqANefA => OK | status=200 final=https://www.youtube.com/channel/UCblfuW_4rakIf2h6aqANefA | REG[30]:Red Bull TV
+[74] http https://www.ktnnews.com/live => HTTP-403 | status=403 final=https://www.ktnnews.com/live | REG[37]:KTN News
+[75] http https://www.ebc.et/ => OK | status=200 final=https://www.ebc.et/ | REG[38]:EBC (Ethiopian Broadcasting)
+[76] yt_video X-42NCowBYk => OK-VOD | oembed=200 isLive=False title="This is Nollywood: Movie Trailer" | REG[39]:Nollywood — This Is Nollywood (film)
+[77] yt_video lCgdUD9gdPE => OK-VOD | oembed=200 isLive=False title="Mulatu Astatke on Ethio-jazz and Modernizing ancient instrum" | REG[40]:Ethio-Jazz — Mulatu Astatke (film)
+[78] yt_video qjnRW6LQ0GM => OK-VOD | oembed=200 isLive=False title="Somali Night Fever: the little-known story of Somalia's disc" | REG[41]:Somali Star (documentary)
+[79] http https://www.sling.com/whatson/freestream/freestream-top-channels => OK | status=200 final=https://www.sling.com/whatson/freestream/freestream-top-channels | REG[42]:Sling Freestream
+[80] http https://www.directv.com/myfree-directv => HTTP-403 | status=403 final=https://www.directv.com/myfree-directv | REG[43]:MyFree DIRECTV
+[81] http https://pluto.tv => OK | status=200 final=https://pluto.tv | REG[44]:Pluto TV
+[82] http https://tubitv.com => OK | status=200 final=https://tubitv.com | REG[45]:Tubi
+[83] http https://therokuchannel.roku.com => OK | status=200 final=https://app.roku.com/ | REG[46]:The Roku Channel
+[84] http https://streamer.radio.co/s81d30349a/low => OK | status=200 audio-stream final=https://streamer.radio.co/s81d30349a/low | REG[47]:Truckers Radio USA
+[85] local dbmg-assets/flow-night-owl-radio-live-2026-12-14.mp4 => OK | https://www.low-squad-website.com/dbmg-assets/flow-night-owl-radio-live-2026-12-14.mp4 status=200 | REG[48]:House video — flow-night-owl-radio-live-2026-12-14.mp4
+[86] local dbmg-assets/flow-peer-support-circle-2026-12-14.mp4 => OK | https://www.low-squad-website.com/dbmg-assets/flow-peer-support-circle-2026-12-14.mp4 status=200 | REG[49]:House video — flow-peer-support-circle-2026-12-14.mp4
+[87] local dbmg-assets/flow-winter-city-moves-2026-12-14.mp4 => OK | https://www.low-squad-website.com/dbmg-assets/flow-winter-city-moves-2026-12-14.mp4 status=200 | REG[50]:House video — flow-winter-city-moves-2026-12-14.mp4
+[88] local dbmg-assets/low-squad-phoenix-after-dark-teaser.mp4 => OK | https://www.low-squad-website.com/dbmg-assets/low-squad-phoenix-after-dark-teaser.mp4 status=200 | REG[51]:House video — low-squad-phoenix-after-dark-teaser.mp4
+[89] local feed/barbershop-talk.mp4 => OK | https://www.low-squad-website.com/feed/barbershop-talk.mp4 status=200 | REG[52]:House video — barbershop-talk.mp4
+[90] local feed/block-party.mp4 => OK | https://www.low-squad-website.com/feed/block-party.mp4 status=200 | REG[53]:House video — block-party.mp4
+[91] local feed/gym-session.mp4 => OK | https://www.low-squad-website.com/feed/gym-session.mp4 status=200 | REG[54]:House video — gym-session.mp4
+[92] local feed/lexus-for-my-wife-2026-12-22.mp4 => OK | https://www.low-squad-website.com/feed/lexus-for-my-wife-2026-12-22.mp4 status=200 | REG[55]:House video — lexus-for-my-wife-2026-12-22.mp4
+[93] local feed/lexus-new-whip-photo-film-2026-12-22.mp4 => OK | https://www.low-squad-website.com/feed/lexus-new-whip-photo-film-2026-12-22.mp4 status=200 | REG[56]:House video — lexus-new-whip-photo-film-2026-12-22.mp4
+[94] local feed/lexus-night-ceo-selfie-2026-12-22.mp4 => OK | https://www.low-squad-website.com/feed/lexus-night-ceo-selfie-2026-12-22.mp4 status=200 | REG[57]:House video — lexus-night-ceo-selfie-2026-12-22.mp4
+[95] local feed/lexus-night-highlight-2026-12-22.mp4 => OK | https://www.low-squad-website.com/feed/lexus-night-highlight-2026-12-22.mp4 status=200 | REG[58]:House video — lexus-night-highlight-2026-12-22.mp4
+[96] local feed/lexus-night-inside-car-2026-12-22.mp4 => OK | https://www.low-squad-website.com/feed/lexus-night-inside-car-2026-12-22.mp4 status=200 | REG[59]:House video — lexus-night-inside-car-2026-12-22.mp4
+[97] local feed/making-moves.mp4 => OK | https://www.low-squad-website.com/feed/making-moves.mp4 status=200 | REG[60]:House video — making-moves.mp4
+[98] local feed/morning-moves.mp4 => OK | https://www.low-squad-website.com/feed/morning-moves.mp4 status=200 | REG[61]:House video — morning-moves.mp4
+[99] local feed/night-owl-radio.mp4 => OK | https://www.low-squad-website.com/feed/night-owl-radio.mp4 status=200 | REG[62]:House video — night-owl-radio.mp4
+[100] local feed/peer-support.mp4 => OK | https://www.low-squad-website.com/feed/peer-support.mp4 status=200 | REG[63]:House video — peer-support.mp4
+[101] local feed/radio-callin.mp4 => OK | https://www.low-squad-website.com/feed/radio-callin.mp4 status=200 | REG[64]:House video — radio-callin.mp4
+[102] local feed/studio-chill.mp4 => OK | https://www.low-squad-website.com/feed/studio-chill.mp4 status=200 | REG[65]:House video — studio-chill.mp4
+[103] local feed/studio-session.mp4 => OK | https://www.low-squad-website.com/feed/studio-session.mp4 status=200 | REG[66]:House video — studio-session.mp4
+[104] local feed/the-operator-every-platform-2026-12-18.mp4 => OK | https://www.low-squad-website.com/feed/the-operator-every-platform-2026-12-18.mp4 status=200 | REG[67]:House video — the-operator-every-platform-2026-12-18.mp4
+[105] local podcast/doing-my-dance-hook-2026-11-26.mp4 => OK | https://www.low-squad-website.com/podcast/doing-my-dance-hook-2026-11-26.mp4 status=200 | REG[68]:House video — doing-my-dance-hook-2026-11-26.mp4
+[106] local podcast/doing-my-dance-music-video-clean-2026-11-26.mp4 => OK | https://www.low-squad-website.com/podcast/doing-my-dance-music-video-clean-2026-11-26.mp4 status=200 | REG[69]:House video — doing-my-dance-music-video-clean-2026-11-26.mp4
+[107] local podcast/lotta-people-music-video-2026-11-26.mp4 => OK | https://www.low-squad-website.com/podcast/lotta-people-music-video-2026-11-26.mp4 status=200 | REG[70]:House video — lotta-people-music-video-2026-11-26.mp4
+[108] local podcast/they-aint-gon-die-for-you-music-video-2026-11-26.mp4 => OK | https://www.low-squad-website.com/podcast/they-aint-gon-die-for-you-music-video-2026-11-26.mp4 status=200 | REG[71]:House video — they-aint-gon-die-for-you-music-video-2026-11-26.mp4
+[109] local streamyard-intro-video.mp4 => OK | https://www.low-squad-website.com/streamyard-intro-video.mp4 status=200 | REG[72]:House video — streamyard-intro-video.mp4
+[110] local videos-street-files/2026-12-20-atlanta-kidnapped-child-rescue.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-atlanta-kidnapped-child-rescue.mp4 status=200 | REG[73]:House video — 2026-12-20-atlanta-kidnapped-child-rescue.mp4
+[111] local videos-street-files/2026-12-20-bart-tindle-bodycam.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-bart-tindle-bodycam.mp4 status=200 | REG[74]:House video — 2026-12-20-bart-tindle-bodycam.mp4
+[112] local videos-street-files/2026-12-20-jacksonville-bowers-mcneal-bodycam.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-jacksonville-bowers-mcneal-bodycam.mp4 status=200 | REG[75]:House video — 2026-12-20-jacksonville-bowers-mcneal-bodycam.mp4
+[113] local videos-street-files/2026-12-20-k9-catch-armed-robbery-suspect.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-k9-catch-armed-robbery-suspect.mp4 status=200 | REG[76]:House video — 2026-12-20-k9-catch-armed-robbery-suspect.mp4
+[114] local videos-street-files/2026-12-20-miami-dade-disarm-knife-man.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-miami-dade-disarm-knife-man.mp4 status=200 | REG[77]:House video — 2026-12-20-miami-dade-disarm-knife-man.mp4
+[115] local videos-street-files/2026-12-20-officer-saves-man-burning-house.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-officer-saves-man-burning-house.mp4 status=200 | REG[78]:House video — 2026-12-20-officer-saves-man-burning-house.mp4
+[116] local videos-street-files/2026-12-20-suspect-hiding-in-dresser.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-suspect-hiding-in-dresser.mp4 status=200 | REG[79]:House video — 2026-12-20-suspect-hiding-in-dresser.mp4
+[117] local videos-street-files/2026-12-20-tased-after-ramming-cruiser.mp4 => OK | https://www.low-squad-website.com/videos-street-files/2026-12-20-tased-after-ramming-cruiser.mp4 status=200 | REG[80]:House video — 2026-12-20-tased-after-ramming-cruiser.mp4
+[118] yt_video LBEIi7N9CPI => OK-VOD | oembed=200 isLive=False title="LOW SQUAD — After Dark (Teaser) — Night Owl's Up. We Live. |" | REG[81]:LOW SQUAD YouTube — River Teaser (LBEIi7N9CPI)
+[119] yt_video M3R5hC9c9Q8 => OK-VOD | oembed=200 isLive=False title="" | REG[82]:House Live — Dec 21/22 YouTube Live (M3R5hC9c9Q8)
+[120] yt_video 9pvO4mxL3A8 => OK-VOD | oembed=200 isLive=False title="LOW SQUAD — INTRO | Watch, react, go live. Together." | REG[83]:YouTube video tile — 9pvO4mxL3A8
+[121] yt_video Dd7FixvoKBw => OK-VOD | oembed=200 isLive=False title="Substitute Teacher - Key & Peele" | REG[84]:YouTube video tile — Dd7FixvoKBw
+[122] yt_video GtXyGFMBWBs => OK-VOD | oembed=200 isLive=False title="Shaka Senghor: Why your worst deeds don't define you | TED" | REG[85]:YouTube video tile — GtXyGFMBWBs
+[123] yt_video PY9DcIMGxMs => OK-VOD | oembed=200 isLive=False title="Everything you think you know about addiction is wrong | Joh" | REG[86]:YouTube video tile — PY9DcIMGxMs
+[124] yt_video Puf2DTaup1I => OK-VOD | oembed=200 isLive=False title="LOW SQUAD — After Dark (Teaser) — HQ After Dark | LOW SQUAD" | REG[87]:YouTube video tile — Puf2DTaup1I
+[125] yt_video Vcv5_3fQRNc => OK-VOD | oembed=200 isLive=False title="Trevor Noah Orders His First Taco | Netflix Is A Joke" | REG[88]:YouTube video tile — Vcv5_3fQRNc
+[126] yt_video WLAq3JVJ6Ho => OK-VOD | oembed=200 isLive=False title="Substitute Teacher Pt. 2 - Key & Peele" | REG[89]:YouTube video tile — WLAq3JVJ6Ho
+[127] yt_video a3Usg9zZx5A => OK-VOD | oembed=200 isLive=False title="January 6 Capitol Riot: Police Bodycam Footage Revealed 🚨 | " | REG[90]:YouTube video tile — a3Usg9zZx5A
+[128] yt_video vhkYlfK48Q0 => OK-VOD | oembed=200 isLive=False title="LOW SQUAD Team Teaser — SAME GRIND. HIGHER VIBES." | REG[92]:YouTube video tile — vhkYlfK48Q0
+[129] http https://www.tiktok.com/player/v1/7719652365669764382?rel=0&description=1&music_info=1 => OK | status=200 final=https://www.tiktok.com/player/v1/7719652365669764382?rel=0&description=1&music_i | REG[93]:House clip — TikTok player 7719652365669764382
+[130] http https://www.tiktok.com/player/v1/7720023606436072735?rel=0&description=1&music_info=1 => OK | status=200 final=https://www.tiktok.com/player/v1/7720023606436072735?rel=0&description=1&music_i | REG[94]:House clip — TikTok player 7720023606436072735
+[131] http https://www.tiktok.com/player/v1/7720023966198336798?rel=0&description=1&music_info=1 => OK | status=200 final=https://www.tiktok.com/player/v1/7720023966198336798?rel=0&description=1&music_i | REG[95]:House clip — TikTok player 7720023966198336798
+[132] http https://www.tiktok.com/player/v1/7720024312767593759?rel=0&description=1&music_info=1 => OK | status=200 final=https://www.tiktok.com/player/v1/7720024312767593759?rel=0&description=1&music_i | REG[96]:House clip — TikTok player 7720024312767593759
+[133] http https://www.youtube.com/channel/UCFVUStJ4azXbWMhFO4yTELg => OK | status=200 final=https://www.youtube.com/channel/UCFVUStJ4azXbWMhFO4yTELg | REG[97]:KUTV 2 News — Salt Lake City
+[134] local podcast/guardian-realm-ch01-cinema-web.mp4 => OK | https://www.low-squad-website.com/podcast/guardian-realm-ch01-cinema-web.mp4 status=200 | REG[99]:House video — guardian-realm-ch01-cinema-web.mp4 (light web cut)
+[135] local podcast/guardian-realm-ch01-cinema.mp4 => OK | https://www.low-squad-website.com/podcast/guardian-realm-ch01-cinema.mp4 status=200 | REG[100]:House video — guardian-realm-ch01-cinema.mp4
+[136] local songs/doing-my-dance.mp3 => OK | https://www.low-squad-website.com/songs/doing-my-dance.mp3 status=200 | REG[101]:Stage-Side Music Player — CEO LOW-KEY (HEAR THE MUSIC TOO)
+[137] http https://ko-fi.com/lowsquad => HTTP-403 | status=403 final=https://ko-fi.com/lowsquad | REG[102]:TAP TO TIP — Ko-fi Tip Module ($1)
+[138] yt_video wD1SgNMa0I4 => OK-LIVE | oembed=200 isLive=True title="LIVE: Holiday travel, Russia-Ukraine war, US-Cuba tensions, " | REG[106]:LiveNOW from FOX
+[139] yt_playlist UUR4sKQm7_z8IrZ79O7v10ng => OK | channel UCR4sKQm7_z8IrZ79O7v10ng page=200 ch="Roku Channel" | REG[126]:The Roku Channel — Official Videos
+[140] yt_playlist UUrRttZIypNTA1Mrfwo745Sg => OK | channel UCrRttZIypNTA1Mrfwo745Sg page=200 ch="Paramount Plus" | REG[127]:Paramount+ — Official Videos
+[141] yt_playlist UU5o3WrC46mHoVOnkmAo9h2g => OK | channel UC5o3WrC46mHoVOnkmAo9h2g page=200 ch="Pluto TV" | REG[128]:Pluto TV — Official Videos
+[142] yt_playlist UUXVxMuWK6l_pCyxEk07EIRw => OK | channel UCXVxMuWK6l_pCyxEk07EIRw page=200 ch="STARZ" | REG[129]:STARZ — Official Videos
+[143] yt_playlist UUAt8kUMf7XXRgYhBTiCFvoQ => OK | channel UCAt8kUMf7XXRgYhBTiCFvoQ page=200 ch="Sling TV" | REG[130]:Sling TV — Official Videos
+[144] yt_playlist UUNDsk0uhSlG1-br1Ex2Rgfg => OK | channel UCNDsk0uhSlG1-br1Ex2Rgfg page=200 ch="Tubi" | REG[131]:Tubi — Official Videos
+[145] yt_playlist UUHKj3ZT5E7wvPKRXhFAWhCQ => OK | channel UCHKj3ZT5E7wvPKRXhFAWhCQ page=200 ch="DIRECTV" | REG[132]:DIRECTV — Official Videos
+[146] http https://www.cbsnews.com/live/ => OK | status=200 final=https://www.cbsnews.com/live/ | REG[133]:CBS News 24/7
+[147] http https://www.pbs.org/livestream/ => OK | status=200 final=https://www.pbs.org/ | REG[134]:PBS — PBS Livestream / NewsHour
+[148] http https://www.cwtv.com/ => OK | status=200 final=https://www.cwtv.com/ | REG[135]:The CW
+[149] http https://www.youtube.com/channel/UC8yH-uI81UUtEMDsowQyx1g => OK | status=200 final=https://www.youtube.com/channel/UC8yH-uI81UUtEMDsowQyx1g | REG[136]:SABC News
+[150] http https://www.xumo.com/ => OK | status=200 final=https://www.xumo.com/ | REG[137]:Xumo Play
+[151] http https://watch.plex.tv/ => OK | status=200 final=https://watch.plex.tv/ | REG[138]:Plex — Free Live TV
+[152] http https://www.distro.tv/ => OK | status=200 final=https://www.distro.tv/ | REG[139]:DistroTV
+[153] http https://watch.shout-tv.com/ => OK | status=200 final=https://watch.shout-tv.com/ | REG[140]:Shout! Factory TV
+[154] http https://fawesome.tv/ => OK | status=200 final=https://fawesome.tv/ | REG[141]:Fawesome
+[155] yt_playlist UUElGBUWDCa05jRzc2PfmGqQ => OK | channel UCElGBUWDCa05jRzc2PfmGqQ page=200 ch="Tom MacDonald" | REG[142]:Tom MacDonald — Creators Wall uploads shelf
+[156] yt_playlist UU5caRbGN5SukgJnj2ecK_wA => OK | channel UC5caRbGN5SukgJnj2ecK_wA page=200 ch="Oliver Anthony Music" | REG[143]:Oliver Anthony Music — Creators Wall uploads shelf
+[157] yt_playlist UUqq3VcwPGseErHUa0-xLInQ => OK | channel UCqq3VcwPGseErHUa0-xLInQ page=200 ch="Ren" | REG[144]:Ren — Creators Wall uploads shelf
+[158] yt_playlist UUvvVOIyaYu2l4jiH9L8_eRw => OK | channel UCvvVOIyaYu2l4jiH9L8_eRw page=200 ch="Dax" | REG[145]:Dax — Creators Wall uploads shelf
+[159] yt_playlist UUtyzzW6rIQiGP7gfGTXkhDw => DEAD | channel UCtyzzW6rIQiGP7gfGTXkhDw page=-1 ch="" | REG[146]:Jelly Roll — Creators Wall uploads shelf
+[160] yt_playlist UUoRR6OLuIZ2-5VxtnQIaN2w => OK | channel UCoRR6OLuIZ2-5VxtnQIaN2w page=200 ch="NFrealmusic" | REG[147]:NF — Creators Wall uploads shelf
+[161] yt_playlist UU87iZ03xDe8csLCjWyV2E0A => OK | channel UC87iZ03xDe8csLCjWyV2E0A page=200 ch="Strange Music Inc" | REG[148]:Strange Music Inc — Creators Wall uploads shelf
+[162] yt_playlist UU7_YxT-KID8kRbqZo7MyscQ => OK | channel UC7_YxT-KID8kRbqZo7MyscQ page=200 ch="Markiplier" | REG[149]:Markiplier — Creators Wall uploads shelf
+[163] yt_playlist UUYzPXprvl5Y-Sf0g4vX-m6g => OK | channel UCYzPXprvl5Y-Sf0g4vX-m6g page=200 ch="jacksepticeye" | REG[150]:jacksepticeye — Creators Wall uploads shelf
+[164] yt_playlist UUiYcA0gJzg855iSKMrX3oHg => OK | channel UCiYcA0gJzg855iSKMrX3oHg page=200 ch="CoryxKenshin" | REG[151]:CoryxKenshin — Creators Wall uploads shelf
+[165] yt_playlist UUERUmrDh9hmqEXBsnYFNTIA => OK | channel UCERUmrDh9hmqEXBsnYFNTIA page=200 ch="DashieGames" | REG[152]:DashieGames — Creators Wall uploads shelf
+[166] yt_playlist UUpqXJOEqGS-TCnazcHCo0rA => OK | channel UCpqXJOEqGS-TCnazcHCo0rA page=200 ch="theRadBrad" | REG[153]:theRadBrad — Creators Wall uploads shelf
+[167] yt_playlist UUp1VWSTrt2cUBInkn4dUmDA => OK | channel UCp1VWSTrt2cUBInkn4dUmDA page=200 ch="berleezy" | REG[154]:berleezy — Creators Wall uploads shelf
+[168] yt_playlist UUAW-NpUFkMyCNrvRSSGIvDQ => OK | channel UCAW-NpUFkMyCNrvRSSGIvDQ page=200 ch="Ninja" | REG[155]:Ninja — Creators Wall uploads shelf
+[169] yt_playlist UU4G10tk3AHFuyMIuD3rHOBA => OK | channel UC4G10tk3AHFuyMIuD3rHOBA page=200 ch="RDCworld1" | REG[156]:RDCworld1 — Creators Wall uploads shelf
+[170] yt_playlist UU4PQqjGczpgmqbpicKjkwvw => OK | channel UC4PQqjGczpgmqbpicKjkwvw page=200 ch="Druski" | REG[157]:Druski — Creators Wall uploads shelf
+[171] yt_playlist UUiz19rgacvujLo0-FH8u5xA => OK | channel UCiz19rgacvujLo0-FH8u5xA page=200 ch="Kountry Wayne" | REG[158]:Kountry Wayne — Creators Wall uploads shelf
+[172] yt_playlist UU4JoLGDc4qhyP5p6Vgs8qXQ => OK | channel UC4JoLGDc4qhyP5p6Vgs8qXQ page=200 ch="Desi Banks" | REG[159]:Desi Banks — Creators Wall uploads shelf
+[173] yt_playlist UUzs7ZW1Car1DctJK3_Xo-2Q => OK | channel UCzs7ZW1Car1DctJK3_Xo-2Q page=200 ch="Funny Marco" | REG[160]:Funny Marco — Creators Wall uploads shelf
+[174] yt_playlist UU5AQEUAwCh1sGDvkQtkDWUQ => OK | channel UC5AQEUAwCh1sGDvkQtkDWUQ page=200 ch="Theo Von" | REG[161]:Theo Von — Creators Wall uploads shelf
+[175] yt_playlist UUKUCm3FepRrl-VKhq0Wwajg => OK | channel UCKUCm3FepRrl-VKhq0Wwajg page=200 ch="No Life Shaq" | REG[162]:NoLifeShaq — Creators Wall uploads shelf
+[176] yt_playlist UU_k0qgMNIW2VmTQKjFsbXDw => OK | channel UC_k0qgMNIW2VmTQKjFsbXDw page=200 ch="FlightReacts" | REG[163]:FlightReacts — Creators Wall uploads shelf
+[177] yt_playlist UUvyTdLw8SkVmUcHYXSDEGwA => OK | channel UCvyTdLw8SkVmUcHYXSDEGwA page=200 ch="CashNasty" | REG[164]:CashNasty — Creators Wall uploads shelf
+[178] yt_playlist UUpjlh0e319ksmoOD7bQFSiw => OK | channel UCpjlh0e319ksmoOD7bQFSiw page=200 ch="Rich Roll" | REG[165]:Rich Roll — Creators Wall uploads shelf
+[179] yt_playlist UUt54Hzhj7RpCWOYpoFJLKAQ => OK | channel UCt54Hzhj7RpCWOYpoFJLKAQ page=200 ch="steveo" | REG[166]:Steve-O — Creators Wall uploads shelf
+[180] yt_playlist UUswH8ovgUp5Bdg-0_JTYFNw => OK | channel UCswH8ovgUp5Bdg-0_JTYFNw page=200 ch="Russell Brand" | REG[167]:Russell Brand — Creators Wall uploads shelf
+[181] yt_playlist UUQoxJOkwaCgyzQtiuAIDcuw => OK | channel UCQoxJOkwaCgyzQtiuAIDcuw page=200 ch="Club Shay Shay" | REG[168]:Club Shay Shay — Creators Wall uploads shelf
+[182] yt_playlist UUUnxiP7q4RDDyeioZFZLnXA => OK | channel UCUnxiP7q4RDDyeioZFZLnXA page=200 ch="The Pivot Podcast" | REG[169]:The Pivot Podcast — Creators Wall uploads shelf
+[183] yt_playlist UUe9PesyMmm3KWmIzsE4zkxA => OK | channel UCe9PesyMmm3KWmIzsE4zkxA page=200 ch="Digital Social Hour Podcast by Sean Kelly" | REG[170]:Digital Social Hour — Creators Wall uploads shelf
+[184] yt_playlist UUlzJO4_r4nUMCiY2dw61Cog => OK | channel UClzJO4_r4nUMCiY2dw61Cog page=200 ch="🔱 Ilkan Ali 🔱" | REG[171]:Ilkan Ali — Creators Wall uploads shelf
+[159] yt_playlist UUtyzzW6rIQiGP7gfGTXkhDw => OK | channel UCtyzzW6rIQiGP7gfGTXkhDw page=200 ch="Jelly Roll" | REG[146]:Jelly Roll — Creators Wall uploads shelf
+================================================================
+REPAIRS APPLIED (staged in home-base-build, Dec 26, 2026):
+- CH 16 LIVENOW FROM FOX (tv.html): pin dFS9zcQ2Rv4 (ended VOD) -> wD1SgNMa0I4 (re-probed LIVE: oEmbed 200, watch-page isLive=true).
+- CH 9 NBA (tv.html + registry REG[25]): live_stream UCWJ2lWNubArHWmf3FIHbfcQ NOT-LIVE x2 probes -> uploads playlist UUWJ2lWNubArHWmf3FIHbfcQ (channel page 200, og:title "NBA"), gd-now label made honest (latest videos, not live).
+- CH 27 GMA NEWS (tv.html + registry REG[116]): live_stream UCqYw-CTd1dU2yGI71sEyqNw NOT-LIVE x2 probes -> uploads playlist UUqYw-CTd1dU2yGI71sEyqNw (channel page 200, og:title "GMA News"), gd-now label made honest.
+- REG[8] Rumble Cinema Ep.1 embed v7kdjpg: HTTP 410 x2 (DEAD) -> route = house MP4 podcast/guardian-realm-ch01-cinema-web.mp4 (HEAD 200; same file global-stages house player serves). shorts.html tile still carries the dead embed — staged fix below, page publish pending.
+- REG[9] Rumble Lexus film embed v7kdoy2: HTTP 410 x2 (DEAD) -> route = house MP4 feed/lexus-for-my-wife-2026-12-22.mp4 (HEAD 200).
+- REG[2] LOW SQUAD Radio / Icecast: local :8000/lowsquad connection failed (service offline) -> registry status corrected from "playing" to "down at source — house radio service offline". NOT repairable from registry/page files (service layer).
+- RESTRICTED (bot-wall 403 from probe IP, doors/links not players, left in place): REG[37] KTN News, REG[43] MyFree DIRECTV, REG[102] Ko-fi.
+- Antenna pins verified LIVE: CH 15 KQhNZQ_Uag8, CH 17 d-3QveG_Ilg, CH 18 IV_cer-SUCI (all oEmbed 200 + isLive=true). CH 16 new pin wD1SgNMa0I4 LIVE.
+- Registry base note: staged registry was BEHIND live (lastVerified 2026-12-23 vs live 2026-12-27, REG[106] route) — repairs were built on the LIVE registry and written back to staging so nothing regresses.
+- Follow-on (outside this publish set): index.html + global-stages.html still carry the ended LiveNOW pin dFS9zcQ2Rv4; index.html also carries NBA/GMA live_stream routes — same fixes apply at their next regeneration.
+================================================================
+PUBLISH + PUBLIC VERIFICATION (Dec 26, 2026):
+- tv.html repairs: landed on origin main in commit b850d71 (parallel publish lane pulled the same staged file — byte-identical to this run's staged tv.html, diff = 0 lines).
+- channel-registry.json repairs: committed + pushed via recovery clone, origin main 1eb54c3. Verified at origin (raw.githubusercontent): NBA/GMA fallback routes in, Rumble routes = house MP4s, Icecast status corrected, LiveNOW route wD1SgNMa0I4, lastVerified 2026-12-27.
+- Repaired sources re-probed at their public origins: wD1SgNMa0I4 LIVE (oEmbed 200 + isLive), NBA + GMA channel pages 200 (uploads playlists play), house MP4s HEAD 200 on www.
+- PUBLIC MIRRORS NOT YET FLIPPED at verification time: www.low-squad-website.com (IONOS), portertorrion29-wq.github.io/lowsquad-mirror, lowsquad.netlify.app all still served the pre-repair tv.html/registry — they refresh on the finisher's roof/mirror sync cycle, not directly from origin. Flagged for the parent: mirror refresh still owed before viewers see the fix on www.
+- CORRECTION to the line above: raw.githubusercontent.com returns 404 for this private repo (invalid check). Origin verification redone properly: git ls-remote origin main = 1eb54c35fccc6a1370663410146cd1d6f9ccb5fc, and git show HEAD:channel-registry.json confirms every repair is in the pushed commit.

@@ -1,0 +1,23 @@
+<!-- COMPONENT: dec-26-allowance-reset-resume-receipt-card — Idea #4143 (banked Dec 24, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 24, 2026 10:41 MST; poster Idea #4228.
+     INTERNAL receipt card (ops bank pattern, not public copy): paused/skipped state as recorded Dec 23, 2026,
+     reset Sat Dec 26, 2026 ~6:02 PM MT as the runtime notice states, skipped runs printed NOT made up,
+     resume lines left blank for each job's own first post-reset run record; no job marked resumed ahead of that record.
+     Saves/sends/collects nothing; no phone numbers; never prints LIVE unverified. -->
+<div class="dec-26-allowance-reset-resume-receipt-card" id="{{PREFIX}}box">
+  <img class="dec-26-allowance-reset-resume-receipt-card-poster" src="assets/dec-26-allowance-reset-resume-receipt-poster-2026-12-24.png" alt="LOW SQUAD DEC 26 ALLOWANCE RESET RESUME RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="dec-26-allowance-reset-resume-receipt-card-title">DEC 26 ALLOWANCE-RESET — RESUME RECEIPT — INTERNAL</p>
+  <ul class="dec-26-allowance-reset-resume-receipt-card-rows">
+    <li data-line="paused" data-state="recorded">PAUSED / SKIPPED — as recorded Dec 23, 2026: recurring scheduled jobs paused/skipped until the allowance resets; some scheduled runs still landed Dec 24 morning per their own notes.</li>
+    <li data-line="reset" data-state="dated">RESET — Saturday, Dec 26, 2026, ~6:02 PM MT, as the runtime notice states. This card is built Dec 24, 2026, ahead of that reset; it claims no reset has happened yet.</li>
+    <li data-line="skipped" data-state="honest">SKIPPED RUNS ARE NOT MADE UP — runs skipped in the paused window stay skipped; the schedule resumes on its own after the reset, it does not backfill.</li>
+    <li data-line="resume" data-state="blank">RESUME LINES — LEFT BLANK ON PURPOSE: each job is marked resumed only from its own first post-reset run record, entered by that job's own run. No job is marked resumed on this card ahead of that record. Resume line 1: ____ · Resume line 2: ____ · Resume line 3: ____</li>
+  </ul>
+  <p class="dec-26-allowance-reset-resume-receipt-card-note">Internal receipt only — counts only its own lines printed in this box on this page. A Google Play receipt Dec 23, 2026 shows a Muse Tokens purchase $10.00 ($10.84 total) as recorded. Saves nothing, sends nothing, collects nothing. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="dec-26-allowance-reset-resume-receipt-card-status" id="{{PREFIX}}status" role="status">DEC 26 ALLOWANCE-RESET RESUME RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="DEC 26 ALLOWANCE-RESET RESUME RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 PAUSED/SKIPPED AS RECORDED DEC 23, RESET SAT DEC 26, 2026 ~6:02 PM MT, SKIPPED RUNS NOT MADE UP, NO JOB MARKED RESUMED AHEAD OF ITS OWN RECORD. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

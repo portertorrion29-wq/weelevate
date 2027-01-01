@@ -1,0 +1,22 @@
+<!-- COMPONENT: court-packet-photo-intake-card — Idea #4306 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 26, 2026 23:41 MST; poster Idea #4386 (same round, creative surge).
+     INTERNAL-ONLY intake card for the Dec 28 evening prep check. The court paper photo is
+     Torrion's hands only — this card uploads nothing, saves nothing, sends nothing.
+     NO case number and NO pending-case detail is printed here or anywhere public.
+     Library instance only (components.html) — never wired to a public visitor page. -->
+<div class="court-packet-photo-intake-card" id="{{PREFIX}}box">
+  <img class="court-packet-photo-intake-card-poster" src="assets/court-packet-intake-poster-2026-12-26.png" alt="LOW SQUAD COURT PACKET INTAKE poster" width="1200" height="630" loading="lazy">
+  <p class="court-packet-photo-intake-card-title">COURT PACKET — PHOTO INTAKE — INTERNAL ONLY</p>
+  <ul class="court-packet-photo-intake-card-rows">
+    <li data-line="photo-slot" data-state="awaiting-ceo">PHOTO SLOT — AWAITING THE CEO. One photo of the court paper, supplied by Torrion himself, is the only route to the case number. Until that photo lands, this slot stays empty on purpose — no case number is guessed, copied from anywhere else, or printed.</li>
+    <li data-line="prep-check" data-state="scheduled">PREP CHECK — DEC 28 EVENING. Packet pieces are checked against the legal record only, in the prep check already on the house calendar. Nothing from the packet is posted, shared, or printed in public content.</li>
+    <li data-line="privacy" data-state="held">PRIVACY HELD — NO PENDING-CASE DETAIL ANYWHERE. This card names no charge, no date beyond the prep check, no court, and no case number. Legal work runs through clerks and counsel, never public posts.</li>
+  </ul>
+  <p class="court-packet-photo-intake-card-note">Internal card only: lines counted from this box on this page — never a house-wide total. Saves nothing, sends nothing, uploads nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack</p>
+  <p class="court-packet-photo-intake-card-status" id="{{PREFIX}}status" role="status">COURT PACKET INTAKE CARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="COURT PACKET INTAKE: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 INTERNAL ONLY; PHOTO SLOT AWAITS THE CEO; NO CASE NUMBER OR CASE DETAIL PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

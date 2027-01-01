@@ -1,0 +1,22 @@
+<!-- COMPONENT: feed-january-clip-stamp-receipt-card — Idea #4475 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 06:21 MST; poster Idea #4543 (same round, creative surge).
+     Receipt card for THE FEED's January clip stamps: each stamp counted only from a confirmed-live clip
+     record itself; January has not run, so January rows print OPEN; stamp present-or-absent printed per
+     clip from that clip's own record; no clip claimed live from a stamp line alone. Saves nothing, sends nothing. -->
+<div class="feed-january-clip-stamp-receipt-card" id="{{PREFIX}}box">
+  <img class="feed-january-clip-stamp-receipt-card-poster" src="assets/feed-january-clip-stamp-poster-2026-12-27.png" alt="LOW SQUAD FEED JANUARY CLIP-STAMP RECEIPTS poster" width="1200" height="630" loading="lazy">
+  <p class="feed-january-clip-stamp-receipt-card-title">THE FEED — JANUARY CLIP-STAMP RECEIPTS</p>
+  <ul class="feed-january-clip-stamp-receipt-card-rows">
+    <li data-line="stamp-source" data-state="standing">STAMP SOURCE RULE — a clip stamp is counted only from that clip&rsquo;s own confirmed-live record. The record is the source; this card is only the receipt.</li>
+    <li data-line="january-rows" data-state="open">JANUARY ROWS — OPEN. No dated January clip-stamp record is on file yet — January has not run. Each January row fills only from its own clip&rsquo;s confirmed-live record; an open row is a slot, never a clip served.</li>
+    <li data-line="present-absent" data-state="standing">PRESENT OR ABSENT, PER CLIP — each clip&rsquo;s stamp prints present or absent from that clip&rsquo;s own record only. No house-wide stamp total is claimed from this card.</li>
+    <li data-line="no-live-claim" data-state="standing">NO LIVE CLAIM FROM A STAMP — a stamp line never claims a clip is live, was live, or was seen. LIVE is printed only when a live is confirmed on the stage itself.</li>
+  </ul>
+  <p class="feed-january-clip-stamp-receipt-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="feed-january-clip-stamp-receipt-card-status" id="{{PREFIX}}status" role="status">FEED JANUARY CLIP-STAMP RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="FEED JANUARY CLIP-STAMP RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 STAMPS COUNTED ONLY FROM CONFIRMED-LIVE CLIP RECORDS, JANUARY ROWS OPEN, NO CLIP CLAIMED LIVE FROM A STAMP LINE ALONE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

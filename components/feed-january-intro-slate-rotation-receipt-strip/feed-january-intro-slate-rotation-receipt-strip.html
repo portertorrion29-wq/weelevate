@@ -1,0 +1,25 @@
+<!-- COMPONENT: feed-january-intro-slate-rotation-receipt-strip — Idea #4516 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 18:21 MST; poster Idea #4815 (same round, creative surge).
+     Receipt strip for THE FEED's January intro-slate rotation. Each slate slot is counted only from its
+     own dated feed record. Standing house record: when the house is not live, the stage carries the
+     offline slate — the 40-second StreamYard intro clip — stated plain, never a fake live. No dated
+     January slate-rotation record is on file, so the January row prints OPEN and no live is claimed
+     from any strip line. No phone numbers. Saves/sends nothing. -->
+<div class="feed-january-intro-slate-rotation-receipt-strip" id="{{PREFIX}}box">
+  <img class="feed-january-intro-slate-rotation-receipt-strip-poster" src="assets/feed-january-intro-slate-rotation-receipt-poster-2026-12-27.png" alt="THE FEED JANUARY INTRO-SLATE ROTATION RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="feed-january-intro-slate-rotation-receipt-strip-title">THE FEED — JANUARY INTRO-SLATE ROTATION RECEIPT STRIP</p>
+  <ul class="feed-january-intro-slate-rotation-receipt-strip-rows">
+    <li data-line="january-row" data-state="open-no-dated-january-slate-record">JANUARY ROW — OPEN: no dated January intro-slate rotation record is on file, so this strip counts no January slate slot and claims no rotation from a strip line. A slot counts only when its own dated feed record lands.</li>
+    <li data-line="offline-slate" data-state="offline-slate-stated-plain">OFFLINE SLATE, STATED PLAIN: when the house is not live, the stage shows the offline slate — the standing 40-second StreamYard intro clip — and the page says so. The slate is never dressed up as a live show, and this strip never prints LIVE unverified.</li>
+    <li data-line="rotation-law" data-state="dated-record-only">ROTATION LAW: the intro slate is rotatable by the house record only; a new slate enters the rotation only from its own dated feed record, never from a poster, a card, or this strip.</li>
+    <li data-line="tunnel-line" data-state="everything-tunnels-home">TUNNEL: every feed tunnels home through low-squad-website.com — the stage on top, the river of playing tiles under it. If a piece does not tunnel home, it does not ship. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="feed-january-intro-slate-rotation-receipt-strip-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="feed-january-intro-slate-rotation-receipt-strip-note">Slate state counted from this box and the dated feed record only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="feed-january-intro-slate-rotation-receipt-strip-status" id="{{PREFIX}}status" role="status">INTRO-SLATE ROTATION RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="INTRO-SLATE ROTATION RECEIPT: JANUARY ROW OPEN \u2014 NO DATED JANUARY SLATE RECORD ON FILE, OFFLINE SLATE STATED PLAIN, NO LIVE CLAIMED. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

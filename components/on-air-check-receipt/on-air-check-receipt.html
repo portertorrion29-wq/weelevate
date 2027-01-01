@@ -1,0 +1,37 @@
+<!-- COMPONENT: on-air-check-receipt — a runtime receipt of the auto-stage watcher's on-air check.
+     Banked as Idea #3906 (Work Wave); built builder-capability-expansion-2h Dec 23, 2026 23:34 MST.
+     The card fetches the watcher's own live-status.json (same-origin) and prints one row per Big Four
+     platform exactly as the file states it: state, signal strength, and how many signals agreed.
+     It prints the word LIVE for a platform ONLY when that platform's state in the file is exactly "live";
+     "offline" prints OFFLINE, anything else prints NOT CONFIRMED. If the file cannot be read, the card
+     prints CHECK UNAVAILABLE and claims nothing. The check time and the watcher's own "why" line are
+     quoted from the file, never invented. Page-local; saves/sends nothing beyond the one status read;
+     no phone numbers; no face image. Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="on-air-check-receipt" id="{{PREFIX}}box">
+  <img class="on-air-check-receipt-poster" src="assets/on-air-check-receipt-poster-2026-12-23.png" alt="ON-AIR CHECK RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="on-air-check-receipt-title">{{TITLE}}</p>
+  <ul class="on-air-check-receipt-rows" id="{{PREFIX}}rows">
+    <li data-state="pending">ON-AIR CHECK HAS NOT RUN YET ON THIS PAGE.</li>
+  </ul>
+  <p class="on-air-check-receipt-note">{{NOTE}}</p>
+  <p class="on-air-check-receipt-status" id="{{PREFIX}}status" role="status">ON-AIR CHECK HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var rows=document.getElementById(P+"rows");var st=document.getElementById(P+"status");if(!box||!rows||!st)return;
+function label(state){if(state==="live")return "LIVE — CONFIRMED BY THE CHECK";if(state==="offline")return "OFFLINE";return "NOT CONFIRMED";}
+fetch("live-status.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw new Error("http "+r.status);return r.json();}).then(function(d){
+var order=["youtube","kick","twitch","rumble"];var names={youtube:"YOUTUBE",kick:"KICK",twitch:"TWITCH",rumble:"RUMBLE"};
+rows.innerHTML="";var liveCount=0;var printed=0;
+order.forEach(function(k){var p=(d.platforms||{})[k];if(!p)return;var sig=0;if(p.signals){for(var s in p.signals){sig++;}}
+var li=document.createElement("li");li.setAttribute("data-state",k+"-"+(p.state||"unknown"));
+li.textContent=names[k]+": "+label(p.state||"unknown")+" — state \""+(p.state||"unknown")+"\" as the watcher recorded it"+(p.strength?(", strength "+p.strength):"")+(sig?(", "+sig+" signal"+(sig===1?"":"s")+" read"):"")+".";
+rows.appendChild(li);printed++;if(p.state==="live")liveCount++;});
+var why=document.createElement("li");why.setAttribute("data-state","watcher-why");
+why.textContent="WATCHER SAYS: "+(d.why||"no reason line in the status file.");
+rows.appendChild(why);
+st.textContent="ON-AIR CHECK: "+printed+" PLATFORMS RECEIPTED FROM live-status.json (watcher v"+(d.version||"?")+", checked "+(d.at||"time not in file")+", cycle "+(d.cycle_seconds||"?")+"s) — "+liveCount+" CONFIRMED LIVE, THE REST PRINTED EXACTLY AS RECORDED. LIVE PRINTS ONLY ON A CONFIRMED STATE. SAVES NOTHING. #TunnelEverything #TunnelVision";
+}).catch(function(){
+rows.innerHTML="";var li=document.createElement("li");li.setAttribute("data-state","unavailable");
+li.textContent="ON-AIR CHECK UNAVAILABLE ON THIS PAGE — the status file could not be read here, so this card claims nothing about any platform.";rows.appendChild(li);
+st.textContent="ON-AIR CHECK: UNAVAILABLE — NO LIVE CLAIMED. #TunnelEverything #TunnelVision";});})();
+</script>

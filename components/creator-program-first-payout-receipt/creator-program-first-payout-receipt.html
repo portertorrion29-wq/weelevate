@@ -1,0 +1,26 @@
+<!-- COMPONENT: creator-program-first-payout-receipt — Idea #4065 (banked Dec 24, 2026, builder-update-20min creative surge).
+     Built builder-update-20min Dec 24, 2026 04:41 MST; poster Idea #4076.
+     Follow-on receipt for the first-payout readiness card (Idea #4051): counts ONLY the
+     readiness lines that flipped to MET on their own dated records — an AdSense approval
+     notice, a real pool balance line, a OnePay confirmation — each with its date, none
+     backdated. As of Dec 24, 2026 NONE has flipped: AdSense not ready (Google email
+     Dec 23, 2026), pool $0, OnePay route unconfirmed (exact handle still Torrion's tap).
+     No payout figure is printed that the record itself does not carry.
+     Saves/sends nothing; never prints LIVE. -->
+<div class="creator-program-first-payout-receipt" id="{{PREFIX}}box">
+  <img class="creator-program-first-payout-receipt-poster" src="assets/creator-first-payout-receipt-poster-2026-12-24.png" alt="CREATOR PROGRAM FIRST-PAYOUT RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="creator-program-first-payout-receipt-title">CREATOR PROGRAM — FIRST-PAYOUT RECEIPT</p>
+  <ul class="creator-program-first-payout-receipt-rows">
+    <li data-line="adsense" data-met="no">ADSENSE APPROVAL NOTICE — NOT ON RECORD. Latest dated record: Google email Dec 23, 2026 — site not ready to show ads, issues to fix before re-review. No approval notice exists to count.</li>
+    <li data-line="pool" data-met="no">REAL POOL BALANCE LINE — NOT ON RECORD. The pool stands at $0 until ads actually run and a balance exists. No balance line exists to count, and no figure is printed in its place.</li>
+    <li data-line="onepay" data-met="no">ONEPAY CONFIRMATION — NOT ON RECORD. The payout route is confirmed only by Torrion's own tap; the exact OnePay handle is still his to give. No confirmation exists to count.</li>
+    <li data-line="rule">RECEIPT RULE — STANDING. A line counts here only when its own dated record flips it to met. Nothing is backdated, nothing is rounded up, and no payout figure ever prints that the record itself does not carry. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="creator-program-first-payout-receipt-note">Receipt only: 0 of 3 readiness lines met on a dated record as of Dec 24, 2026. This box counts the lines printed on this page only — never a house-wide total, never a payout claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="creator-program-first-payout-receipt-status" id="{{PREFIX}}status" role="status">FIRST-PAYOUT RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var met=0;var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));if(r.getAttribute("data-met")==="yes")met++;});
+st.textContent="FIRST-PAYOUT RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+"), "+met+" MET ON A DATED RECORD \u2014 COUNTED FROM THIS BOX ONLY. NO PAYOUT FIGURE PRINTED. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,6 @@
+.global-debates-fanout-readiness-board{border:2px solid #9AFF2B;background:#000;color:#fff;padding:16px;margin:16px 0}
+.global-debates-fanout-readiness-board-poster{width:100%;height:auto;display:block}
+.global-debates-fanout-readiness-board-title{color:#9AFF2B;font-weight:800;letter-spacing:.08em}
+.global-debates-fanout-readiness-board-rows li{margin:8px 0}
+.global-debates-fanout-readiness-board-note{color:#ddd}
+.global-debates-fanout-readiness-board-status{color:#9AFF2B}

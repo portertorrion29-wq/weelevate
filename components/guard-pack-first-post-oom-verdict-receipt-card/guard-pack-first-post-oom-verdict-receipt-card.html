@@ -1,0 +1,23 @@
+<!-- COMPONENT: guard-pack-first-post-oom-verdict-receipt-card — internal receipt card, never published.
+     Banked as Idea #4015 (builder-update-20min, Dec 24, 2026 02:21 MST), gated on a dated post-01:34 guard-pack verdict; gate met by the Dec 24, 2026 01:36 MST VERDICT RESTARTED record. Built builder-update-20min Dec 24, 2026 03:01 MST; poster Idea #4017.
+     Source: ONLY the Dec 24, 2026 01:34 and 01:36 MST watcher guard pack records in the daily memory.
+     Counts only the rows in this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} GUARD-PACK FIRST POST-OOM VERDICT 01:36 RECEIPT — DEC 24, 2026 (INTERNAL ONLY) Internal receipt only — never published. This card exists because Idea #4002's gate is now met: a dated guard-pack run after the Dec 24, 2026 01:34 MST OOM finished with a VERDICT line. That verdict is printed verbatim below with its date; the OOM no-verdict distinction is kept plain, and no watcher health is claimed beyond that run. Distinct from Idea #3989, which still waits on a clean HEALTHY verdict. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision -->
+<div class="guard-pack-first-post-oom-verdict-receipt-card" id="{{PREFIX}}box">
+  <img class="guard-pack-first-post-oom-verdict-receipt-card-poster" src="assets/guard-pack-first-post-oom-verdict-poster-2026-12-24.png" alt="GUARD-PACK FIRST POST-OOM VERDICT 01:36 poster" width="1200" height="630" loading="lazy">
+  <p class="guard-pack-first-post-oom-verdict-receipt-card-title">GUARD-PACK FIRST POST-OOM VERDICT 01:36 RECEIPT — DEC 24, 2026 (INTERNAL ONLY)</p>
+  <ul class="guard-pack-first-post-oom-verdict-receipt-card-rows">
+    <li data-state="fpv-oom-line">01:34 MST DEC 24, 2026 — the earlier guard-pack run was OOM-killed (signal 9, ~73s, 0 output) and produced NO verdict line; watcher health was unverified in that pass.</li>
+    <li data-state="fpv-first-verdict">01:36 MST DEC 24, 2026 — FIRST POST-OOM VERDICT, verbatim: VERDICT RESTARTED.</li>
+    <li data-state="fpv-dog2">THAT RUN — Dog 2 bit on duplicate watchers (2 instances); oldest pid 15127 kept, pid 15153 killed.</li>
+    <li data-state="fpv-roster">THAT RUN — dead roster legs restarted incl. leg-youtube (pid 15270) and leg-twitch (pid 15277), plus 24 channel/mirror pairs.</li>
+    <li data-state="fpv-stage-null">THAT RUN — stage platform null (none live). No LIVE claimed; no health claimed beyond that run.</li>
+  </ul>
+  <p class="guard-pack-first-post-oom-verdict-receipt-card-note">Internal receipt only — never published. This card exists because Idea #4002's gate is now met: a dated guard-pack run after the Dec 24, 2026 01:34 MST OOM finished with a VERDICT line. That verdict is printed verbatim below with its date; the OOM no-verdict distinction is kept plain, and no watcher health is claimed beyond that run. Distinct from Idea #3989, which still waits on a clean HEALTHY verdict. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="guard-pack-first-post-oom-verdict-receipt-card-status" id="{{PREFIX}}status" role="status">GUARD-PACK FIRST POST-OOM VERDICT RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="GUARD-PACK FIRST POST-OOM VERDICT RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 24, 2026 01:34 + 01:36 MST RECORDS. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

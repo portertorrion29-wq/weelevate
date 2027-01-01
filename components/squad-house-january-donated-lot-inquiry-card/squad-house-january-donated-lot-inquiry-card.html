@@ -1,0 +1,23 @@
+<!-- COMPONENT: squad-house-january-donated-lot-inquiry-card — Idea #4469 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 04:41 MST; poster Idea #4508 (same round, creative surge).
+     January donated-lot inquiry receipt card for Squad House Residence. Inquiry rows fill only
+     from an inquiry's own dated record; no January donated-lot inquiry record is on file as of
+     Dec 27, 2026, so every January row below stands OPEN. $65K plan / $0 raised stated straight.
+     No lot is claimed owned or held — a claim is a position, never a deed. Saves nothing, sends nothing. -->
+<div class="squad-house-january-donated-lot-inquiry-card" id="{{PREFIX}}box">
+  <img class="squad-house-january-donated-lot-inquiry-card-poster" src="assets/squad-house-january-donated-lot-inquiry-poster-2026-12-27.png" alt="LOW SQUAD SQUAD HOUSE JANUARY DONATED-LOT INQUIRIES poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-january-donated-lot-inquiry-card-title">SQUAD HOUSE — JANUARY DONATED-LOT INQUIRY RECEIPTS</p>
+  <ul class="squad-house-january-donated-lot-inquiry-card-rows">
+    <li data-line="jan-inquiry-1" data-state="open-no-record">JANUARY DONATED-LOT INQUIRY 1 — OPEN. No January donated-lot inquiry with its own dated inquiry record is on file as of Dec 27, 2026. This row fills only when a real dated inquiry record lands — never from a verbal lead, a screenshot, or a listing wave.</li>
+    <li data-line="jan-inquiry-2" data-state="open-no-record">JANUARY DONATED-LOT INQUIRY 2 — OPEN. Same rule: who offered what lot, and on what terms, come from the inquiry's own dated record, or the row stays open. Nothing here accepts, holds, or promises a lot.</li>
+    <li data-line="plan-rule" data-state="standing">PLAN, STATED STRAIGHT — Squad House Residence is the $65K plan for 1–2 trailers on one lot, donated RVs first; $0 raised as of Dec 27, 2026. An inquiry is a conversation, not a donation, and a position is never a deed.</li>
+    <li data-line="record-rule" data-state="standing">RECORD RULE — a lot counts only when its own paperwork record exists. Nothing on this card buys, holds, or claims land; a real inquiry record routes to the Squad House review first.</li>
+  </ul>
+  <p class="squad-house-january-donated-lot-inquiry-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-january-donated-lot-inquiry-card-status" id="{{PREFIX}}status" role="status">SQUAD HOUSE DONATED-LOT INQUIRY RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="SQUAD HOUSE DONATED-LOT INQUIRY RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY INQUIRY ROWS OPEN, NO DATED INQUIRY RECORD ON FILE, $65K PLAN / $0 RAISED, NO LOT CLAIMED OWNED OR HELD. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

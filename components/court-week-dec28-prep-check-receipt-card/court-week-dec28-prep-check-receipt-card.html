@@ -1,0 +1,23 @@
+<!-- COMPONENT: court-week-dec28-prep-check-receipt-card — Idea #4482 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 08:41 MST; poster Idea #4594 (same round, creative surge).
+     INTERNAL receipt card for the Dec 28 evening prep check. Held-vs-owed lines printed only from the
+     house record: Dec 29, 2026 court 1 PM MT and NORA Zoom 2 PM MT stand on the record; the case-number /
+     court-paper-photo line stands OPEN (owed, not on file). NO pending-case detail is printed on this card
+     or any public copy — clerks/counsel only. No phone numbers. Saves nothing, sends nothing. -->
+<div class="court-week-dec28-prep-check-receipt-card" id="{{PREFIX}}box">
+  <img class="court-week-dec28-prep-check-receipt-card-poster" src="assets/court-week-dec28-prep-check-poster-2026-12-27.png" alt="COURT-WEEK DEC 28 PREP-CHECK RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="court-week-dec28-prep-check-receipt-card-title">COURT WEEK — DEC 28 PREP-CHECK RECEIPT (INTERNAL)</p>
+  <ul class="court-week-dec28-prep-check-receipt-card-rows">
+    <li data-line="prep-check" data-state="standing">PREP CHECK — the Dec 28, 2026 evening prep check stands on the house schedule. This card is its receipt: lines below print held or owed only from the house record itself.</li>
+    <li data-line="held-dates" data-state="held">HELD — Dec 29, 2026 stands on the record: court at 1:00 PM MT and a NORA Zoom at 2:00 PM MT. No other date, time, or detail is printed from a receipt line.</li>
+    <li data-line="owed-case-number" data-state="open">OWED — OPEN: a case number, or a photo of the court paper, is not on file in the house record. The line stays open until that record itself lands; nothing is invented to fill it.</li>
+    <li data-line="no-case-detail" data-state="standing">NO CASE DETAIL — no pending-case detail is printed on this card or any public copy. Court business runs through clerks and counsel only, never public posts.</li>
+  </ul>
+  <p class="court-week-dec28-prep-check-receipt-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="court-week-dec28-prep-check-receipt-card-status" id="{{PREFIX}}status" role="status">PREP-CHECK RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="PREP-CHECK RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 29 COURT 1 PM MT + NORA ZOOM 2 PM MT HELD, CASE-NUMBER LINE OPEN, NO CASE DETAIL PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

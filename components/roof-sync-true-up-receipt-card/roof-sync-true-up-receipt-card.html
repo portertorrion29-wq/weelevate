@@ -1,0 +1,26 @@
+<!-- COMPONENT: roof-sync-true-up-receipt-card — Roof sync true-up receipt card.
+     Banked as Idea #3926; built builder-update-20min Dec 23, 2026 23:21 MST; poster Idea #3939.
+     Source on record only: stale prints actually named in staging cards that pass — FB Group 408→410
+     hub print named Dec 23 (old print 408 from the Dec 15 record, still showing at the Dec 23 22:41 MST
+     builder check; true figure 410 members on the Dec 23 house record), plus any other true-up named on record.
+     A print is never claimed synced until the public door itself is re-fetched showing the new figure —
+     this round's re-fetch of www.low-squad-website.com prints "410 members" and "334 EPISODES".
+     The card counts only the rows actually in this box (page-local). Saves/sends nothing; no phone numbers; no face image.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="roof-sync-true-up-receipt-card" id="{{PREFIX}}box">
+  <img class="roof-sync-true-up-receipt-card-poster" src="assets/roof-sync-true-up-poster-2026-12-23.png" alt="ROOF SYNC TRUE-UP RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="roof-sync-true-up-receipt-card-title">{{TITLE}}</p>
+  <ul class="roof-sync-true-up-receipt-card-rows">
+    <li data-state="fb-group-408-to-410-synced">FB GROUP 408 → 410 — SYNCED, VERIFIED ON THE PUBLIC DOOR: old print 408 members (Dec 15 record; still showing at the Dec 23, 2026 22:41 MST builder check); true figure 410 members (Dec 23 house record for the Group "elevation in every way ...."). This round's re-fetch of the hub at www.low-squad-website.com prints "410 members" — the true-up closes on the public door itself, by this card's own rule.</li>
+    <li data-state="spotify-334-current">SPOTIFY 334 — CURRENT, NO TRUE-UP OWED: this round's hub re-fetch prints "THE LOW SQUAD PODCAST — 334 EPISODES"; 334 is the true figure on record, printed true.</li>
+    <li data-state="other-true-ups-named-only">OTHER TRUE-UPS NAMED ONLY, NEVER CLAIMED SYNCED: the builder-door TikTok print of 1,415 against 1,418 posts on record (named Dec 19) stays in its named state — not re-fetched this round, not claimed synced. A print is claimed synced only when its own public door is re-fetched showing the new figure.</li>
+    <li data-state="tunnel">TUNNEL: everything tunnels through the one house — low-squad-website.com. Watch, react, go live. Together. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="roof-sync-true-up-receipt-card-note">{{NOTE}}</p>
+  <p class="roof-sync-true-up-receipt-card-status" id="{{PREFIX}}status" role="status">ROOF SYNC TRUE-UP RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="ROOF SYNC TRUE-UP RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE RECORDS NAMED ON THIS CARD AND THIS ROUND'S HUB RE-FETCH ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

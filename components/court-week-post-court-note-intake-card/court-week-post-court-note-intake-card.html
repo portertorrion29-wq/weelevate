@@ -1,0 +1,23 @@
+<!-- COMPONENT: court-week-post-court-note-intake-card — Idea #4463 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 03:01 MST; poster Idea #4468 (same round, creative surge).
+     INTERNAL intake card for notes after the Dec 29, 2026 court + NORA sessions. Rows fill only from a
+     dated note record actually taken that day; held-vs-owed lines carried open until filled.
+     No pending-case detail in this card. Library instance only (components.html, INTERNAL).
+     Saves nothing, sends nothing, never prints LIVE. -->
+<div class="court-week-post-court-note-intake-card" id="{{PREFIX}}box">
+  <img class="court-week-post-court-note-intake-card-poster" src="assets/court-week-post-court-note-intake-poster-2026-12-27.png" alt="LOW SQUAD COURT-WEEK NOTE INTAKE poster" width="1200" height="630" loading="lazy">
+  <p class="court-week-post-court-note-intake-card-title">COURT-WEEK DEC 29 POST-COURT NOTE INTAKE (INTERNAL)</p>
+  <ul class="court-week-post-court-note-intake-card-rows">
+    <li data-line="court-session-dec29" data-state="open-no-note-yet">COURT SESSION — DEC 29, 2026, 1 PM, S-35, JUDGE BLANCH (standing record). State at build (Dec 27, 2026, 03:01 MST): OPEN — the session has not occurred yet and no dated note record from that day exists, so this row is NOT filled. No pending-case detail is printed here or on any public copy.</li>
+    <li data-line="nora-session-dec29" data-state="open-no-note-yet">NORA SESSION — DEC 29, 2026, 2 PM MT, ZOOM (standing record). State at build: OPEN — no dated note record from that day exists yet, so this row is NOT filled.</li>
+    <li data-line="case-number-state" data-state="owed">CASE NUMBER — OWED. The standing record carries the case number (or a photo of the court paper) as still owed, with the prep check set for Dec 28, 2026, about 7:52 PM MT. This intake does not invent, guess, or fill that number.</li>
+    <li data-line="intake-rule" data-state="standing">INTAKE RULE — A row flips from OPEN only when a dated note record actually taken on Dec 29, 2026 is in hand; until then held-vs-owed lines stay carried open exactly as printed. Court business runs through clerks and counsel only, never judges by email.</li>
+  </ul>
+  <p class="court-week-post-court-note-intake-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="court-week-post-court-note-intake-card-status" id="{{PREFIX}}status" role="status">COURT-WEEK NOTE INTAKE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="COURT-WEEK NOTE INTAKE: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 BOTH DEC 29 ROWS OPEN WITH NO NOTE RECORD YET, CASE NUMBER OWED, PREP CHECK DEC 28 ABOUT 7:52 PM MT. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

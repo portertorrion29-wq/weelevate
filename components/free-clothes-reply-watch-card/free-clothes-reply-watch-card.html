@@ -1,0 +1,21 @@
+<!-- COMPONENT: free-clothes-reply-watch-card — Idea #4312 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 01:41 MST; poster Idea #4436 (same round, creative surge).
+     Reply state per door from the 42 inbox ONLY, searched this round Dec 27, 2026 01:42 MST.
+     A door flips to REPLIED only on a reply message actually in the 42 mailbox.
+     Library instance only (components.html). Saves nothing, sends nothing, never prints LIVE. -->
+<div class="free-clothes-reply-watch-card" id="{{PREFIX}}box">
+  <img class="free-clothes-reply-watch-card-poster" src="assets/free-clothes-reply-watch-poster-2026-12-27.png" alt="LOW SQUAD FREE CLOTHES REPLY WATCH poster" width="1200" height="630" loading="lazy">
+  <p class="free-clothes-reply-watch-card-title">FREE CLOTHES — REPLY WATCH, 42 INBOX ONLY (INTERNAL)</p>
+  <ul class="free-clothes-reply-watch-card-rows">
+    <li data-line="295guys" data-state="sent-no-reply">295GUYS — SENT, NO REPLY. Free printed sample tee request sent Dec 23, 2026, 9:02 PM MT from the 42 (subject: Free Printed Sample Request — LOW SQUAD (Salt Lake City, UT)). The 42 mailbox search this round (Dec 27, 2026) returned only that sent message — no reply is in the inbox. $0-only terms were stated in the request; nothing ordered, nothing paid.</li>
+    <li data-line="sunday-cool" data-state="sent-no-reply">SUNDAY COOL — SENT, NO REPLY. Free sample tee request sent Dec 23, 2026, 9:02 PM MT from the 42 (subject: Free Sample Tee Request — LOW SQUAD community group, Salt Lake City UT). The 42 mailbox search this round returned only that sent message — no reply is in the inbox. $0-only terms were stated in the request; nothing ordered, nothing paid.</li>
+    <li data-line="torklaw" data-state="claimed-no-email-reply">TORKLAW FREE RED HAT — CLAIM SUBMITTED, NO EMAIL REPLY FOUND. The claim was submitted Dec 23, 2026 through its web form under the 42 email and the confirmation screen was shown (Dec 23 record). No email matching TorkLaw exists in the 42 mailbox this round — no email reply is claimed, and no shipment is claimed.</li>
+  </ul>
+  <p class="free-clothes-reply-watch-card-note">Watch only: no follow-up was sent this round and nothing was ordered that was not confirmed free — $0 all the way is re-verified before any follow-up. A door flips only on its own reply in the 42 inbox (gated receipt, Idea #4437). Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="free-clothes-reply-watch-card-status" id="{{PREFIX}}status" role="status">FREE CLOTHES REPLY WATCH HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="FREE CLOTHES REPLY WATCH: "+rows.length+" DOORS ON THIS PAGE ("+names.join(" / ")+") \u2014 295GUYS + SUNDAY COOL SENT DEC 23, NO REPLY IN THE 42; TORKLAW CLAIM IN, NO EMAIL REPLY FOUND. NOTHING ORDERED, NOTHING PAID, NO FOLLOW-UP SENT. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

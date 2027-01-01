@@ -1,0 +1,49 @@
+# =====================================================================
+# PROPOSED — NOT LIVE. Same landing rule as the other .proposed
+# workflows: the server git credential and the VM's gh token both
+# lack the `workflow` scope (verified Dec 26, 2026). Place this file
+# via the GitHub web UI (signed-in session) as
+# .github/workflows/self-improve.yml to activate it.
+# Exact steps: WORKFLOW-LANDING.md in this folder.
+#
+# What it does: runs scripts/self-improve.py once a day — the
+# SELF-CHANGING layer Torrion ordered Dec 26, 2026 ("the website
+# updates itself but also changes itself too — better and better").
+# One pass: antenna re-pins (guide pins follow the channels' current
+# live broadcasts), dead-card swaps to verified backups, number
+# true-ups filed as crew proposals, housekeeping (search index,
+# sitemap lastmod, mirror package where its sources exist), a dated
+# changelog entry, and crew proposals for anything outside the safe
+# allowlist. The script makes each improvement as its OWN commit
+# (bot identity, reversible history); this workflow only pushes.
+# checkout uses fetch-depth: 0 because the sitemap step reads
+# per-file git history for lastmod dates.
+#
+# Minutes: ~4 min/day ≈ 120 min/mo (large-repo checkout + ~90
+# public probes). See WORKFLOW-LANDING.md for the combined math.
+# Idempotent: a pass with nothing to fix produces only its
+# changelog commit.
+# =====================================================================
+name: Self-Improve LOW SQUAD Website
+on:
+  schedule:
+    - cron: '47 12 * * *' # daily, 05:47 MST — offset from the other jobs
+  workflow_dispatch:   # manual run button
+permissions:
+  contents: write
+jobs:
+  self-improve:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0 # sitemap lastmod reads per-file git history
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Run the self-improvement pass
+        run: python3 scripts/self-improve.py
+      - name: Push the pass's commits
+        run: |
+          git push || exit 0

@@ -1,0 +1,67 @@
+<!-- COMPONENT: skeleton-loader — branded placeholder cards that hold a shelf's shape while its real cards arrive.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 15:34 MST).
+     What: shows {{COUNT}} clearly-labelled placeholder cards (shimmer bars,
+     aria-hidden, no titles, no counts, no links) in a named shelf, then
+     REMOVES them and reveals the shelf's real cards, which were in the DOM
+     all along. The status line counts the real cards from the DOM itself
+     after the reveal — never typed in ahead of the build. A REPLAY button
+     runs the loading shape again so the pattern can be seen on demand.
+     Tokens (replace every one before shipping):
+       {{PREFIX}}  unique id prefix per instance, e.g. skel-
+       {{TITLE}}   card title
+       {{NOTE}}    plain note copy
+       {{COUNT}}   number of placeholder cards to show (a small integer)
+     Rules:
+       - PLACEHOLDERS ARE NOT CONTENT: no fake titles, counts, posters or
+         doors inside a skeleton card; the word PLACEHOLDER rides each one.
+       - REVEAL IS REMOVAL: placeholders are removed from the DOM, never
+         left standing next to the real cards as fake content.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - TRANSIENT: saves nothing, sends nothing, stores nothing.
+       - MOTION: shimmer stops under prefers-reduced-motion.
+     Styles: .skeleton-loader* rules live in shared style.css (dated
+     section Dec 27, 2026 — skeleton-loader); skeleton-loader.css here
+     is the reference extract. -->
+<div class="skeleton-loader" id="{{PREFIX}}box">
+  <p class="skeleton-loader-title">{{TITLE}}</p>
+  <p class="skeleton-loader-note">{{NOTE}}</p>
+  <div class="skeleton-loader-shelf" id="{{PREFIX}}shelf" data-count="{{COUNT}}"></div>
+  <div class="skeleton-loader-real" id="{{PREFIX}}real" hidden>
+    <!-- REAL CARDS GO HERE — real house doors/cards, in the DOM from the start. -->
+  </div>
+  <p class="skeleton-loader-row"><button type="button" class="skeleton-loader-btn" id="{{PREFIX}}replay">REPLAY THE LOADING SHAPE</button></p>
+  <p class="skeleton-loader-status" id="{{PREFIX}}status" role="status">LOADING SHAPE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}";
+  var shelf = document.getElementById(P + "shelf");
+  var real = document.getElementById(P + "real");
+  var status = document.getElementById(P + "status");
+  var btn = document.getElementById(P + "replay");
+  if (!shelf || !real || !status) return;
+  var n = parseInt(shelf.getAttribute("data-count") || "3", 10);
+  if (!(n > 0)) n = 3;
+  function showShape() {
+    real.hidden = true;
+    shelf.innerHTML = "";
+    for (var i = 0; i < n; i++) {
+      var d = document.createElement("div");
+      d.className = "skeleton-loader-card";
+      d.setAttribute("aria-hidden", "true");
+      d.innerHTML = '<span class="skeleton-loader-bar skeleton-loader-bar-wide"></span><span class="skeleton-loader-bar"></span><span class="skeleton-loader-bar skeleton-loader-bar-short"></span><span class="skeleton-loader-tag">PLACEHOLDER</span>';
+      shelf.appendChild(d);
+    }
+    status.textContent = "LOADING SHAPE ON: " + n + " PLACEHOLDER CARDS HOLD THE SHELF. THEY ARE NOT CONTENT — NO TITLES, NO COUNTS, NO DOORS.";
+  }
+  function reveal() {
+    shelf.innerHTML = "";
+    real.hidden = false;
+    var cards = real.querySelectorAll("a, .skeleton-loader-real-card").length;
+    status.textContent = "SHELF READY: PLACEHOLDERS REMOVED. " + cards + " REAL CARDS ON THIS SHELF, COUNTED FROM THE PAGE ITSELF. NOTHING WAS LEFT STANDING AS FAKE CONTENT.";
+  }
+  if (btn) btn.addEventListener("click", function () { showShape(); setTimeout(reveal, 900); });
+  showShape();
+  setTimeout(reveal, 900);
+})();
+</script>

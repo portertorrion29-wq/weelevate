@@ -1,0 +1,52 @@
+<!-- COMPONENT: connection-status — honest online/offline pill for feed surfaces.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 13:34 MST).
+     What: reads the browser's own connection signal (navigator.onLine +
+     online/offline events) and paints an honest pill: ONLINE when the
+     browser reports a connection, OFFLINE when it reports none. On a
+     change it counts the transition from the events themselves and
+     tells feed visitors plainly that a dropped connection pauses new
+     feed pulls — cards already on the page stay readable. It never
+     claims the house server was reached: the browser signal only.
+     Tokens (replace every one before shipping):
+       {{PREFIX}}  unique id prefix per instance, e.g. conn-
+       {{TITLE}}   card title
+       {{NOTE}}    plain note copy
+       {{DOOR_HREF}} real house door, e.g. feed.html
+       {{DOOR_LABEL}} door label
+     Rules:
+       - BROWSER SIGNAL ONLY: never write that the house, a platform,
+         or any server was contacted or verified by this part.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - TRANSIENT: saves nothing, sends nothing, stores nothing.
+     Styles: .connection-status* rules live in shared style.css (dated
+     section Dec 27, 2026 — connection-status); connection-status.css
+     here is the reference extract. -->
+<div class="connection-status" id="{{PREFIX}}box">
+  <p class="connection-status-title">{{TITLE}}</p>
+  <p class="connection-status-note">{{NOTE}}</p>
+  <p class="connection-status-row"><span class="connection-status-pill" id="{{PREFIX}}pill" data-online="">CHECKING YOUR CONNECTION…</span> <a class="connection-status-door" href="{{DOOR_HREF}}">{{DOOR_LABEL}}</a></p>
+  <p class="connection-status-status" id="{{PREFIX}}status" role="status">CONNECTION HAS NOT BEEN READ YET ON THIS PAGE.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}";
+  var pill = document.getElementById(P + "pill");
+  var status = document.getElementById(P + "status");
+  if (!pill || !status) return;
+  var changes = 0;
+  function paint(reason) {
+    var on = navigator.onLine;
+    pill.setAttribute("data-online", on ? "true" : "false");
+    pill.textContent = on ? "ONLINE — YOUR BROWSER REPORTS A CONNECTION" : "OFFLINE — YOUR BROWSER REPORTS NO CONNECTION";
+    if (reason === "change") {
+      changes += 1;
+      status.textContent = "CONNECTION CHANGED " + changes + (changes === 1 ? " TIME" : " TIMES") + " THIS VISIT — LAST CHANGE: " + (on ? "BACK ONLINE. NEW FEED PULLS CAN RUN AGAIN." : "OFFLINE. NEW FEED PULLS PAUSE; CARDS ALREADY ON THIS PAGE STAY READABLE.") + " SIGNAL IS YOUR BROWSER'S OWN REPORT ONLY.";
+    } else {
+      status.textContent = on ? "YOUR BROWSER REPORTS A CONNECTION ON THIS DEVICE. THIS PART CHECKS NO SERVER AND VERIFIES NO LIVE — IT READS THE BROWSER SIGNAL ONLY." : "YOUR BROWSER REPORTS NO CONNECTION ON THIS DEVICE. CARDS ALREADY ON THIS PAGE STAY READABLE; NEW FEED PULLS PAUSE UNTIL YOU ARE BACK.";
+    }
+  }
+  window.addEventListener("online", function () { paint("change"); });
+  window.addEventListener("offline", function () { paint("change"); });
+  paint("load");
+})();
+</script>

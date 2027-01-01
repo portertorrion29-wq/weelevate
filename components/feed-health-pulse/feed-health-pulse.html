@@ -1,0 +1,46 @@
+<!-- COMPONENT: feed-health-pulse — an honest health count over one named feed shell.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 17:34 MST).
+     What: counts, from the DOM itself, the cards / native videos / iframe
+     players / images inside one named shell, flags images that finished
+     loading broken (complete with zero natural width) and cards with no
+     visible text, and prints the counts plainly. A RE-CHECK button runs
+     the count again. It repairs nothing, hides nothing, and upgrades
+     nothing — a broken thing is reported, never dressed up.
+     Tokens: {{PREFIX}} unique id prefix · {{TITLE}} · {{NOTE}} · {{SHELL}} shell id.
+     Rules:
+       - COUNTS FROM THE DOM ONLY: every number is counted at check time
+         from the named shell; nothing is typed in ahead of the build.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - REPORT, DO NOT HIDE: broken/empty findings stay visible in the
+         status line; the part never removes or swaps a card.
+       - TRANSIENT: saves nothing, sends nothing, stores nothing.
+     Styles: .feed-health-pulse* rules live in shared style.css (dated
+     section Dec 27, 2026 — feed-health-pulse); feed-health-pulse.css
+     here is the reference extract. -->
+<div class="feed-health-pulse" id="{{PREFIX}}box">
+  <p class="feed-health-pulse-title">{{TITLE}}</p>
+  <p class="feed-health-pulse-note">{{NOTE}}</p>
+  <p class="feed-health-pulse-row"><button type="button" class="feed-health-pulse-btn" id="{{PREFIX}}check">RE-CHECK THIS SHELL</button></p>
+  <p class="feed-health-pulse-status" id="{{PREFIX}}status" role="status">HEALTH HAS NOT BEEN COUNTED YET ON THIS PAGE.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}", SHELL = "{{SHELL}}";
+  var status = document.getElementById(P + "status");
+  var btn = document.getElementById(P + "check");
+  if (!status) return;
+  function run() {
+    var shell = document.getElementById(SHELL);
+    if (!shell) { status.textContent = "PULSE UNAVAILABLE: THE NAMED SHELL IS NOT ON THIS PAGE. NOTHING IS CLAIMED."; return; }
+    var cards = shell.querySelectorAll("[data-feed-card], section, article, .card").length;
+    var videos = shell.querySelectorAll("video").length;
+    var players = shell.querySelectorAll("iframe").length;
+    var imgs = shell.querySelectorAll("img");
+    var broken = 0;
+    imgs.forEach(function (im) { if (im.complete && im.naturalWidth === 0) broken++; });
+    status.textContent = "PULSE COUNTED FROM THIS PAGE ITSELF: " + cards + " CARDS · " + videos + " NATIVE VIDEOS · " + players + " IFRAME PLAYERS · " + imgs.length + " IMAGES · " + broken + " BROKEN IMAGES. A COUNT IS NOT A VIEW, A PLAY, OR A LIVE — NOTHING HERE IS UPGRADED.";
+  }
+  if (btn) btn.addEventListener("click", run);
+  run();
+})();
+</script>

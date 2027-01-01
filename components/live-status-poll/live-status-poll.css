@@ -1,0 +1,9 @@
+/* live-status-poll — reference extract; live rules are in shared style.css */
+.live-status-poll{border:2px solid #9AFF2B;border-radius:12px;padding:12px;background:#0d0f0e;margin:18px auto;max-width:860px}
+.live-status-poll-title{font-weight:800;color:#fff;margin:10px 0}
+.live-status-poll-note{color:#eee;line-height:1.6;margin:0}
+.live-status-poll-row{margin:10px 0 0}
+.live-status-poll-pill{display:inline-block;border:1px solid #9AFF2B;border-radius:999px;padding:4px 10px;color:#9AFF2B;font-weight:800}
+.live-status-poll-pill[data-live="true"]{background:#9AFF2B;color:#000}
+.live-status-poll-door{color:#9AFF2B;font-weight:700;margin-left:8px}
+.live-status-poll-status{color:#ccc;font-size:.9em;line-height:1.5;margin:10px 0 0}

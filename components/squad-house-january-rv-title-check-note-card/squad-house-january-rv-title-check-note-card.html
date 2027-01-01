@@ -1,0 +1,25 @@
+<!-- COMPONENT: squad-house-january-rv-title-check-note-card — Idea #4479 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 07:41 MST; poster Idea #4574 (same round, creative surge).
+     Title-check note card for January donated-RV offers on the Squad House route ($65K plan for 1-2
+     trailers on one lot, donated RVs first, $0 raised confirmed). Property hunt waves through 39
+     (Dec 27, 2026) banked 0 claimable-NOW free properties, and no donated-RV offer record carrying a
+     title is on file, so title rows print OPEN. Title lines are noted only from an offer's own record.
+     No RV is claimed owned or held — a claim is a position, never a deed. No phone numbers. Saves
+     nothing, sends nothing. -->
+<div class="squad-house-january-rv-title-check-note-card" id="{{PREFIX}}box">
+  <img class="squad-house-january-rv-title-check-note-card-poster" src="assets/squad-house-january-rv-title-check-poster-2026-12-27.png" alt="SQUAD HOUSE JANUARY RV TITLE-CHECK NOTES poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-january-rv-title-check-note-card-title">SQUAD HOUSE — JANUARY RV TITLE-CHECK NOTES</p>
+  <ul class="squad-house-january-rv-title-check-note-card-rows">
+    <li data-line="title-record" data-state="open">TITLE RECORD — OPEN. No donated-RV offer record carrying a title is on file for January, so no title line is printed or checked on this card. Property hunt waves through 39 (Dec 27, 2026) banked zero claimable-NOW free properties.</li>
+    <li data-line="note-rule" data-state="standing">NOTE RULE — a title line is noted only from the offer's own record: year, make, VIN and title holder exactly as that record carries them. A listing, a photo or a verbal offer is not a title, and no line is invented to fill the note.</li>
+    <li data-line="ownership" data-state="standing">OWNERSHIP — NOT CLAIMED. No RV is claimed owned or held from a note line. A claim is a position, never a deed: Squad House holds no RV and no land until a signed transfer record says so.</li>
+    <li data-line="plan" data-state="standing">PLAN STATED STRAIGHT — Squad House Residence: $65K plan for 1-2 trailers on one lot, donated RVs first, $0 raised confirmed. The title-check note moves no money and files nothing.</li>
+  </ul>
+  <p class="squad-house-january-rv-title-check-note-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-january-rv-title-check-note-card-status" id="{{PREFIX}}status" role="status">RV TITLE-CHECK NOTES HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="RV TITLE-CHECK NOTES: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 TITLE RECORD OPEN, NO RV CLAIMED OWNED OR HELD, POSITION NEVER PRINTED AS A DEED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

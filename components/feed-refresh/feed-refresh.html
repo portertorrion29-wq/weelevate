@@ -1,0 +1,50 @@
+<!-- COMPONENT: feed-refresh — manual re-pull of the river's own data file.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 21:34 MST).
+     What: a RE-PULL THE RIVER button that fetches the house's own
+     feed-data.json with cache:"no-store", counts its entries from the
+     fetched file itself, prints the file's own generated date, and
+     compares the fetched count against the count fetched at page load.
+     If the fetch fails it says so plainly and claims nothing. It never
+     prints LIVE unverified, never invents a post, and swaps no card —
+     a newer count is reported as a count, and the crew's verified
+     card swap stays the build -> checkpoint -> verify flow.
+     Tokens: {{PREFIX}} unique id prefix · {{TITLE}} · {{NOTE}} · {{DATAURL}}.
+     Rules:
+       - COUNTS FROM THE FETCHED FILE ONLY: entry count + generated date
+         come from feed-data.json itself at click time; no number is
+         typed in ahead of the build.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - REPORTS, DOES NOT FABRICATE: a failed fetch prints FAILED plainly.
+       - TRANSIENT: saves nothing, sends nothing beyond the one GET of
+         the house's own data file, stores nothing.
+     Styles: .feed-refresh* rules live in shared style.css (dated section
+     Dec 27, 2026 — feed-refresh); feed-refresh.css here is the extract. -->
+<div class="feed-refresh" id="{{PREFIX}}box">
+  <p class="feed-refresh-title">{{TITLE}}</p>
+  <p class="feed-refresh-note">{{NOTE}}</p>
+  <p class="feed-refresh-row"><button type="button" class="feed-refresh-btn" id="{{PREFIX}}pull">RE-PULL THE RIVER</button></p>
+  <p class="feed-refresh-status" id="{{PREFIX}}status" role="status">THE RIVER HAS NOT BEEN RE-PULLED YET ON THIS PAGE.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}", URL = "{{DATAURL}}";
+  var status = document.getElementById(P + "status");
+  var btn = document.getElementById(P + "pull");
+  if (!status || !btn) return;
+  var base = null;
+  function pull(first) {
+    return fetch(URL, { cache: "no-store" }).then(function (r) { return r.json(); }).then(function (d) {
+      var n = (d && d.entries) ? d.entries.length : 0;
+      var gen = (d && d.generated) ? String(d.generated) : "UNDATED";
+      if (first) { base = n; return; }
+      var delta = (base === null) ? "" : (n === base ? " SAME COUNT AS AT PAGE LOAD — NO NEW ENTRY IN THE DATA FILE YET." : " COUNT MOVED FROM " + base + " TO " + n + " SINCE PAGE LOAD — THE CREW'S VERIFIED CARD SWAP STAYS THE BUILD FLOW, NOTHING WAS FABRICATED HERE.");
+      base = n;
+      status.textContent = "RE-PULL DONE: " + n + " ENTRIES IN feed-data.json, GENERATED " + gen + "." + delta + " A COUNT IS NOT A VIEW, A PLAY, OR A LIVE.";
+    }).catch(function () {
+      if (!first) status.textContent = "RE-PULL FAILED: feed-data.json DID NOT ANSWER. NOTHING IS CLAIMED AND NO CARD WAS CHANGED.";
+    });
+  }
+  pull(true);
+  btn.addEventListener("click", function () { status.textContent = "RE-PULLING THE RIVER DATA FILE NOW…"; pull(false); });
+})();
+</script>

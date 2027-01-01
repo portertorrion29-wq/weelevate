@@ -1,0 +1,32 @@
+<!-- COMPONENT: spotify-batch-tracker-receipt-card — Idea #4139 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built home-base-build-advance-daily Dec 24, 2026 09:40 MST; poster Idea #4194.
+     Receipt card for the NEW Spotify show (LOW SQUAD Podcast, under the 42) ONLY.
+     Every line is carried from the Dec 22/23 record and printed as recorded:
+     Batch 7 done Dec 22; dashboard count 64 episodes (Dec 22 record) and public
+     count 74 published (Dec 23 record) printed SEPARATELY, never merged;
+     Batches 1–3 and 8–11 remain as recorded; 3 episodes removed by automatic
+     review, support appeal filed, official forms awaiting Torrion's attestation,
+     signature and submit — his tap only, never claimed submitted here.
+     Routing law (Torrion, Dec 22, 2026): every scheduled/queued Spotify upload
+     goes to the NEW show only; the old show is backup, gets nothing new, never deleted.
+     The card counts only its own lines on this page. Saves/sends/collects nothing;
+     never prints LIVE; no phone numbers. -->
+<div class="spotify-batch-tracker-receipt-card" id="{{PREFIX}}box">
+  <img class="spotify-batch-tracker-receipt-card-poster" src="assets/spotify-batch-tracker-receipt-poster-2026-12-24.png" alt="NEW SPOTIFY SHOW BATCH TRACKER RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="spotify-batch-tracker-receipt-card-title">{{TITLE}}</p>
+  <ul class="spotify-batch-tracker-receipt-card-rows">
+    <li data-line="batch-7" data-state="done">BATCH 7 — DONE. Landed Dec 22, 2026, as recorded.</li>
+    <li data-line="dashboard-count" data-state="record">DASHBOARD COUNT — 64 EPISODES on the new show's dashboard record, Dec 22, 2026. A dashboard count, printed as a dashboard count.</li>
+    <li data-line="public-count" data-state="record">PUBLIC COUNT — 74 PUBLISHED on the Dec 23, 2026 record. A public count, printed separately from the dashboard count — the two are never merged into one number here.</li>
+    <li data-line="batches-remaining" data-state="remain">BATCHES REMAINING — Batches 1–3 and 8–11 remain, exactly as recorded Dec 22/23. No batch is claimed landed that the record does not name.</li>
+    <li data-line="removals-appeal" data-state="record">REMOVALS + APPEAL — 3 episodes removed by automatic review; support appeal filed; official forms stand pre-filled awaiting Torrion's attestation, signature and submit — his tap only.</li>
+    <li data-line="routing" data-state="law">ROUTING LAW (Torrion, Dec 22, 2026) — every scheduled/queued Spotify upload goes to the NEW show, LOW SQUAD Podcast under the 42, ONLY. The old show is backup: nothing new, never deleted.</li>
+  </ul>
+  <p class="spotify-batch-tracker-receipt-card-note">{{NOTE}}</p>
+  <p class="spotify-batch-tracker-receipt-card-status" id="{{PREFIX}}status" role="status">BATCH TRACKER RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="BATCH TRACKER RECEIPT: "+rows.length+" RECEIPT LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 NEW SHOW ONLY, DASHBOARD AND PUBLIC COUNTS PRINTED SEPARATELY. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,24 @@
+<!-- COMPONENT: rockstar-crew-emblem-verified-receipt — Idea #4087 (banked Dec 24, 2026, work-wave-30min).
+     Built builder-update-20min Dec 24, 2026 06:21 MST; poster Idea #4111.
+     Receipt for the Rockstar crew emblem exactly as verified Dec 23, 2026: Torrion set it
+     himself at his desktop (signed in via Xbox) — black field, neon lime-green roaring bear
+     head; pink helmet demoted to inactive; verified on the crew's public page; open repair
+     closed. No emblem state is printed beyond that verification. The card counts only its
+     own lines on this page. Saves/sends nothing; never prints LIVE; no phone number printed. -->
+<div class="rockstar-crew-emblem-verified-receipt" id="{{PREFIX}}box">
+  <img class="rockstar-crew-emblem-verified-receipt-poster" src="assets/rockstar-crew-emblem-verified-receipt-poster-2026-12-24.png" alt="ROCKSTAR CREW EMBLEM — VERIFIED poster" width="1200" height="630" loading="lazy">
+  <p class="rockstar-crew-emblem-verified-receipt-title">ROCKSTAR CREW EMBLEM — VERIFIED RECEIPT</p>
+  <ul class="rockstar-crew-emblem-verified-receipt-rows">
+    <li data-line="emblem" data-state="verified">EMBLEM — VERIFIED DEC 23, 2026. Black field, neon lime-green roaring bear head. That is the emblem the crew's public page showed at verification — nothing beyond that state is printed here.</li>
+    <li data-line="setter" data-state="torrion">SET BY TORRION HIMSELF. He set it at his own desktop, signed in via Xbox. No one else set it, and no earlier reported state stands in for what he set.</li>
+    <li data-line="helmet" data-state="inactive">PINK HELMET — INACTIVE. The pink helmet emblem is demoted to inactive. It is not the crew emblem and is never printed as the crew emblem.</li>
+    <li data-line="repair" data-state="closed">OPEN REPAIR — CLOSED. The emblem repair that stayed open while the pink helmet still showed is closed on this verification. A line here changes only when a new dated public-page verification changes it. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="rockstar-crew-emblem-verified-receipt-note">Verified receipt only: counted from the lines printed in this box on this page — never a house-wide total, never a crew-membership or in-game claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="rockstar-crew-emblem-verified-receipt-status" id="{{PREFIX}}status" role="status">ROCKSTAR EMBLEM RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="ROCKSTAR EMBLEM RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 EMBLEM VERIFIED DEC 23, 2026, PINK HELMET INACTIVE, OPEN REPAIR CLOSED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

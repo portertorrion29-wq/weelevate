@@ -1,0 +1,26 @@
+<!-- COMPONENT: dailymotion-partner-welcome-state-card — state card.
+     Banked as Idea #3996 (work-wave-hourly Dec 24, 2026 01:24 MST). Built builder-update-20min Dec 24, 2026 01:41 MST; poster Idea #4000.
+     Source: ONLY the record in MEMORY.md / today's daily memory and the access map. Dailymotion Partner welcome
+     emailed Dec 23, 2026 to the Porter 29 account (email, recorded Dec 23). House Dailymotion door on record since
+     Global Signup Wave 1 (Dec 19, 2026): https://www.dailymotion.com/user/lowsquad — Google sign-in (access map).
+     The surge pitch ties a Player ID migration line to the W-21 hit-list lane; no migration is claimed done here.
+     No channel/listing state is claimed beyond the email record; nothing was submitted. Counts only the rows in
+     this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="dailymotion-partner-welcome-state-card" id="{{PREFIX}}box">
+  <img class="dailymotion-partner-welcome-state-card-poster" src="assets/dailymotion-partner-welcome-poster-2026-12-24.png" alt="DAILYMOTION PARTNER WELCOME STATE poster" width="1200" height="630" loading="lazy">
+  <p class="dailymotion-partner-welcome-state-card-title">{{TITLE}}</p>
+  <ul class="dailymotion-partner-welcome-state-card-rows">
+    <li data-state="dm-welcome-emailed-dec23">DEC 23, 2026 — Dailymotion Partner welcome was emailed to the Porter 29 account (email record, Dec 23). The welcome state is printed as emailed only — nothing more is read into it.</li>
+    <li data-state="dm-door-on-record">HOUSE DOOR ON RECORD — https://www.dailymotion.com/user/lowsquad, landed in Global Signup Wave 1 (Dec 19, 2026), Google sign-in per the access map. The door is the record; this card claims no new channel state from it.</li>
+    <li data-state="dm-player-id-migration-line">PLAYER ID MIGRATION — the migration line is tied to the W-21 hit-list lane, exactly as the banked pitch records it. No migration is claimed done on this card.</li>
+    <li data-state="dm-nothing-submitted">NOTHING SUBMITTED — no listing, channel or partner state beyond the Dec 23 welcome email is claimed, and nothing was submitted to Dailymotion by this card.</li>
+  </ul>
+  <p class="dailymotion-partner-welcome-state-card-note">{{NOTE}}</p>
+  <p class="dailymotion-partner-welcome-state-card-status" id="{{PREFIX}}status" role="status">DAILYMOTION PARTNER WELCOME STATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="DAILYMOTION PARTNER WELCOME STATE: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 23, 2026 EMAIL RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

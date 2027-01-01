@@ -1,0 +1,25 @@
+<!-- COMPONENT: on-air-check-receipt-card — On-air check receipt card.
+     Banked as Idea #3906; built builder-update-20min Dec 23, 2026 23:01 MST; poster Idea #3932.
+     Source on record only: the Dec 23, 2026 ~21:59 MST on-air check on record — homepage / live / tv /
+     feeds / wall / creation-studio / squad-agent / omni / nostr-global / global-stages all 200,
+     broadcast / MediaMTX / Owncast active, stage idle, Icecast 8000 + n8n 5678 still closed.
+     Per-surface state printed true from that check only; closed ports named plain; no all-live claim.
+     The card counts only the rows actually in this box (page-local). Saves/sends nothing; no phone numbers; no face image.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="on-air-check-receipt-card" id="{{PREFIX}}box">
+  <img class="on-air-check-receipt-card-poster" src="assets/on-air-check-poster-2026-12-23.png" alt="ON-AIR CHECK RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="on-air-check-receipt-card-title">{{TITLE}}</p>
+  <ul class="on-air-check-receipt-card-rows">
+    <li data-state="surfaces-200">SURFACES 200 ON RECORD: homepage, live, tv, feeds, wall, creation-studio, squad-agent, omni, nostr-global and global-stages all returned 200 in the Dec 23 ~21:59 MST on-air check on record. Printed true from that check only.</li>
+    <li data-state="broadcast-active-stage-idle">BROADCAST ACTIVE, STAGE IDLE: broadcast, MediaMTX and Owncast were active in that check; the stage was idle — no live claimed, no LIVE printed unverified.</li>
+    <li data-state="closed-ports-named">CLOSED PORTS NAMED PLAIN: Icecast 8000 and n8n 5678 were still closed in that check. Named as closed, never dressed as live.</li>
+    <li data-state="tunnel">TUNNEL: everything tunnels through the one house — low-squad-website.com. Watch, react, go live. Together. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="on-air-check-receipt-card-note">{{NOTE}}</p>
+  <p class="on-air-check-receipt-card-status" id="{{PREFIX}}status" role="status">ON-AIR CHECK RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="ON-AIR CHECK RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 23 ~21:59 MST CHECK ON RECORD ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

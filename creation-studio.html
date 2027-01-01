@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>LOW SQUAD // AI CREATION STUDIO</title>
+  <!-- House version, Dec 23 2026: canvas footer domain corrected to the real
+       low-squad-website.com (the paste printed the dead no-hyphen domain);
+       credits pill made honest (built-in tools are free; launchpad doors run
+       on each tool's own free tier). Everything else as supplied. -->
+  <style>
+    body { background:#000; margin:0; font-family:-apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+    .topbar { max-width:1040px; margin:18px auto 0; padding:0 22px; display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:8px; }
+    .topbar a { color:#9AFF2B; text-decoration:none; font-weight:800; font-size:0.85rem; }
+  </style>
+</head>
+<body>
+  <div class="topbar">
+    <a href="/">← LOW SQUAD HOME</a>
+    <a href="/live.html">WATCH LIVE →</a>
+  </div>
+
+  <!-- LOW SQUAD AI CREATION STUDIO (VIDEO, ART, PROMPTS & FLYER GENERATOR) -->
+  <div style="background:#060606; border:2px solid #9AFF2B; border-radius:16px; padding:22px; max-width:1040px; margin:16px auto 24px; font-family:-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; color:#fff;">
+
+    <div style="display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:10px; border-bottom:1px solid #222; padding-bottom:14px; margin-bottom:20px;">
+      <div>
+        <h2 style="color:#9AFF2B; margin:0; font-size:1.4rem; font-weight:900; letter-spacing:0.5px;">LOW SQUAD // AI CREATION STUDIO</h2>
+        <span style="color:#888; font-size:0.82rem;">Generate Videos, Cover Art, Prompts &amp; Promos • Free Squad Tools</span>
+      </div>
+      <span style="background:#111; border:1px solid #9AFF2B; color:#9AFF2B; font-size:0.75rem; font-weight:800; padding:5px 12px; border-radius:999px;">BUILT-IN TOOLS FREE</span>
+    </div>
+
+    <!-- 1. FREE AI VIDEO & MEDIA LAUNCHPAD -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(220px, 1fr)); gap:12px; margin-bottom:24px;">
+      <a href="https://labs.google/fx/tools/flow" target="_blank" rel="noopener" style="background:#111; border:1px solid #262626; border-radius:12px; padding:14px; text-decoration:none; color:#fff; display:block;">
+        <div style="color:#9AFF2B; font-size:0.72rem; font-weight:900;">AI VIDEO + SOUND</div>
+        <div style="font-weight:800; font-size:1rem; margin:4px 0;">Google Flow (Veo)</div>
+        <div style="color:#999; font-size:0.8rem;">Free daily credits on their free tier • Clean clips with audio ↗</div>
+      </a>
+      <a href="https://dreamina.capcut.com" target="_blank" rel="noopener" style="background:#111; border:1px solid #262626; border-radius:12px; padding:14px; text-decoration:none; color:#fff; display:block;">
+        <div style="color:#9AFF2B; font-size:0.72rem; font-weight:900;">DAILY AI CLIPS</div>
+        <div style="font-weight:800; font-size:1rem; margin:4px 0;">Dreamina (Seedance)</div>
+        <div style="color:#999; font-size:0.8rem;">Free daily video &amp; image refills for social cuts ↗</div>
+      </a>
+      <a href="https://www.heygen.com" target="_blank" rel="noopener" style="background:#111; border:1px solid #262626; border-radius:12px; padding:14px; text-decoration:none; color:#fff; display:block;">
+        <div style="color:#9AFF2B; font-size:0.72rem; font-weight:900;">AI AVATAR &amp; VOICE</div>
+        <div style="font-weight:800; font-size:1rem; margin:4px 0;">HeyGen Studio</div>
+        <div style="color:#999; font-size:0.8rem;">Free plan talking avatar &amp; voice promos ↗</div>
+      </a>
+      <a href="https://huggingface.co/spaces" target="_blank" rel="noopener" style="background:#111; border:1px solid #262626; border-radius:12px; padding:14px; text-decoration:none; color:#fff; display:block;">
+        <div style="color:#9AFF2B; font-size:0.72rem; font-weight:900;">UNLIMITED OPEN AI</div>
+        <div style="font-weight:800; font-size:1rem; margin:4px 0;">Hugging Face Spaces</div>
+        <div style="color:#999; font-size:0.8rem;">Run FLUX, Wan 2.2 &amp; music models free in browser ↗</div>
+      </a>
+    </div>
+
+    <!-- 2. BUILT-IN GENERATORS -->
+    <div style="display:grid; grid-template-columns:repeat(auto-fit, minmax(320px, 1fr)); gap:18px;">
+
+      <div style="background:#0d0d0d; border:1px solid #222; border-radius:12px; padding:16px;">
+        <h3 style="color:#9AFF2B; font-size:0.95rem; margin:0 0 8px 0;">🎬 AI VIDEO PROMPT ARCHITECT</h3>
+        <p style="color:#999; font-size:0.82rem; margin:0 0 12px 0;">Type a basic song vibe or scene idea — get a pro camera-ready prompt to paste into Flow, Dreamina, or Wan 2.2.</p>
+
+        <input type="text" id="sceneIdea" placeholder="e.g. Late night studio session in Elevation City" style="width:100%; box-sizing:border-box; background:#000; border:1px solid #333; color:#fff; padding:10px; border-radius:8px; margin-bottom:10px;" />
+        <select id="sceneVibe" style="width:100%; box-sizing:border-box; background:#000; border:1px solid #333; color:#9AFF2B; padding:10px; border-radius:8px; margin-bottom:10px; font-weight:700;">
+          <option value="cyberpunk neon night, low-angle tracking shot, volumetric fog, #9AFF2B lime rim lighting, 35mm anamorphic lens">Style: Neon Night Owl Cinema</option>
+          <option value="raw handheld documentary camera, gritty underground cypher, high contrast monochrome with neon green highlights">Style: Underground Cypher Raw</option>
+          <option value="futuristic open-world metropolis flythrough, glowing skyscrapers, smooth drone FPV shot, 60fps">Style: Elevation City 3D World</option>
+        </select>
+        <button onclick="buildVideoPrompt()" style="width:100%; background:#9AFF2B; color:#000; border:none; padding:10px; border-radius:8px; font-weight:900; cursor:pointer; margin-bottom:10px;">GENERATE PRO VIDEO PROMPT</button>
+
+        <textarea id="promptOutput" rows="4" readonly placeholder="Your enhanced AI video prompt will appear here..." style="width:100%; box-sizing:border-box; background:#000; border:1px solid #262626; color:#9AFF2B; padding:10px; border-radius:8px; font-size:0.85rem;"></textarea>
+        <button onclick="copyPrompt()" style="margin-top:6px; background:#181818; color:#fff; border:1px solid #333; padding:6px 12px; border-radius:6px; font-size:0.78rem; cursor:pointer;">📋 Copy Prompt</button>
+      </div>
+
+      <div style="background:#0d0d0d; border:1px solid #222; border-radius:12px; padding:16px; text-align:center;">
+        <h3 style="color:#9AFF2B; font-size:0.95rem; margin:0 0 8px 0; text-align:left;">🎨 INSTANT COVER ART &amp; FLYER MAKER</h3>
+        <div style="display:flex; gap:8px; margin-bottom:10px;">
+          <input type="text" id="artTitle" value="NIGHT OWL SESSIONS" oninput="drawCoverArt()" placeholder="Track or Event Title" style="flex:1; background:#000; border:1px solid #333; color:#fff; padding:8px 10px; border-radius:8px; font-size:0.85rem;" />
+          <input type="text" id="artSub" value="LIVE 9 PM CT • LOW SQUAD" oninput="drawCoverArt()" placeholder="Artist / Subtitle" style="flex:1; background:#000; border:1px solid #333; color:#fff; padding:8px 10px; border-radius:8px; font-size:0.85rem;" />
+        </div>
+        <canvas id="coverCanvas" width="500" height="500" style="width:100%; max-width:250px; height:auto; border:2px solid #9AFF2B; border-radius:10px; margin:0 auto 10px; display:block;"></canvas>
+        <button onclick="downloadCover()" style="background:#9AFF2B; color:#000; border:none; padding:9px 18px; border-radius:8px; font-weight:900; cursor:pointer; font-size:0.85rem;">⬇ DOWNLOAD PNG COVER</button>
+      </div>
+
+    </div>
+  </div>
+
+<script>
+  function buildVideoPrompt() {
+    const idea = document.getElementById("sceneIdea").value.trim() || "LOW SQUAD crew live on air";
+    const vibe = document.getElementById("sceneVibe").value;
+    document.getElementById("promptOutput").value = idea + ", " + vibe + ", ultra-detailed, photorealistic, dynamic motion, sharp focus, 4k resolution --ar 9:16";
+  }
+
+  function copyPrompt() {
+    const box = document.getElementById("promptOutput");
+    box.select();
+    navigator.clipboard.writeText(box.value);
+  }
+
+  function drawCoverArt() {
+    const canvas = document.getElementById("coverCanvas");
+    const ctx = canvas.getContext("2d");
+    const title = (document.getElementById("artTitle").value || "LOW SQUAD").toUpperCase();
+    const sub = (document.getElementById("artSub").value || "ELEVATION EVERY DAY").toUpperCase();
+
+    ctx.fillStyle = "#050505";
+    ctx.fillRect(0, 0, 500, 500);
+
+    ctx.strokeStyle = "rgba(154, 255, 43, 0.16)";
+    ctx.lineWidth = 1;
+    for (let i = 0; i <= 500; i += 40) {
+      ctx.beginPath(); ctx.moveTo(i, 0); ctx.lineTo(i, 500); ctx.stroke();
+      ctx.beginPath(); ctx.moveTo(0, i); ctx.lineTo(500, i); ctx.stroke();
+    }
+
+    ctx.strokeStyle = "#9AFF2B";
+    ctx.lineWidth = 8;
+    ctx.strokeRect(20, 20, 460, 460);
+
+    ctx.fillStyle = "#9AFF2B";
+    ctx.fillRect(145, 55, 210, 32);
+    ctx.fillStyle = "#000";
+    ctx.font = "900 15px sans-serif";
+    ctx.textAlign = "center";
+    ctx.fillText("LOW SQUAD OFFICIAL", 250, 76);
+
+    ctx.fillStyle = "#ffffff";
+    ctx.font = "900 38px sans-serif";
+    ctx.fillText(title.slice(0, 22), 250, 255);
+
+    ctx.fillStyle = "#9AFF2B";
+    ctx.font = "800 18px sans-serif";
+    ctx.fillText(sub.slice(0, 34), 250, 305);
+
+    ctx.fillStyle = "#888";
+    ctx.font = "700 14px sans-serif";
+    ctx.fillText("LOW-SQUAD-WEBSITE.COM • NOBODY GETS LEFT BEHIND", 250, 445);
+  }
+
+  function downloadCover() {
+    const link = document.createElement("a");
+    link.download = "low-squad-cover.png";
+    link.href = document.getElementById("coverCanvas").toDataURL();
+    link.click();
+  }
+
+  drawCoverArt();
+</script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!-- COMPONENT: github-invite-dec28-expiry-watch — Idea #4088 (banked Dec 24, 2026, work-wave-30min).
+     Built builder-update-20min Dec 24, 2026 06:41 MST; poster Idea #4126.
+     Watch card for the GitHub invite exactly as recorded: accept blocked by the sign-out
+     wall, invite expires Dec 28, 2026. Days-left counted true from this card's own date
+     line (Dec 24, 2026 -> Dec 28, 2026 = 4 days). No acceptance is claimed ahead of it
+     landing. The card counts only its own lines on this page. Saves/sends nothing;
+     never prints LIVE; no phone number printed. -->
+<div class="github-invite-dec28-expiry-watch" id="{{PREFIX}}box">
+  <img class="github-invite-dec28-expiry-watch-poster" src="assets/github-invite-dec28-expiry-watch-poster-2026-12-24.png" alt="GITHUB INVITE — DEC 28 EXPIRY WATCH poster" width="1200" height="630" loading="lazy">
+  <p class="github-invite-dec28-expiry-watch-title">GITHUB INVITE — DEC 28 EXPIRY WATCH</p>
+  <ul class="github-invite-dec28-expiry-watch-rows">
+    <li data-line="expiry" data-state="dec28">EXPIRY — DEC 28, 2026. The GitHub invite expires Dec 28, 2026, per the house record. Counted from this card's date line, Dec 24, 2026, that is 4 days left — the count changes only when a new dated card replaces this one.</li>
+    <li data-line="wall" data-state="blocked">ACCEPT — BLOCKED BY THE SIGN-OUT WALL ONLY. The accept step is blocked by that wall and nothing else is printed as the blocker. No workaround, sign-out churn, or second invite is claimed from this card.</li>
+    <li data-line="acceptance" data-state="not-claimed">ACCEPTANCE — NOT CLAIMED. The invite is not accepted until a dated record says it landed. Until then this watch stands exactly as printed; the gated acceptance receipt (Idea #4127) builds only from that record.</li>
+    <li data-line="ownership" data-state="verified">HOUSE GROUND — ALREADY VERIFIED. Website ownership sits on the 42, verified Dec 22, 2026 (Search Console Owner, Cloudflare main account, Drive switch). This invite is one door, not the house itself. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="github-invite-dec28-expiry-watch-note">Watch card only: counted from the lines printed in this box on this page — never a house-wide total, never an acceptance or membership claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="github-invite-dec28-expiry-watch-status" id="{{PREFIX}}status" role="status">GITHUB INVITE WATCH HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="GITHUB INVITE WATCH: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 EXPIRES DEC 28, 2026, 4 DAYS LEFT FROM DEC 24, ACCEPT BLOCKED BY THE SIGN-OUT WALL, NO ACCEPTANCE CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

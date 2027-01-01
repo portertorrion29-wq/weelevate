@@ -1,0 +1,5 @@
+# linktree-top-door-flip-receipt-card - Idea #4922
+
+Gated flip receipt for the #4530 Linktree top-door receipt card: each of the four top doors flips AS-PUBLISHED -> RE-VERIFIED only on a fresh public read of linktr.ee/lowsquad itself (order + labels off the public page, nothing-deleted checked same read); payout line flips only on a verified payout-state change. Flip state stamped at build: VERIFIED (Fresh public read of linktr.ee/lowsquad, Dec 27, 2026 23:42 MST (no sign-in): THE HOUSE at position 1 exact; a Roku door now stands at position 2; Spotify label at position 3; YouTube at position 4; Squad House Residence stands further down the public list, not in the top four on this read. No payout text on the public page - the payout line does not flip and stands RESTRICTED / $0 as banked.). Rows counted only from the card; no phone numbers; saves/sends nothing.
+Poster: assets/linktree-top-door-flip-receipt-poster-2026-12-27.png (text-only, #9AFF2B on black, no face image, banned grey-beanie asset never used).
+Instances: everywhere.html (prefix ltflip-) + components.html (prefix libltflip-).

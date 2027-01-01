@@ -1,0 +1,24 @@
+<!-- COMPONENT: adsense-not-ready-fix-list-card — AdSense not-ready fix-list card. INTERNAL-ONLY — never published.
+     Banked Dec 23, 2026 — Idea #3885 (Work Wave 30-Min); built builder-update-20min Dec 23, 2026 22:01 MST; poster Idea #3907.
+     Source on record only: Google reviewed and emailed Dec 23, 2026 that the site is not ready to show ads, with issues
+     to fix before re-review; AdSense $0, the 42 (torrionporter42@gmail.com) is Admin, never a second application.
+     No specific issue is invented beyond that record; no re-review submitted; no approval claimed.
+     The card counts only the fix-list rows actually in this box (page-local). Saves/sends nothing; no phone numbers; no face image.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="adsense-not-ready-fix-list-card" id="{{PREFIX}}box">
+  <img class="adsense-not-ready-fix-list-card-poster" src="assets/adsense-not-ready-fix-list-poster-2026-12-23.png" alt="ADSENSE NOT-READY FIX LIST poster" width="1200" height="630" loading="lazy">
+  <p class="adsense-not-ready-fix-list-card-title">{{TITLE}}</p>
+  <ul class="adsense-not-ready-fix-list-card-rows">
+    <li data-state="review-outcome">REVIEW OUTCOME ON RECORD: Google reviewed and emailed Dec 23, 2026 — site not ready to show ads; issues to fix before re-review. Outcome printed true from that email record only.</li>
+    <li data-state="balance-zero">BALANCE TRUE: AdSense $0. No earnings, approval, or payout is claimed by this card.</li>
+    <li data-state="admin-lane">ADMIN LANE: the 42 (torrionporter42@gmail.com) is AdSense Admin on record; never a second application — fixes go through the one existing application only.</li>
+    <li data-state="no-rereview">NO RE-REVIEW SUBMITTED: fixes are worked first; no re-review was submitted by this card and no approval is claimed until Google's own re-review says so.</li>
+  </ul>
+  <p class="adsense-not-ready-fix-list-card-note">{{NOTE}}</p>
+  <p class="adsense-not-ready-fix-list-card-status" id="{{PREFIX}}status" role="status">ADSENSE FIX LIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="ADSENSE FIX LIST: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, STATE FROM THE DEC 23 REVIEW RECORD ONLY. INTERNAL-ONLY, NEVER PUBLISHED. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

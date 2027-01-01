@@ -1,0 +1,24 @@
+<!-- COMPONENT: elevation-city-low-lake-city-zone-staging-card — Idea #4476 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 06:41 MST; poster Idea #4554 (same round, creative surge).
+     Staging receipt card for Elevation City's Low Lake City zone. Playable-vs-staged is printed only from
+     the build's own campaign record (elevation-city.html / games.html, verified this round): the Street
+     Story campaign runs across Low Lake City, Low Wind, Crown City, and Low Sol, with Low Wind playable
+     first; Low Lake City is a staged zone (online worlds staged as zones now, shared leaderboards next).
+     No zone is claimed playable from a staging line alone. Report Bug door carried. Saves nothing, sends nothing. -->
+<div class="elevation-city-low-lake-city-zone-staging-card" id="{{PREFIX}}box">
+  <img class="elevation-city-low-lake-city-zone-staging-card-poster" src="assets/elevation-city-low-lake-city-zone-staging-poster-2026-12-27.png" alt="LOW SQUAD ELEVATION CITY LOW LAKE CITY ZONE STAGING poster" width="1200" height="630" loading="lazy">
+  <p class="elevation-city-low-lake-city-zone-staging-card-title">ELEVATION CITY — LOW LAKE CITY ZONE STAGING RECEIPTS</p>
+  <ul class="elevation-city-low-lake-city-zone-staging-card-rows">
+    <li data-line="low-wind" data-state="playable-first">LOW WIND — PLAYABLE FIRST. The Street Story campaign state printed on this page: Low Wind is playable first, ahead of Low Lake City, Crown City, and Low Sol. That is the campaign record, not a play count.</li>
+    <li data-line="low-lake-city" data-state="staged-not-playable">LOW LAKE CITY — STAGED, NOT PLAYABLE YET. Low Lake City stands as a staged zone on the campaign map. A staging line is a position on the board, never a playable claim — the zone counts playable only when its own build record says so and a playtest passes.</li>
+    <li data-line="zones-rule" data-state="standing">ZONES RULE — Elevation City's online worlds are staged as zones now, with shared leaderboards next. Nothing on this card opens a zone, moves a save, or posts a score.</li>
+    <li data-line="report-bug" data-state="standing">REPORT BUG DOOR — if a step breaks in play, the house door is Report Bug on the game page. A fix counts only when it is re-playtested; the stable public alpha stays live while the next build advances.</li>
+  </ul>
+  <p class="elevation-city-low-lake-city-zone-staging-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="elevation-city-low-lake-city-zone-staging-card-status" id="{{PREFIX}}status" role="status">LOW LAKE CITY ZONE STAGING RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="LOW LAKE CITY ZONE STAGING RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 LOW WIND PLAYABLE FIRST, LOW LAKE CITY STAGED NOT PLAYABLE, NO ZONE CLAIMED PLAYABLE FROM A STAGING LINE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

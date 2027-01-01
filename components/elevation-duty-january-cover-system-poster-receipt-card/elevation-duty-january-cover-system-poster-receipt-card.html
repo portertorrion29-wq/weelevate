@@ -1,0 +1,26 @@
+<!-- COMPONENT: elevation-duty-january-cover-system-poster-receipt-card — Idea #4492 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 11:21 MST; poster Idea #4652 (same round, creative surge).
+     Receipt card for Elevation Duty v0.6 'Cover Is Life'. Cover / crouch / prone states are printed
+     ONLY from the build's own record as carried on games.html: v0.6 carries a full cover system,
+     crouch and prone, and the Sandman's Nightmare Wave, with the standing alpha kit (fullscreen,
+     Report Bug, version + patch notes, progress saves) shown 4 of 4 for Elevation Duty on the
+     games.html record. No dated January regression-pass record is on file, so the January row
+     stands OPEN. No fix is claimed without a re-playtest pass. Poster art is house brand only.
+     No phone numbers. Saves/sends nothing. -->
+<div class="elevation-duty-january-cover-system-poster-receipt-card" id="{{PREFIX}}box">
+  <img class="elevation-duty-january-cover-system-poster-receipt-card-poster" src="assets/elevation-duty-january-cover-system-poster-2026-12-27.png" alt="ELEVATION DUTY JANUARY COVER SYSTEM RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="elevation-duty-january-cover-system-poster-receipt-card-title">ELEVATION DUTY — JANUARY COVER-SYSTEM POSTER RECEIPT CARD</p>
+  <ul class="elevation-duty-january-cover-system-poster-receipt-card-rows">
+    <li data-line="build-record" data-state="v06-cover-is-life">BUILD RECORD, FROM GAMES.HTML ITSELF — Elevation Duty v0.6 'Cover Is Life': a full cover system, crouch and prone, and the Sandman's Nightmare Wave. The stance ladder printed here is cover, crouch, prone — only what the v0.6 build record carries.</li>
+    <li data-line="kit-record" data-state="four-of-four">ALPHA KIT RECORD — games.html shows Elevation Duty 4 of 4 on the standing kit: fullscreen, Report Bug, version + patch notes, progress saves. The Report Bug door is the route for any cover move that does not work as printed.</li>
+    <li data-line="january-regression" data-state="open-no-record">JANUARY REGRESSION PASS — OPEN: no dated January regression-pass record is on file, so no January pass is counted here. A cover state counts only from its own dated regression-pass record.</li>
+    <li data-line="replaytest-rule" data-state="no-fix-without-replaytest">NO FIX CLAIMED WITHOUT A RE-PLAYTEST PASS — a cover, crouch or prone move that does not work as v0.6 prints it is fixed only when it is reproduced and re-playtested. This card claims no fix. The loop never ends: BUILD, RELEASE, PLAY, TEST, FIX, UPGRADE, REPEAT.</li>
+  </ul>
+  <p class="elevation-duty-january-cover-system-poster-receipt-card-note">Counted from the rows in this box only. A row flips only on its own dated record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="elevation-duty-january-cover-system-poster-receipt-card-status" id="{{PREFIX}}status" role="status">ELEVATION DUTY COVER-SYSTEM RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="ELEVATION DUTY COVER-SYSTEM RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 V0.6 COVER IS LIFE RECORD FROM GAMES.HTML; JANUARY REGRESSION ROW OPEN, NO FIX CLAIMED WITHOUT A RE-PLAYTEST PASS. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

@@ -1,0 +1,10 @@
+/* feed-position — reference extract. Live rules are the
+   .feed-position* section in shared style.css (Dec 28, 2026). */
+.feed-position{border:2px solid #9AFF2B;border-radius:12px;padding:12px;background:#0d0f0e;margin:16px 0}
+.feed-position-title{font-weight:800;margin:0 0 6px}
+.feed-position-note{color:#ccc;line-height:1.5;margin:6px 0}
+.feed-position-track{height:10px;background:#222;border-radius:6px;overflow:hidden;margin:10px 0}
+.feed-position-fill{height:100%;width:0;background:#9AFF2B;transition:width .3s}
+.feed-position-row{margin:8px 0 0}
+.feed-position-btn{background:#9AFF2B;color:#000;border:0;border-radius:8px;padding:8px 14px;font-weight:800;cursor:pointer}
+.feed-position-status{color:#ccc;font-size:.9em;line-height:1.5;margin:10px 0 0}

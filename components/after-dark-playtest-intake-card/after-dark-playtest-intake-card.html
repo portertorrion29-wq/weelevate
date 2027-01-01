@@ -1,0 +1,31 @@
+<!-- COMPONENT: after-dark-playtest-intake-card - Idea #4944 (banked Dec 28, 2026 00:01 MST - builder-update-20min).
+     Built builder-update-20min Dec 28, 2026 00:21 MST; poster Idea #4950 (same round, creative surge).
+     INTAKE CARD: takes the FIRST dated Elevation: After Dark playtest record when one lands - zone played,
+     grown-adults-only label seen, defects reproduced in the player's own words, re-playtest slot left OPEN
+     until the pass actually runs. Nothing is pre-filled and nothing is claimed early: at this build NO dated
+     playtest record is banked, so every intake slot stands OPEN / AWAITING FIRST DATED RECORD, matching the
+     receipt card (Idea #4924). Slots counted only from the slots actually on this card. No phone numbers.
+     Saves nothing, sends nothing, never prints LIVE. -->
+<div class="after-dark-playtest-intake-card" id="{{PREFIX}}box">
+  <img class="after-dark-playtest-intake-card-poster" src="assets/after-dark-playtest-intake-poster-2026-12-28.png" alt="ELEVATION: AFTER DARK PLAYTEST PASS-1 INTAKE poster" width="1200" height="630" loading="lazy">
+  <p class="after-dark-playtest-intake-card-title">ELEVATION: AFTER DARK - PLAYTEST PASS-1 INTAKE (INTERNAL)</p>
+  <p class="after-dark-playtest-intake-card-line">This card takes the first dated After Dark playtest record when one lands. Each slot below stays OPEN until its own dated record fills it - the zone played, the grown-adults-only label seen on that pass, and any defect in the player's own words, reproduced only. The re-playtest slot stays OPEN until that pass actually runs.</p>
+  <ul class="after-dark-playtest-intake-card-rows">
+    <li data-state="OPEN">1. ZONE PLAYED - SLOT: OPEN (AWAITING FIRST DATED RECORD - Butcher of Crestline or Sandman of Phoenix, as played)</li>
+    <li data-state="OPEN">2. GROWN-ADULTS-ONLY LABEL SEEN - SLOT: OPEN (recorded only from the pass itself)</li>
+    <li data-state="OPEN">3. DEFECTS IN THE PLAYER'S OWN WORDS - SLOT: OPEN (reproduced only, never paraphrased into a fix)</li>
+    <li data-state="OPEN">4. RE-PLAYTEST SLOT - STATE: OPEN (stays open until the re-playtest pass actually runs)</li>
+  </ul>
+  <p class="after-dark-playtest-intake-card-count" id="{{PREFIX}}count">INTAKE COUNT ON THIS CARD: COUNTED FROM THE CARD ITSELF.</p>
+  <p class="after-dark-playtest-intake-card-line">Pairs with the After Dark alpha playtest receipt card (Idea #4924): the intake takes the record, the receipt counts it. This intake claims no pass, no defect and no fix beyond a dated record that has actually landed.</p>
+  <p class="after-dark-playtest-intake-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="after-dark-playtest-intake-card-note">True numbers as carried: Spotify 334 / DROPS 64 of 200 / 204 channels / FB Group 408 / crew 98. #LOWSQUAD #ElevationAfterDark #AfterDark #TunnelEverything #TunnelVision #FYP</p>
+  <p class="after-dark-playtest-intake-card-status" id="{{PREFIX}}status" role="status">INTAKE READY - SLOTS READ FROM THIS CARD ONLY.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var el=document.getElementById(P+"count");var st=document.getElementById(P+"status");if(!box||!el||!st)return;
+var rows=box.querySelectorAll(".after-dark-playtest-intake-card-rows li");var filled=0;
+rows.forEach(function(r){if(r.getAttribute("data-state")==="FILLED")filled++;});
+el.textContent="INTAKE COUNT ON THIS CARD: "+filled+" OF "+rows.length+" SLOTS FILLED - COUNTED FROM THE SLOTS ACTUALLY ON THIS CARD.";
+st.textContent="INTAKE STATES READ IN YOUR BROWSER FROM THIS CARD ONLY - NOTHING SENT, NOTHING SAVED.";})();
+</script>

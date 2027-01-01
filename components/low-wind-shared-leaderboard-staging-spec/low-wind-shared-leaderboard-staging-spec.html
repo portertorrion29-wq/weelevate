@@ -1,0 +1,22 @@
+<!-- COMPONENT: low-wind-shared-leaderboard-staging-spec — Idea #4309 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 00:41 MST; poster Idea #4410 (same round, creative surge).
+     STAGING SPEC ONLY: online worlds are staged as zones now, shared leaderboards are next.
+     No leaderboard exists, serves, or is claimed anywhere until it verifies on a public door.
+     Library instance only (components.html) — never wired to a public visitor page as a live board. -->
+<div class="low-wind-shared-leaderboard-staging-spec" id="{{PREFIX}}box">
+  <img class="low-wind-shared-leaderboard-staging-spec-poster" src="assets/low-wind-leaderboard-staging-poster-2026-12-27.png" alt="LOW SQUAD LOW WIND LEADERBOARD STAGING poster" width="1200" height="630" loading="lazy">
+  <p class="low-wind-shared-leaderboard-staging-spec-title">LOW WIND — SHARED LEADERBOARD STAGING SPEC — NOT LIVE</p>
+  <ul class="low-wind-shared-leaderboard-staging-spec-rows">
+    <li data-line="state" data-state="staged">STATE — ZONES NOW, LEADERBOARDS NEXT. Elevation City / Low Wind is public alpha with progress saves and online worlds staged as zones. The shared leaderboard is the next lane, not a landed one — this spec stages it, it does not ship it.</li>
+    <li data-line="data" data-state="spec-only">DATA THE BOARD WOULD HOLD — SPEC ONLY. A future shared board would hold only: player-chosen display name, zone, score, and the game version the score was set on. Nothing else. No score is collected, transmitted, or stored by this card.</li>
+    <li data-line="on-device" data-state="held">ON-DEVICE STAYS ON-DEVICE. Until the shared lane is built and verified on a public door, every score and save stays on the visitor's own device, exactly as the games run today. No upload happens by visiting, playing, or reading this spec.</li>
+    <li data-line="claim-rule" data-state="standing">CLAIM RULE — STANDING. No leaderboard, ranking, or shared score is ever printed as live until the board itself serves publicly and a dated public fetch verifies it. The gated receipt (Idea #4411) builds only from that fetch.</li>
+  </ul>
+  <p class="low-wind-shared-leaderboard-staging-spec-note">Staging spec only: counted from the lines printed in this box on this page — never a house-wide total, never a leaderboard claim. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="low-wind-shared-leaderboard-staging-spec-status" id="{{PREFIX}}status" role="status">LOW WIND LEADERBOARD STAGING SPEC HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="LOW WIND LEADERBOARD SPEC: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 STAGED, NOT LIVE; SCORES STAY ON-DEVICE; NO LEADERBOARD CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

@@ -1,0 +1,28 @@
+<!-- COMPONENT: creator-ad-slot-map — Idea #4037 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 03:21 MST; poster Idea #4039.
+     Honest state ONLY from the house record: Google reviewed the site Dec 23, 2026 and
+     emailed it is not ready to show ads, issues to fix before re-review; AdSense $0, 42 Admin,
+     never a second application. No ad unit is live. No rate is promised.
+     Slots are a MAP of where a tasteful placement could sit — never covering content,
+     never a popunder (standing rule: NEVER popunders with AdSense).
+     Counts only the rows in this box. Saves/sends nothing; no phone numbers. -->
+<div class="creator-ad-slot-map" id="{{PREFIX}}box">
+  <img class="creator-ad-slot-map-poster" src="assets/creator-ad-slot-map-poster-2026-12-24.png" alt="CREATOR PROGRAM TASTEFUL AD SLOT MAP poster" width="1200" height="630" loading="lazy">
+  <p class="creator-ad-slot-map-title">CREATOR PROGRAM — TASTEFUL AD SLOT MAP</p>
+  <ul class="creator-ad-slot-map-rows">
+    <li data-state="adsense-not-ready-dec23">NOT READY — Google reviewed low-squad-website.com and emailed Dec 23, 2026 that the site is not ready to show ads, with issues to fix before re-review. $0. No second application — ever.</li>
+    <li data-state="no-ad-unit-live">NO AD UNIT LIVE — no ad unit, slot fill, or placement is live on any house page today. This map names future slots only; it displays no ad.</li>
+    <li data-state="slot-below-content">SLOT: BELOW THE CONTENT — a placement may sit under a page's main content, after the piece itself. It never covers, interrupts, or replaces the content.</li>
+    <li data-state="slot-between-sections">SLOT: BETWEEN SECTIONS — a placement may sit in the gap between two finished sections, in the house card pattern, labelled as an ad when it ever runs.</li>
+    <li data-state="slot-sponsor-door">SLOT: THE SPONSOR DOOR — businesses knock at sponsor.html; placements agreed there fund the creator pool alongside this program.</li>
+    <li data-state="never-popunder">NEVER — no popunders, no overlay that covers the stage or the feed, no ad printed as house content. Tasteful or nothing.</li>
+    <li data-state="no-rates-promised">NO RATES PROMISED — no rate, price, split, or payout figure is promised before it is set. Creator payouts ride OnePay when the pool is real.</li>
+  </ul>
+  <p class="creator-ad-slot-map-note">Slot map only: AdSense not ready (Google, Dec 23, 2026), $0, no ad unit live, no rates promised. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="creator-ad-slot-map-status" id="{{PREFIX}}status" role="status">CREATOR AD SLOT MAP HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="CREATOR AD SLOT MAP: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. NO AD UNIT LIVE. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

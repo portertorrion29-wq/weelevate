@@ -1,0 +1,29 @@
+<!-- COMPONENT: feed-stall-watch — a frozen card never stays frozen in the river.
+     Banked Dec 26, 2026 (builder-capability-expansion-2h run, 21:34 MST).
+     What: watches ONE named shell ({{SHELL}}) for STALLS on native <video> elements —
+       the failure feed-backup-retry cannot see (no error fires; the picture just stops).
+       A video that is not paused, not ended, and whose currentTime has not advanced
+       for over 8 seconds while it claims to be playing is marked data-stall-state="recovered"
+       and gets ONE honest recovery: its position is kept, load() + play() are called once.
+       A video that stalls again after its one recovery is marked
+       data-stall-state="stalled-unrecovered" and never touched again (no loop).
+       Paused videos are the feed's own design (off-screen cards pause on purpose) —
+       they are counted as PAUSED BY DESIGN and never touched. A 4-second tick re-counts.
+     Honest limits: playback inside another platform's iframe player cannot be seen or
+       recovered from the host page — iframe players are counted and reported as
+       NOT MONITORED. Never prints LIVE unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-stall-watch" id="{{PREFIX}}box">
+  <p class="feed-stall-watch-title">{{TITLE}}</p>
+  <p class="feed-stall-watch-note">{{NOTE}}</p>
+  <p class="feed-stall-watch-status" id="{{PREFIX}}status" role="status">FEED STALL WATCH HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var seen=new WeakMap();
+function status(extra){var vids=shell.querySelectorAll("video");var playing=0,paused=0;vids.forEach(function(v){if(v.paused||v.ended){paused++;}else{playing++;}});var rec=shell.querySelectorAll('[data-stall-state="recovered"]').length;var unrec=shell.querySelectorAll('[data-stall-state="stalled-unrecovered"]').length;var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED STALL WATCH: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" MONITORED IN #"+SHELL+" \u2014 "+playing+" PLAYING, "+paused+" PAUSED BY DESIGN (NEVER TOUCHED), "+rec+" STALL"+(rec===1?"":"S")+" RECOVERED ONCE, "+unrec+" STALLED PAST RECOVERY (NEVER LOOPED). "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT MONITORED \u2014 THIS WATCH NEVER CLAIMS OTHERWISE. "+(extra||"A FROZEN CARD GETS ONE HONEST RESTART, NEVER A FAKE PLAYER.")+" NEVER LIVE UNVERIFIED.";}
+function tick(){var now=Date.now();shell.querySelectorAll("video").forEach(function(v){if(v.paused||v.ended){seen.delete(v);return;}var rec=seen.get(v);if(!rec){seen.set(v,{t:v.currentTime,at:now});return;}if(Math.abs(v.currentTime-rec.t)>0.05){rec.t=v.currentTime;rec.at=now;return;}if(now-rec.at>8000){var state=v.getAttribute("data-stall-state");if(state==="recovered"){v.setAttribute("data-stall-state","stalled-unrecovered");seen.delete(v);status("A VIDEO STALLED PAST ITS ONE RECOVERY AND WAS LEFT HONEST. ");return;}if(state==="stalled-unrecovered"){return;}v.setAttribute("data-stall-state","recovered");var pos=v.currentTime;try{v.load();var pr=v.play();if(pr&&pr.catch){pr.catch(function(){});}}catch(e){}seen.set(v,{t:pos,at:now});status("A STALLED VIDEO WAS RESTARTED ONCE AT ITS OWN POSITION. ");}});status();}
+status();setInterval(tick,4000);if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

@@ -1,0 +1,27 @@
+<!-- COMPONENT: squad-house-tracker-snapshot-card — Idea #4130 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 07:41 MST; poster Idea #4152.
+     Dated snapshot of the Squad House Residence tracker exactly as it prints:
+     $65K plan / $0 raised, one to two trailers on one lot — the same line the
+     tracker on squad-house.html itself carries, re-verified on the public hub
+     and DBMG this morning (07:34 MST check). Donated routes listed as recorded;
+     Homes On Wheels Alliance declined Dec 23, 2026 (cannot provide, broker or
+     promote donated RVs) — printed honest, never hidden. A position is never a
+     deed. The card counts only its own lines on this page. Saves/sends nothing;
+     never prints LIVE; no phone number. -->
+<div class="squad-house-tracker-snapshot-card" id="{{PREFIX}}box">
+  <img class="squad-house-tracker-snapshot-card-poster" src="assets/squad-house-tracker-snapshot-poster-2026-12-24.png" alt="SQUAD HOUSE — $65K TRACKER SNAPSHOT poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-tracker-snapshot-card-title">SQUAD HOUSE — $65K TRACKER SNAPSHOT</p>
+  <ul class="squad-house-tracker-snapshot-card-rows">
+    <li data-line="plan" data-state="65k">PLAN — $65K, ONE TO TWO TRAILERS ON ONE LOT. The plan line exactly as the Squad House Residence tracker prints it on squad-house.html, unchanged since the house first printed it.</li>
+    <li data-line="raised" data-state="zero">RAISED — $0. The raised figure exactly as the live tracker itself shows this pass — re-verified on the public hub and the DBMG page this morning. No raised figure is printed anywhere on this card that the tracker does not carry.</li>
+    <li data-line="routes" data-state="recorded">ROUTES — AS RECORDED. Donated RVs first; donated trailer and lot leads run through the LOT FIT CHECKLIST on the official record. Homes On Wheels Alliance declined on Dec 23, 2026 — it cannot provide, broker or promote donated RVs; that door is printed closed, never dressed up.</li>
+    <li data-line="honesty" data-state="no-deed">HONESTY — POSITION, NEVER A DEED. A claim, an offer or a position is never printed as land owned; only the official record and finished paperwork make a lot ours. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="squad-house-tracker-snapshot-card-note">Snapshot only: counted from the lines printed in this box on this page — never a house-wide total, never a dollar or deed claim beyond the tracker itself. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-tracker-snapshot-card-status" id="{{PREFIX}}status" role="status">SQUAD HOUSE TRACKER SNAPSHOT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="SQUAD HOUSE TRACKER SNAPSHOT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 $65K PLAN, $0 RAISED AS THE TRACKER PRINTS IT, POSITION NEVER A DEED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

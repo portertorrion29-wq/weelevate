@@ -1,0 +1,28 @@
+<!-- COMPONENT: academy-january-second-chance-cohort-countdown-card — Idea #4510 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 16:41 MST; poster Idea #4780 (same round, creative surge).
+     Countdown card for the Inmates to Entrepreneurs cohort. Dates print ONLY from the banked
+     acceptance record (confirmed by email Dec 14, 2026): free 8-week course, Feb 2 – Mar 23, 2027,
+     Tuesdays on Zoom, invite-only — no Zoom link or passcode is ever printed here. The day count is
+     COMPUTED LIVE in the visitor's browser from the Feb 2, 2027 start date, never typed in. No
+     enrollment is claimed from a card line. No phone numbers. Saves/sends nothing. -->
+<div class="academy-january-second-chance-cohort-countdown-card" id="{{PREFIX}}box">
+  <img class="academy-january-second-chance-cohort-countdown-card-poster" src="assets/academy-january-second-chance-cohort-countdown-poster-2026-12-27.png" alt="ACADEMY JANUARY SECOND-CHANCE COHORT COUNTDOWN poster" width="1200" height="630" loading="lazy">
+  <p class="academy-january-second-chance-cohort-countdown-card-title">ACADEMY — JANUARY SECOND-CHANCE COHORT COUNTDOWN CARD</p>
+  <ul class="academy-january-second-chance-cohort-countdown-card-rows">
+    <li data-line="cohort-record" data-state="from-acceptance-record">THE COHORT, FROM ITS ACCEPTANCE RECORD ONLY: Inmates to Entrepreneurs — the free 8-week course for people with a criminal background starting or growing a business. Acceptance confirmed by email Dec 14, 2026. No date, time or detail prints here beyond that record.</li>
+    <li data-line="dates" data-state="feb2-mar23-2027-tuesdays">THE DATES, AS RECORDED: Feb 2 – Mar 23, 2027, Tuesdays on Zoom. The countdown below counts to the Feb 2, 2027 start and is computed live from that recorded date — it is a calendar count, never an enrollment count.</li>
+    <li data-line="zoom-door" data-state="invite-only-no-link">ZOOM IS INVITE-ONLY: this card prints no Zoom link and no passcode, ever. The cohort room opens by invitation through the program's own door; a card line never admits anybody.</li>
+    <li data-line="enrollment" data-state="not-claimed">NO ENROLLMENT CLAIMED FROM A CARD LINE: this countdown never claims a seat, a signup or a class size. Enrollment counts only from the program's own dated record.</li>
+    <li data-line="january-prep" data-state="prep-open">JANUARY IS THE PREP MONTH: the Academy carries the cohort countdown through January so the second-chance road is in the open before day one — watch, react, go live, together.</li>
+  </ul>
+  <p class="academy-january-second-chance-cohort-countdown-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="academy-january-second-chance-cohort-countdown-card-note">Countdown computed live on this page from the recorded Feb 2, 2027 start date only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #SecondChance #TunnelEverything #TunnelVision</p>
+  <p class="academy-january-second-chance-cohort-countdown-card-status" id="{{PREFIX}}status" role="status">COHORT COUNTDOWN HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+var start=new Date(2027,1,2);var now=new Date();var today=new Date(now.getFullYear(),now.getMonth(),now.getDate());
+var days=Math.round((start-today)/86400000);var when=days>0?days+" DAYS TO THE FEB 2, 2027 START":(days===0?"THE COHORT STARTS TODAY — FEB 2, 2027":"THE FEB 2, 2027 START DATE HAS PASSED ON THIS CALENDAR");
+st.textContent="COHORT COUNTDOWN: "+when+", COMPUTED LIVE FROM THE RECORDED START DATE. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") — ZOOM INVITE-ONLY, NO LINK OR PASSCODE PRINTED, NO ENROLLMENT CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

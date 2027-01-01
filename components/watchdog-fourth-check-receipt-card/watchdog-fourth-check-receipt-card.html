@@ -1,0 +1,30 @@
+<!-- COMPONENT: watchdog-fourth-check-receipt-card — internal-only receipt card.
+     Banked as Idea #3972 (builder-update-20min Dec 24, 2026 00:41 MST). Built builder-update-20min Dec 24, 2026 01:01 MST; poster Idea #3981.
+     Source: ONLY the Dec 24, 2026 00:35 and 00:39 MST watchdog records in today's daily memory, plus the 00:41 MST
+     builder round's verified-alive check. 00:35: a single watchdog-pack.py run was OOM-killed (signal 9, ~126s, no
+     stdout/verdict); its report was NOT updated — still the 2026-12-24 07:23 UTC sweep (896 dogs, 6 dead both-agree,
+     48 disputed); no NEW dead items could be confirmed from that run; no restart/kill/publish/edit taken. 00:39: a
+     single guard-pack.py run was OOM-killed (signal 9, ~237s, no stdout, no VERDICT line, oomKills 3); watcher
+     health unverified in that run, no manual restart taken per pack rules; auto-stage-state.json platform null.
+     00:41: the builder round verified auto-stage alive pid 34586, stage idle (platform null), MediaMTX UP pid 10289.
+     INTERNAL receipt: staging instances only, never pushed to the live domain as a public claim. Counts only the
+     rows in this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="watchdog-fourth-check-receipt-card" id="{{PREFIX}}box">
+  <img class="watchdog-fourth-check-receipt-card-poster" src="assets/watchdog-fourth-check-receipt-poster-2026-12-24.png" alt="WATCHDOG FOURTH-CHECK RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="watchdog-fourth-check-receipt-card-title">{{TITLE}}</p>
+  <ul class="watchdog-fourth-check-receipt-card-rows">
+    <li data-state="check-0035-pack-oom">00:35 MST DEC 24, 2026 — FOURTH DATED CHECK: a single watchdog-pack.py run was OOM-killed (signal 9, ~126s, no stdout, no verdict). Its report was NOT updated — it still shows the 2026-12-24 07:23 UTC sweep (896 dogs, 6 dead both-agree, 48 disputed).</li>
+    <li data-state="check-0035-no-new-dead">00:35 RESULT, PRINTED PLAIN: no NEW dead items could be confirmed from that run, and no restart, kill, publish or edit was taken per pack rules. An OOM-killed run is a failed check, never a clean bill of health.</li>
+    <li data-state="check-0039-guard-oom">00:39 MST: a single guard-pack.py run was also OOM-killed (signal 9, ~237s, no stdout, no VERDICT line, oomKills 3). Watcher health was unverified in that run and no manual restart was taken per pack rules; auto-stage-state.json platform stayed null (nobody live).</li>
+    <li data-state="check-0041-alive">00:41 MST BUILDER ROUND: auto-stage verified alive as PID 34586 with the stage idle (platform null — no LIVE claimed), and MediaMTX UP pid 10289 (1935 / 8888 / 8889 open). That is the last verified-alive check this card may cite.</li>
+    <li data-state="check-pattern">THE PATTERN, NAMED NOT HIDDEN: three watcher deaths at 00:10 / 00:15 / 00:20, then two pack runs OOM-killed at 00:35 / 00:39 with no verdicts. The follow-up this card calls for is a pack run that finishes and prints a verdict — until one does, no health is claimed beyond the 00:41 check.</li>
+  </ul>
+  <p class="watchdog-fourth-check-receipt-card-note">{{NOTE}}</p>
+  <p class="watchdog-fourth-check-receipt-card-status" id="{{PREFIX}}status" role="status">WATCHDOG FOURTH-CHECK RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="WATCHDOG FOURTH-CHECK RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 24 00:35-00:41 MST RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

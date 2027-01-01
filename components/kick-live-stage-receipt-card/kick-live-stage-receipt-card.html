@@ -1,0 +1,25 @@
+<!-- COMPONENT: kick-live-stage-receipt-card — Idea #4298 (banked Dec 26, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 26, 2026 20:41 MST; poster Idea #4315.
+     Receipt stated exactly from the watcher record for Dec 26, 2026: live-status.json at
+     2026-12-27 03:41:39 UTC (Dec 26, 2026 20:41 MST) carries mode live, holder kick, sticky kick,
+     platforms.kick state live with strength dual — signals api_livestream live + api_channel live;
+     the auto-stage record for the night is platform kick at 2026-12-27 01:32:30 UTC, and /live
+     printed LIVE NOW — CONFIRMED ON KICK. No view count, no replay claim, nothing beyond the record.
+     Saves/sends/collects nothing; no phone numbers. -->
+<div class="kick-live-stage-receipt-card" id="{{PREFIX}}box">
+  <img class="kick-live-stage-receipt-card-poster" src="assets/kick-live-stage-receipt-poster-2026-12-26.png" alt="LOW SQUAD KICK LIVE STAGE RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="kick-live-stage-receipt-card-title">KICK LIVE STAGE — RECEIPT — DEC 26, 2026</p>
+  <ul class="kick-live-stage-receipt-card-rows">
+    <li data-line="platform" data-state="live">PLATFORM — KICK HOLDS THE STAGE. live-status.json (2026-12-27 03:41:39 UTC / Dec 26, 2026 20:41 MST) carries mode LIVE, holder KICK, sticky KICK — the session holder keeps the spotlight until its own stream is confirmed ended.</li>
+    <li data-line="signals" data-state="live">SIGNALS — DUAL, CROSS-CHECKED. platforms.kick reads state LIVE with strength DUAL: api_livestream LIVE + api_channel LIVE. That dual confirmation is the only basis for the LIVE line on this receipt.</li>
+    <li data-line="stage" data-state="standing">STAGE RECORD — AUTO-STAGE PLATFORM KICK at 2026-12-27 01:32:30 UTC for this night, and the public /live page printed LIVE NOW — CONFIRMED ON KICK. The stage player is player.kick.com/torrion29 as carried by the watcher record.</li>
+    <li data-line="limits" data-state="standing">LIMITS — NO VIEW COUNT, NO REPLAY CLAIM. This receipt claims nothing beyond the watcher record above: no viewer numbers, no replay or VOD claim, no other platform's state widened from Kick's. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="kick-live-stage-receipt-card-note">Receipt card only: counted from the lines printed in this box on this page — never a house-wide total, never a viewer claim. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="kick-live-stage-receipt-card-status" id="{{PREFIX}}status" role="status">KICK LIVE STAGE RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="KICK LIVE STAGE RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: KICK HOLDS THE STAGE, DUAL SIGNALS LIVE (API LIVESTREAM + API CHANNEL), NO VIEW COUNT, NO REPLAY CLAIM. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

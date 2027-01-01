@@ -1,0 +1,19 @@
+/* skeleton-loader — reference extract. Live rules are the
+   .skeleton-loader* section in shared style.css (Dec 27, 2026). */
+.skeleton-loader{border:2px solid #9AFF2B;border-radius:12px;padding:12px;background:#0d0f0e}
+.skeleton-loader-title{font-weight:800;margin:0 0 6px}
+.skeleton-loader-note{color:#ccc;line-height:1.5;margin:6px 0}
+.skeleton-loader-shelf{display:grid;gap:10px;margin:10px 0}
+.skeleton-loader-card{border:1px solid #333;border-radius:10px;padding:12px;background:#111}
+.skeleton-loader-bar{display:block;height:12px;border-radius:6px;background:#2a2d2a;margin:8px 0;animation:skeleton-loader-pulse 1.1s ease-in-out infinite alternate}
+.skeleton-loader-bar-wide{width:92%}
+.skeleton-loader-bar-short{width:48%}
+.skeleton-loader-tag{color:#9AFF2B;font-size:.78em;font-weight:700;letter-spacing:.12em}
+@keyframes skeleton-loader-pulse{from{opacity:.45}to{opacity:1}}
+@media (prefers-reduced-motion: reduce){.skeleton-loader-bar{animation:none}}
+.skeleton-loader-real{display:grid;gap:10px;margin:10px 0}
+.skeleton-loader-real[hidden]{display:none}
+.skeleton-loader-real-card{border:1px solid #9AFF2B;border-radius:10px;padding:12px;color:#fff;text-decoration:none;display:block}
+.skeleton-loader-row{margin:8px 0 0}
+.skeleton-loader-btn{background:#9AFF2B;color:#000;border:0;border-radius:8px;padding:8px 14px;font-weight:800;cursor:pointer}
+.skeleton-loader-status{color:#ccc;font-size:.9em;line-height:1.5;margin:10px 0 0}

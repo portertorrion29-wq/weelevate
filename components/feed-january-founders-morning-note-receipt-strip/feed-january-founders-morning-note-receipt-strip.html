@@ -1,0 +1,25 @@
+<!-- COMPONENT: feed-january-founders-morning-note-receipt-strip — Idea #4493 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 11:41 MST; poster Idea #4665 (same round, creative surge).
+     Receipt strip for the Founder's Morning Note slot on THE FEED. Each dated card is counted
+     ONLY from its own banked founder-quote record (the banked pool carried on the Boss Quote
+     Board and the house record, word for word). The slot rotates; nothing is invented, no
+     paraphrase is printed as a quote, and no note is claimed posted from a strip line alone.
+     No dated January morning-note record is on file — January has not run — so the January
+     rows stand OPEN. No phone numbers. Saves/sends nothing. -->
+<div class="feed-january-founders-morning-note-receipt-strip" id="{{PREFIX}}box">
+  <img class="feed-january-founders-morning-note-receipt-strip-poster" src="assets/feed-january-founders-morning-note-poster-2026-12-27.png" alt="FEED JANUARY FOUNDER'S MORNING NOTE RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="feed-january-founders-morning-note-receipt-strip-title">THE FEED — JANUARY FOUNDER'S MORNING NOTE RECEIPTS</p>
+  <ul class="feed-january-founders-morning-note-receipt-strip-rows">
+    <li data-line="banked-record" data-state="banked-only">BANKED RECORD ONLY — the morning note draws only from banked founder-quote records, word for word from the Boss Quote Board and the house record. A line that is not banked does not enter the slot, and no paraphrase is printed as a quote.</li>
+    <li data-line="january-rows" data-state="open-no-record">JANUARY ROWS — OPEN: no dated January Founder's Morning Note record is on file, so no January note is counted here. January has not run; an open row is a slot, never a note served.</li>
+    <li data-line="rotation-rule" data-state="own-record-only">ROTATION RULE — the slot rotates through the banked pool, and each dated card counts only from its own banked founder-quote record for that date. The strip count prints true only after a fill.</li>
+    <li data-line="no-post-claim" data-state="no-note-claimed-posted">NO NOTE CLAIMED POSTED FROM A STRIP LINE — this strip records the slot's own receipts only. No morning note is claimed posted, rotated, or seen from a strip line alone.</li>
+  </ul>
+  <p class="feed-january-founders-morning-note-receipt-strip-note">Counted from the rows in this box only. A row flips only on its own dated record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="feed-january-founders-morning-note-receipt-strip-status" id="{{PREFIX}}status" role="status">FEED JANUARY FOUNDER'S MORNING NOTE RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="FEED JANUARY FOUNDER'S MORNING NOTE RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 BANKED FOUNDER-QUOTE RECORDS ONLY, ROTATING, JANUARY ROWS OPEN, NOTHING INVENTED, NO NOTE CLAIMED POSTED FROM THIS STRIP. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

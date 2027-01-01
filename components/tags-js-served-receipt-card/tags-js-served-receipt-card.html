@@ -1,0 +1,27 @@
+<!-- COMPONENT: tags-js-served-receipt-card — Idea #4352 (banked Dec 26, 2026, builder-update-20min).
+     Built builder-update-20min Dec 26, 2026 22:41 MST; poster (same round, creative surge).
+     Gated follow-on receipt for Idea #4351. Gate met by this round's own public fetch
+     (Dec 26, 2026, ~22:42 MST / 05:42 UTC Dec 27): https://www.low-squad-website.com/tags.js
+     returned HTTP 200 as application/javascript, 2,988 bytes — the script itself, not the
+     homepage HTML fallback recorded at 22:24 UTC. Both tag IDs are present in the served
+     file; the ID values are NOT printed on this card. Consent-safe defaults in the served
+     file are unchanged. Collection counts from this serving fetch forward only — never
+     backdated to the acb371b push. Saves/sends/collects nothing itself; no phone numbers. -->
+<div class="tags-js-served-receipt-card" id="{{PREFIX}}box">
+  <img class="tags-js-served-receipt-card-poster" src="assets/tags-js-served-receipt-poster-2026-12-26.png" alt="LOW SQUAD TAGS.JS SERVED RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="tags-js-served-receipt-card-title">TAGS.JS — SERVED RECEIPT — DEC 26, 2026</p>
+  <ul class="tags-js-served-receipt-card-rows">
+    <li data-line="serving" data-state="served">SERVING — CONFIRMED. Public fetch Dec 26, 2026, ~22:42 MST: /tags.js answers HTTP 200 as application/javascript, 2,988 bytes — the script itself. The homepage HTML fallback recorded earlier tonight is gone from this door.</li>
+    <li data-line="ids" data-state="present">IDS — PRESENT, NOT PRINTED. The served file carries the house GA4 measurement ID and the Meta Pixel ID (dataset “LOW SQUAD Website”). The values live in the file, never on this card.</li>
+    <li data-line="consent" data-state="standing">CONSENT-SAFE — STANDING. The served loader keeps its defaults: Consent Mode v2 denied-by-default and Meta consent revoked until a visitor grants it. Serving did not loosen a single default.</li>
+    <li data-line="collection" data-state="from-fetch">COLLECTION — FROM THIS FETCH FORWARD. Collection counts only from the Dec 26, 2026 ~22:42 MST serving fetch — never backdated to the acb371b push (~22:15 MST) and never to the staging copies.</li>
+    <li data-line="supersedes" data-state="dated">SUPERSEDES #4351 BY DATE ONLY. The #4351 proof card's NOT LIVE line was true at its 22:24 UTC check; this receipt's later dated fetch is what flips the serving state — both cards stay, dated, update never delete.</li>
+  </ul>
+  <p class="tags-js-served-receipt-card-note">Receipt only: lines counted from this box on this page — never a house-wide total, never a visitor count. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="tags-js-served-receipt-card-status" id="{{PREFIX}}status" role="status">TAGS.JS SERVED RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="TAGS.JS SERVED RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 PUBLIC /tags.js SERVED AS JAVASCRIPT (2,988 B) AT ~22:42 MST DEC 26, COLLECTION FROM THAT FETCH FORWARD, NEVER BACKDATED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,36 @@
+<!-- COMPONENT: low-wind-save-share-import-receipt — Idea #4058 (banked Dec 24, 2026, builder-update-20min 04:01 MST).
+     Built builder-update-20min Dec 24, 2026 05:01 MST; poster Idea #4083.
+     Follow-on receipt for the Low Wind save-share code card (Idea #4036): after an
+     import on the player's own device, this receipt counts ONLY the fields the
+     imported code itself carried — zones / broke / retest — each counted filled or
+     empty from the code pasted into THIS box, or from this device's own imported
+     record (localStorage key lowsquad-low-wind-session-note-v1). It writes nothing:
+     counting a code here never imports it, never overwrites the saved record.
+     It never claims a play, a share, or a house count, and no leaderboard is
+     claimed — shared leaderboards stay 'next'. Saves/sends nothing; never prints LIVE. -->
+<div class="low-wind-save-share-import-receipt" id="{{PREFIX}}box">
+  <img class="low-wind-save-share-import-receipt-poster" src="assets/low-wind-save-share-import-receipt-poster-2026-12-24.png" alt="LOW WIND SAVE-SHARE IMPORT RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="low-wind-save-share-import-receipt-title">LOW WIND — SAVE-SHARE IMPORT RECEIPT</p>
+  <p>Paste a Low Wind save-share code below and this receipt counts only what that code itself carried — <b>zones</b>, <b>broke</b> and <b>retest</b>, filled or empty — or count the record already imported onto this device. Counting is not importing: this box writes nothing, uploads nothing, and claims no play, no share and no house count. No leaderboard is claimed — shared leaderboards stay <b>next</b>.</p>
+  <p><button type="button" id="{{PREFIX}}countcode">COUNT FROM CODE</button> <button type="button" id="{{PREFIX}}countdevice">COUNT FROM THIS DEVICE</button> <button type="button" id="{{PREFIX}}clear">CLEAR CODE BOX</button></p>
+  <p><label for="{{PREFIX}}code">A LOW WIND SAVE-SHARE CODE TO COUNT</label><br>
+  <textarea id="{{PREFIX}}code" rows="4" cols="60" placeholder="Paste a LOWSQUAD-LOWWIND-1. code here, then COUNT FROM CODE. Counting never imports it."></textarea></p>
+  <ul class="low-wind-save-share-import-receipt-rows">
+    <li data-field="zones">ZONES — counted from the code or record itself, filled or empty, exactly as carried.</li>
+    <li data-field="broke">BROKE — counted from the code or record itself, filled or empty, exactly as carried.</li>
+    <li data-field="retest">RETEST — counted from the code or record itself, filled or empty, exactly as carried.</li>
+    <li data-field="rule">RECEIPT RULE — STANDING. A field counts only as the code itself carried it. An empty field prints empty, never filled in, and no field here ever becomes a play count, a share count, or a house count. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="low-wind-save-share-import-receipt-note">On-device only: the count comes from the code you paste or the record on this device — nothing leaves this page. #LOWSQUAD #ElevationCity #LowWind #TunnelEverything #TunnelVision</p>
+  <p class="low-wind-save-share-import-receipt-status" id="{{PREFIX}}status" role="status">IMPORT RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var KEY="lowsquad-low-wind-session-note-v1";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");var ta=document.getElementById(P+"code");if(!box||!st||!ta)return;
+function say(m){st.textContent=m;}
+function dec(s){s=String(s||"").trim();if(s.indexOf("LOWSQUAD-LOWWIND-1.")!==0)return null;try{var o=JSON.parse(decodeURIComponent(escape(atob(s.slice(18)))));if(!o||typeof o!=="object")return null;return {zones:String(o.zones||""),broke:String(o.broke||""),retest:String(o.retest||"")};}catch(e){return null;}}
+function report(src,o){var f=["zones","broke","retest"];var filled=f.filter(function(k){return o[k].trim();});var empty=f.filter(function(k){return !o[k].trim();});say("IMPORT RECEIPT ("+src+"): "+filled.length+" OF 3 FIELDS FILLED ("+(filled.join(" / ")||"none")+") — "+empty.length+" EMPTY ("+(empty.join(" / ")||"none")+"). COUNTED FROM THE CODE ITSELF ONLY. NOTHING WRITTEN, NOTHING UPLOADED, NO PLAY / SHARE / HOUSE COUNT CLAIMED, NO LEADERBOARD CLAIMED.");}
+document.getElementById(P+"countcode").addEventListener("click",function(){var o=dec(ta.value);if(!o){say("COUNT FROM CODE: THAT IS NOT A VALID LOW WIND SAVE-SHARE CODE — NOTHING COUNTED, NOTHING WRITTEN.");return;}report("CODE PASTED ON THIS PAGE",o);});
+document.getElementById(P+"countdevice").addEventListener("click",function(){var raw=null;try{raw=localStorage.getItem(KEY);}catch(e){}if(!raw){say("COUNT FROM THIS DEVICE: NO LOW WIND RECORD ON THIS DEVICE YET — IMPORT A CODE WITH THE SAVE-SHARE CARD FIRST. NOTHING COUNTED.");return;}var o=null;try{o=JSON.parse(raw);}catch(e){}if(!o||typeof o!=="object"){say("COUNT FROM THIS DEVICE: THE RECORD ON THIS DEVICE IS NOT A VALID LOW WIND NOTE. NOTHING COUNTED.");return;}report("THIS DEVICE'S RECORD",{zones:String(o.zones||""),broke:String(o.broke||""),retest:String(o.retest||"")});});
+document.getElementById(P+"clear").addEventListener("click",function(){ta.value="";say("CLEAR: CODE BOX EMPTIED. YOUR SAVED LOW WIND RECORD ON THIS DEVICE WAS NOT TOUCHED.");});
+say("IMPORT RECEIPT READY ON THIS PAGE: IT COUNTS ONLY THE FIELDS A CODE ITSELF CARRIED (ZONES / BROKE / RETEST). IT WRITES NOTHING AND IMPORTS NOTHING.");})();
+</script>

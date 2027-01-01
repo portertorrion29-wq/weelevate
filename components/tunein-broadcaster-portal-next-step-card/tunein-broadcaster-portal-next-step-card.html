@@ -1,0 +1,24 @@
+<!-- COMPONENT: tunein-broadcaster-portal-next-step-card — next-step card.
+     Banked as Idea #3910 (Work Wave 30-Min, Dec 23, 2026). Built builder-update-20min Dec 24, 2026 02:01 MST; poster Idea #4007.
+     Source: ONLY the record in MEMORY.md / daily memory. TuneIn NOT listed; support replied Dec 23, 2026:
+     add via self-service Broadcaster Portal (email, recorded Dec 23). Steps from that reply only.
+     Listing state printed NOT LISTED until a public TuneIn page verifies otherwise. Nothing submitted.
+     Counts only the rows in this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} TUNEIN BROADCASTER PORTAL NEXT STEP — DEC 23, 2026 SUPPORT RECORD Next-step card: LOW SQUAD Radio stands NOT LISTED on TuneIn, and the only route printed is the one TuneIn support named on Dec 23, 2026 — its self-service Broadcaster Portal. No listing claimed, nothing submitted. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision -->
+<div class="tunein-broadcaster-portal-next-step-card" id="{{PREFIX}}box">
+  <img class="tunein-broadcaster-portal-next-step-card-poster" src="assets/tunein-broadcaster-portal-next-step-poster-2026-12-24.png" alt="TUNEIN BROADCASTER PORTAL NEXT STEP poster" width="1200" height="630" loading="lazy">
+  <p class="tunein-broadcaster-portal-next-step-card-title">TUNEIN BROADCASTER PORTAL NEXT STEP — DEC 23, 2026 SUPPORT RECORD</p>
+  <ul class="tunein-broadcaster-portal-next-step-card-rows">
+    <li data-state="tunein-not-listed">NOT LISTED — LOW SQUAD Radio is NOT listed on TuneIn, exactly as the Dec 23, 2026 record states it. This card prints NOT LISTED until a public TuneIn page verifies otherwise.</li>
+    <li data-state="tunein-support-reply-dec23">DEC 23, 2026 — TuneIn support replied Dec 23: add the station via TuneIn's self-service Broadcaster Portal (email record, Dec 23). The route is printed from that reply only.</li>
+    <li data-state="tunein-next-step-portal">NEXT STEP — the Broadcaster Portal add is the standing next step in the radio lane. It is named here as a step, not as a step taken.</li>
+    <li data-state="tunein-nothing-submitted">NOTHING SUBMITTED — no TuneIn listing, station page or portal submission is claimed, and nothing was submitted to TuneIn by this card.</li>
+  </ul>
+  <p class="tunein-broadcaster-portal-next-step-card-note">Next-step card: LOW SQUAD Radio stands NOT LISTED on TuneIn, and the only route printed is the one TuneIn support named on Dec 23, 2026 — its self-service Broadcaster Portal. No listing claimed, nothing submitted. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="tunein-broadcaster-portal-next-step-card-status" id="{{PREFIX}}status" role="status">TUNEIN BROADCASTER PORTAL NEXT STEP HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="TUNEIN BROADCASTER PORTAL NEXT STEP: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 23, 2026 SUPPORT RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

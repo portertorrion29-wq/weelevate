@@ -1,0 +1,25 @@
+<!-- COMPONENT: cable-january-guide-mirror-sync-receipt-strip — Idea #4483 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 09:01 MST; poster Idea #4600 (same round, creative surge).
+     Mirror sync receipt strip for the cable guide's January pages. Each mirror's guide line is filled
+     ONLY from that mirror's own dated fetch; a mirror with no new fetch this round keeps its last dated
+     state, printed as carried. No schedule is claimed beyond what the guide itself serves. The main-house
+     line is from THIS round's own public fetch (Dec 27, 2026 09:01 MST: tv page HTTP 200 via /tv, NBA +
+     GMA labels and the CH 16 pin present in the served guide). No phone numbers. Saves/sends nothing. -->
+<div class="cable-january-guide-mirror-sync-receipt-strip" id="{{PREFIX}}box">
+  <img class="cable-january-guide-mirror-sync-receipt-strip-poster" src="assets/cable-january-guide-mirror-sync-poster-2026-12-27.png" alt="CABLE JANUARY GUIDE MIRROR SYNC RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="cable-january-guide-mirror-sync-receipt-strip-title">CABLE GUIDE — JANUARY MIRROR SYNC RECEIPT STRIP</p>
+  <ul class="cable-january-guide-mirror-sync-receipt-strip-rows">
+    <li data-line="main-house" data-state="synced-this-round">MAIN HOUSE — SYNCED THIS ROUND: fetched Dec 27, 2026 (09:01 MST) from the public house itself; the served guide carries its NBA + GMA labels and the CH 16 pin. No schedule printed beyond what the guide serves.</li>
+    <li data-line="netlify-github-neocities" data-state="carried-dec26">NETLIFY / GITHUB PAGES / NEOCITIES — CARRIED at their last dated state: refreshed and verified Dec 26, 2026. Not re-fetched this round, so no line is flipped on this strip.</li>
+    <li data-line="codeberg-statichost" data-state="stale-owed">CODEBERG / STATICHOST — STALE / OWED at their last dated state (Dec 26, 2026 record: still stale, refresh owed). No sync claimed for either mirror.</li>
+    <li data-line="weelevate" data-state="older-build">WEELEVATE — OLDER BUILD at its last dated state (roof record Dec 27, 2026 07:34 MST: serving an older build, drift standing). No January guide sync claimed.</li>
+    <li data-line="dbmg" data-state="no-claim">DBMG — NO CLAIM: the DBMG door is a builder app shell and read-only; no guide line is read from it and none is printed for it.</li>
+  </ul>
+  <p class="cable-january-guide-mirror-sync-receipt-strip-note">Counted from the rows in this box only. A mirror line flips only on that mirror's own dated fetch. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="cable-january-guide-mirror-sync-receipt-strip-status" id="{{PREFIX}}status" role="status">MIRROR SYNC RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="MIRROR SYNC RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 MAIN HOUSE SYNCED FROM ITS OWN DEC 27, 2026 FETCH; EVERY OTHER MIRROR CARRIES ITS LAST DATED STATE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

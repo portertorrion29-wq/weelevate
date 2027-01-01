@@ -1,0 +1,31 @@
+<!-- COMPONENT: mute-first — the house sound gate.
+     Banked Dec 24, 2026 (builder-capability-expansion-2h run, 03:34 MST).
+     What: the Dec 23 site-wide law as a part — EVERYTHING STARTS MUTED; SOUND ONLY WHEN THE
+       VISITOR PRESSES UNMUTE. The gate scans ONE named shell ({{SHELL}}) for native <video>
+       elements and forces every one muted (property + attribute). Its SOUND button unmutes
+       ONLY the video most in view (IntersectionObserver); every other video stays muted.
+       Pressing again re-mutes everything. A MutationObserver gates engine-added videos.
+       The status line counts videos + iframe players from the shell itself.
+     Honest limits: the gate cannot reach inside another platform's iframe player — iframe
+       players are counted and reported, never claimed controlled; they arrive muted through
+       their own documented autoplay parameters. Never prints LIVE unverified; saves nothing,
+       sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="mute-first" id="{{PREFIX}}box">
+  <p class="mute-first-title">{{TITLE}}</p>
+  <p class="mute-first-note">{{NOTE}}</p>
+  <button class="mute-first-btn" id="{{PREFIX}}btn" type="button" aria-pressed="false">SOUND: OFF — TAP FOR SOUND ON THE CARD IN VIEW</button>
+  <p class="mute-first-status" id="{{PREFIX}}status" role="status">MUTE-FIRST GATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var btn=document.getElementById(P+"btn");var shell=document.getElementById(SHELL);if(!st||!btn||!shell)return;
+var vids=[],seen=new WeakSet(),current=null,soundOn=false;
+function status(){var m=0;vids.forEach(function(v){if(v.muted)m++;});var frames=shell.querySelectorAll("iframe").length;st.textContent="MUTE-FIRST GATE: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" IN #"+SHELL+" \u2014 "+m+" MUTED, "+(vids.length-m)+" WITH SOUND. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT CONTROLLED \u2014 THEY ARRIVE MUTED BY THEIR OWN DOCUMENTED PARAMETERS AND THIS GATE NEVER CLAIMS OTHERWISE. SOUND STARTS OFF, ALWAYS. NEVER LIVE UNVERIFIED.";}
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(en.isIntersecting){current=en.target;if(soundOn){vids.forEach(function(v){v.muted=(v!==current);});status();}}});},{threshold:0.5}):null;
+function gate(v){if(!v||seen.has(v))return;seen.add(v);v.muted=true;v.setAttribute("muted","");v.setAttribute("playsinline","");vids.push(v);if(io)io.observe(v);status();}
+function scan(){var vs=shell.querySelectorAll("video");for(var i=0;i<vs.length;i++)gate(vs[i]);status();}
+btn.addEventListener("click",function(){soundOn=!soundOn;btn.setAttribute("aria-pressed",soundOn?"true":"false");if(soundOn){var t=current&&document.contains(current)?current:vids[0];vids.forEach(function(v){v.muted=(v!==t);});btn.textContent="SOUND: ON FOR THE CARD IN VIEW \u2014 TAP TO MUTE EVERYTHING";}else{vids.forEach(function(v){v.muted=true;});btn.textContent="SOUND: OFF \u2014 TAP FOR SOUND ON THE CARD IN VIEW";}status();});
+scan();if(window.MutationObserver){new MutationObserver(function(){scan();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

@@ -1,0 +1,27 @@
+<!-- COMPONENT: dec-29-dual-door-day-plan-card — Idea #4135 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 08:21 MST; poster Idea #4166.
+     INTERNAL-ONLY day plan: staging instances only, never pushed as a public claim.
+     Facts from the house record only: court Tuesday Dec 29, 2026 at 1:00 PM, courtroom
+     S-35, Judge Blanch; NORA session the same day at 2:00 PM MT on Zoom. The two are
+     SEPARATE timed entries — never merged, never re-timed. Case number is OWED (not
+     recorded in the house record) and is printed as OWED, never invented. No case
+     detail, no pending-case substance, no party names beyond the record appear here.
+     Legal video stays court/office only. The card counts only its own lines on this
+     page. Saves/sends nothing; never prints LIVE; no phone number. -->
+<div class="dec-29-dual-door-day-plan-card" id="{{PREFIX}}box">
+  <img class="dec-29-dual-door-day-plan-card-poster" src="assets/dec-29-dual-door-day-plan-poster-2026-12-24.png" alt="DEC 29 DUAL-DOOR DAY PLAN poster" width="1200" height="630" loading="lazy">
+  <p class="dec-29-dual-door-day-plan-card-title">DEC 29 DUAL-DOOR DAY PLAN — TUE DEC 29, 2026 (INTERNAL)</p>
+  <ul class="dec-29-dual-door-day-plan-card-rows">
+    <li data-line="door-court" data-state="1pm">DOOR 1 — COURT, 1:00 PM. Tuesday Dec 29, 2026, courtroom S-35, Judge Blanch, as the house record carries it. Five days out from Dec 24, 2026. Nothing about the case itself is printed on this card.</li>
+    <li data-line="door-nora" data-state="2pm">DOOR 2 — NORA, 2:00 PM MT. The NORA session the same day, on Zoom, one hour after Door 1 — a separate entry, a separate door. Invite-only Zoom practice stands: no link or passcode is printed here.</li>
+    <li data-line="case-number" data-state="owed">CASE NUMBER — OWED. The house record does not carry a case number for the Dec 29 court door; it is printed here as OWED and is never invented, guessed, or filled in from another matter.</li>
+    <li data-line="boundary" data-state="internal">BOUNDARY — INTERNAL ONLY. No case detail in any public copy; legal video stays court/office only; this plan card lives in staging and is never a public post. The day is planned from the record only — no outcome is claimed before it happens.</li>
+  </ul>
+  <p class="dec-29-dual-door-day-plan-card-note">Day plan only: counted from the lines printed in this box on this page — never a house-wide total, never an outcome claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="dec-29-dual-door-day-plan-card-status" id="{{PREFIX}}status" role="status">DEC 29 DAY PLAN HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="DEC 29 DUAL-DOOR DAY PLAN: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 COURT 1 PM S-35 JUDGE BLANCH, NORA 2 PM MT ZOOM, CASE NUMBER OWED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

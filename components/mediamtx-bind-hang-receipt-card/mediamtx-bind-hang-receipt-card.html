@@ -1,0 +1,28 @@
+<!-- COMPONENT: mediamtx-bind-hang-receipt-card — MediaMTX UDP-8000 bind hang receipt card.
+     Banked as Idea #3940; built builder-update-20min Dec 23, 2026 23:41 MST; poster Idea #3949.
+     Source on record only: the Dec 23, 2026 23:21 MST builder round record (MediaMTX v1.23.0 pid 9319
+     started 06:17 UTC, config loaded, then ERR listen udp :8000 bind address already in use, hung at
+     "waiting for running hooks" — ports 1935/8888/8889 refused, systemd unit showed active; one restart
+     attempted that round, ports still refused at re-probe) and the Dec 23 23:34 MST upgrade-check record
+     (lowsquad-mediamtx.service active again since 23:26 MST, pid 10289, 1935/8888/8889 open).
+     This round re-probed: pid 10289 listening on 1935/8888/8889. No on-air claim is made from a process
+     that never opened its ports. INTERNAL-ONLY receipt — staging only, never published as public copy.
+     The card counts only the rows actually in this box (page-local). Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} -->
+<div class="mediamtx-bind-hang-receipt-card" id="{{PREFIX}}box">
+  <img class="mediamtx-bind-hang-receipt-card-poster" src="assets/mediamtx-bind-hang-poster-2026-12-23.png" alt="MEDIAMTX BIND HANG RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="mediamtx-bind-hang-receipt-card-title">{{TITLE}}</p>
+  <ul class="mediamtx-bind-hang-receipt-card-rows">
+    <li data-state="hang-udp8000-bind">THE HANG, ON RECORD: MediaMTX v1.23.0 pid 9319 started 06:17 UTC Dec 23, 2026, config loaded, then ERR listen udp :8000 — bind address already in use — and hung at "waiting for running hooks". The systemd unit showed active while ports 1935 / 8888 / 8889 refused connections: a process that never opened its ports carries no on-air claim, and none is made here.</li>
+    <li data-state="restart-attempted-still-down">RESTART ATTEMPTED, STILL DOWN AT RE-PROBE: the Dec 23, 2026 23:21 MST builder round attempted one restart; ports still refused at that round's re-probe. The failure is stated plain, not softened.</li>
+    <li data-state="recovered-2334-verified">RECOVERED, VERIFIED TWICE: the Dec 23, 2026 23:34 MST upgrade check found lowsquad-mediamtx.service active again (running since 23:26 MST, pid 10289; 1935 / 8888 / 8889 open, Owncast 8080 / 1936 up, stage idle and honest). This round (23:41 MST) re-probed the same state: pid 10289 listening on 1935 / 8888 / 8889.</li>
+    <li data-state="tunnel">TUNNEL: the house stream tunnels through the one house — low-squad-website.com. Watch, react, go live. Together. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="mediamtx-bind-hang-receipt-card-note">{{NOTE}}</p>
+  <p class="mediamtx-bind-hang-receipt-card-status" id="{{PREFIX}}status" role="status">MEDIAMTX BIND HANG RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="MEDIAMTX BIND HANG RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE RECORDS NAMED ON THIS CARD AND THIS ROUND'S PORT RE-PROBE ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

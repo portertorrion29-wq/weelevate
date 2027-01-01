@@ -1,0 +1,29 @@
+<!-- COMPONENT: global-hashtag-bank-receipt-card — Idea #4132 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 08:01 MST; poster Idea #4159.
+     Receipt for the global hashtag bank exactly as the bank file itself carries it
+     (global-hashtag-bank-2026-12-21.md, re-counted this pass): 66 country sections
+     counted from the file's own country headings; the bank's own closing line prints
+     546 tags (174 Wave 1 + 125 Wave 2 + 102 Wave 3 + 78 Wave 4 + 67 Wave 5) across
+     66 countries. Native-spelling rule printed as recorded Dec 21-22: other countries'
+     tags ride untranslated, in their own spelling, on everything. Rotation law:
+     sets rotate in order, never the same block back-to-back; copy-paste sets ride
+     the HASHTAG DOOR (hashtag.html in this build). No tag count is printed here
+     that the bank does not carry. The card counts only its own lines on this page.
+     Saves/sends nothing; never prints LIVE; no phone number. -->
+<div class="global-hashtag-bank-receipt-card" id="{{PREFIX}}box">
+  <img class="global-hashtag-bank-receipt-card-poster" src="assets/global-hashtag-bank-receipt-poster-2026-12-24.png" alt="GLOBAL HASHTAG BANK — RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="global-hashtag-bank-receipt-card-title">GLOBAL HASHTAG BANK — RECEIPT</p>
+  <ul class="global-hashtag-bank-receipt-card-rows">
+    <li data-line="countries" data-state="66">COUNTRIES — 66 SECTIONS, RE-COUNTED FROM THE BANK FILE ITSELF. The country headings in global-hashtag-bank-2026-12-21.md were counted one by one this pass: 66 — the same 66 the bank's own closing line prints.</li>
+    <li data-line="tags" data-state="546">TAGS — 546, AS THE BANK PRINTS IT. The bank's own total line: 174 Wave 1 + 125 Wave 2 + 102 Wave 3 + 78 Wave 4 + 67 Wave 5 = 546 tags. No tag count appears on this card that the bank does not carry.</li>
+    <li data-line="spelling" data-state="native">NATIVE SPELLING — NEVER TRANSLATED. Other countries' tags ride in their own spelling on everything, every platform, every account — the global spread law as recorded Dec 21-22, 2026.</li>
+    <li data-line="rotation" data-state="rotated">ROTATION — SETS IN ORDER, NEVER BACK-TO-BACK. Hashtag sets rotate from the pool; copy-paste sets for the CEO ride the HASHTAG DOOR on hashtag.html in this build. New surfaces never ship hashtag-less. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="global-hashtag-bank-receipt-card-note">Receipt only: counted from the lines printed in this box on this page — never a house-wide total, never a reach or view claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="global-hashtag-bank-receipt-card-status" id="{{PREFIX}}status" role="status">GLOBAL HASHTAG BANK RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="GLOBAL HASHTAG BANK RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 66 COUNTRIES RE-COUNTED, 546 TAGS AS THE BANK PRINTS IT. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

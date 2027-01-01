@@ -1,0 +1,23 @@
+<!-- COMPONENT: ceo-lowkey-label-one-sheet-update-card — Idea #4527 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 21:41 MST; poster Idea #4893 (same round, creative surge).
+     Update card for the LOW SQUAD label one-sheet: RouteNote state printed as recorded, MusicBrainz
+     registration pending Torrion's password tap, artist name CEO LOW-KEY only, no signing or sales claimed.
+     Counts only the update rows actually on this card. Saves nothing, sends nothing. No phone numbers. -->
+<div class="ceo-lowkey-label-one-sheet-update-card" id="{{PREFIX}}box">
+  <img class="ceo-lowkey-label-one-sheet-update-card-poster" src="assets/label-one-sheet-update-poster-2026-12-27.png" alt="CEO LOW-KEY LABEL ONE-SHEET UPDATE poster" width="1200" height="630" loading="lazy">
+  <p class="ceo-lowkey-label-one-sheet-update-card-title">CEO LOW-KEY — LABEL ONE-SHEET UPDATE</p>
+  <p class="ceo-lowkey-label-one-sheet-update-card-line">Label: LOW SQUAD. Artist: CEO LOW-KEY only — never the real name outside legal, account, and songwriter fields. Four singles saved on RouteNote with real UPCs on the LABEL page; no outside signing claimed, no sales claimed.</p>
+  <ul class="ceo-lowkey-label-one-sheet-update-card-rows">
+    <li>ROUTENOTE — OPEN: album details saved for 4 singles; audio upload fails near 98% on RouteNote's side; support ticket since Dec 4, 2026. Not claimed live on stores until RouteNote clears it.</li>
+    <li>MUSICBRAINZ — PENDING: label, artist, and release entries not yet in MusicBrainz (checked Dec 27, 2026); registration waits on Torrion setting a new password for username lowsquad under the 42 — his tap only.</li>
+    <li>ANNOUNCEMENT — LANDED: the LOW SQUAD record label was announced Dec 26-27, 2026 on the website, Facebook, Instagram @dequanpee, and Threads @dequanpee; Patreon copy still staged (Google sign-in bounced).</li>
+    <li>ONE-SHEET RULE — a row on this card flips only on its own dated record; nothing here claims a signing, a sale, or a distributed release.</li>
+  </ul>
+  <button type="button" id="{{PREFIX}}count">COUNT THE UPDATE ROWS ON THIS CARD</button>
+  <p class="ceo-lowkey-label-one-sheet-update-card-note">True numbers as carried: Spotify 334 / DROPS 64 of 200 / 204 channels / FB Group 408. #LOWSQUAD #CEOLOWKEY #TunnelEverything #TunnelVision #FYP</p>
+  <p class="ceo-lowkey-label-one-sheet-update-card-status" id="{{PREFIX}}status" role="status">ONE-SHEET UPDATE CARD READY — ROWS NOT COUNTED YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var btn=document.getElementById(P+"count");var st=document.getElementById(P+"status");var box=document.getElementById(P+"box");if(!btn||!st||!box)return;
+btn.addEventListener("click",function(){var n=box.querySelectorAll(".ceo-lowkey-label-one-sheet-update-card-rows li").length;st.textContent="COUNTED FROM THIS CARD ONLY: "+n+" UPDATE ROWS ON THIS PAGE. NO SIGNING, SALE, OR DISTRIBUTED RELEASE CLAIMED.";});})();
+</script>

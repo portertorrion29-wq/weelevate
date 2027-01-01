@@ -1,0 +1,25 @@
+<!-- COMPONENT: court-day-prep-checklist-card — Idea #4521 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 19:41 MST; poster Idea #4849 (same round, creative surge).
+     INTERNAL-ONLY prep checklist for the Dec 29, 2026 court day: 1 PM, S-35 Judge Blanch; NORA Zoom
+     2 PM MT. The case-number-or-paper-photo owed line and the Dec 28 ~7:52 PM MT prep-check line are
+     printed plain. No pending-case detail is printed on this card or any public surface — clerks and
+     counsel only, never judges by email. Library instance only. No phone numbers. Saves/sends nothing. -->
+<div class="court-day-prep-checklist-card" id="{{PREFIX}}box">
+  <img class="court-day-prep-checklist-card-poster" src="assets/court-day-prep-checklist-poster-2026-12-27.png" alt="COURT-DAY PREP CHECKLIST poster" width="1200" height="630" loading="lazy">
+  <p class="court-day-prep-checklist-card-title">COURT-DAY PREP CHECKLIST — INTERNAL ONLY</p>
+  <ul class="court-day-prep-checklist-card-rows">
+    <li data-line="court-row" data-state="dec29-1pm-open">COURT ROW, OPEN: Dec 29, 2026, 1 PM, S-35 Judge Blanch. The progress report was sent Dec 27, 2026 from the 42 to the four courthouse doors with the case number blank to supplement. No outcome is claimed on this card.</li>
+    <li data-line="nora-row" data-state="dec29-2pm-open">NORA ROW, OPEN: Dec 29, 2026, NORA Zoom 2 PM MT. Invite-only — no link or passcode is printed on this card or any public surface.</li>
+    <li data-line="case-number" data-state="owed">CASE NUMBER, OWED: the case number or a photo of the court paper is still owed to supplement all four progress-report copies. Until it lands, this line prints OWED — nothing is invented to fill it.</li>
+    <li data-line="prep-check" data-state="dec28-752pm-staged">PREP CHECK, STAGED: Dec 28, 2026, ~7:52 PM MT — the prep check runs before court day; if the case number has not landed by then, ask for a photo of the court paper.</li>
+    <li data-line="privacy-line" data-state="no-case-detail-public">PRIVACY LINE, HELD: no pending-case detail ever prints on a public surface. Court business runs through clerks and counsel only — never email judges. This card is internal-only and lives in the component library.</li>
+  </ul>
+  <p class="court-day-prep-checklist-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="court-day-prep-checklist-card-note">Checklist state counted from this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="court-day-prep-checklist-card-status" id="{{PREFIX}}status" role="status">COURT-DAY PREP CHECKLIST HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="COURT-DAY PREP CHECKLIST: COURT DEC 29 1 PM OPEN, NORA 2 PM MT OPEN, CASE NUMBER OWED, PREP CHECK DEC 28 ~7:52 PM MT STAGED, NO CASE DETAIL PRINTED. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

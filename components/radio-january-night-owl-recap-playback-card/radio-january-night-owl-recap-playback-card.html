@@ -1,0 +1,23 @@
+<!-- COMPONENT: radio-january-night-owl-recap-playback-card — Idea #4471 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 05:21 MST; poster Idea #4520 (same round, creative surge).
+     Playback receipt card for January Night Owl recap audio on the radio surface. Rows counted only
+     from recap files the house actually holds, each playable in-house before it lists. Checked this
+     round: no January recap file is held yet, so the January rows print OPEN / 0 held — no recap
+     listed that we don't hold. Recap playback is playback, never printed LIVE. Saves nothing, sends nothing. -->
+<div class="radio-january-night-owl-recap-playback-card" id="{{PREFIX}}box">
+  <img class="radio-january-night-owl-recap-playback-card-poster" src="assets/radio-january-night-owl-recap-playback-poster-2026-12-27.png" alt="LOW SQUAD RADIO JANUARY NIGHT OWL RECAP PLAYBACK poster" width="1200" height="630" loading="lazy">
+  <p class="radio-january-night-owl-recap-playback-card-title">RADIO — JANUARY NIGHT OWL RECAP PLAYBACK RECEIPTS</p>
+  <ul class="radio-january-night-owl-recap-playback-card-rows">
+    <li data-line="january-rows" data-state="open-zero-held">JANUARY ROWS — OPEN, 0 HELD. No January Night Owl recap file is held by the house yet — January has not run. Every January row stays OPEN until its own dated recap file lands in house hands; an open row is a slot, never a recording.</li>
+    <li data-line="held-only" data-state="standing">HELD-ONLY RULE — a recap lists on this card only from a recap file the house actually holds. No file held, no row filled; no recap is listed that we don't hold, and no title, date, or length is printed from a plan alone.</li>
+    <li data-line="playable-first" data-state="standing">PLAYABLE-IN-HOUSE FIRST — each held recap must play in-house before it lists here. A file that does not play does not list; the receipt counts playback verified on the house surface, never a file name alone.</li>
+    <li data-line="never-live" data-state="standing">PLAYBACK IS PLAYBACK — Night Owl Sessions are the live window (nightly 9 PM CT); a recap is playback of a wrapped night. This card never prints LIVE for a recap, and the live stage takes over only when a live is confirmed.</li>
+  </ul>
+  <p class="radio-january-night-owl-recap-playback-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="radio-january-night-owl-recap-playback-card-status" id="{{PREFIX}}status" role="status">JANUARY NIGHT OWL RECAP PLAYBACK RECEIPTS HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="JANUARY NIGHT OWL RECAP PLAYBACK RECEIPTS: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY ROWS OPEN, 0 RECAP FILES HELD, HELD-ONLY AND PLAYABLE-IN-HOUSE FIRST, PLAYBACK NEVER LIVE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

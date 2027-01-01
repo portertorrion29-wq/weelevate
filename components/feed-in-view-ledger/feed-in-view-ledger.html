@@ -1,0 +1,34 @@
+<!-- COMPONENT: feed-in-view-ledger — an honest ledger of what actually entered view in the river.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 07:34 MST).
+     What: watches ONE named shell ({{SHELL}}) with an IntersectionObserver
+       (threshold 0.25) over every monitored element inside it — native
+       <video> players, <iframe> platform players, and any element carrying
+       data-feed-card. The first time an element enters view it is marked
+       data-in-view="seen" and counted SEEN from the DOM; elements never yet
+       in view count UNSEEN. The status line prints MONITORED / SEEN /
+       UNSEEN counted live from the DOM, so the house can prove the river
+       is actually being scrolled — never a view claim for a card that
+       never entered the screen, and SEEN means entered view only, never
+       watched, played through, or finished. Re-scan runs on load and
+       whenever the shell's children change (new cards join the ledger).
+     Honest limits: no IntersectionObserver in the visitor's browser means
+       the ledger prints LEDGER UNAVAILABLE and claims nothing. Never
+       prints LIVE unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-in-view-ledger" id="{{PREFIX}}box">
+  <p class="feed-in-view-ledger-title">{{TITLE}}</p>
+  <p class="feed-in-view-ledger-note">{{NOTE}}</p>
+  <p class="feed-in-view-ledger-status" id="{{PREFIX}}status" role="status">FEED IN-VIEW LEDGER HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var seen=0;
+function targets(){var out=[];var seenEls=[];shell.querySelectorAll("video,iframe,[data-feed-card]").forEach(function(el){if(seenEls.indexOf(el)===-1){seenEls.push(el);out.push(el);}});return out;}
+function status(){var els=targets();var s=0;els.forEach(function(el){if(el.getAttribute("data-in-view")==="seen")s++;});seen=s;st.textContent="FEED IN-VIEW LEDGER: "+els.length+" MONITORED ELEMENT"+(els.length===1?"":"S")+" IN #"+SHELL+" \u2014 "+seen+" SEEN SO FAR, "+(els.length-seen)+" NOT YET IN VIEW. SEEN MEANS ENTERED THE SCREEN ONLY \u2014 NEVER WATCHED, PLAYED THROUGH, OR FINISHED, AND THIS LEDGER NEVER CLAIMS OTHERWISE. NEVER LIVE UNVERIFIED.";}
+if(!window.IntersectionObserver){st.textContent="FEED IN-VIEW LEDGER: LEDGER UNAVAILABLE \u2014 THIS BROWSER HAS NO INTERSECTION OBSERVER, SO NO VIEW IS CLAIMED FOR ANY CARD. NEVER LIVE UNVERIFIED.";return;}
+var io=new IntersectionObserver(function(entries){entries.forEach(function(en){if(en.isIntersecting&&en.target.getAttribute("data-in-view")!=="seen"){en.target.setAttribute("data-in-view","seen");status();}});},{threshold:0.25});
+function scan(){targets().forEach(function(el){io.observe(el);});status();}
+scan();if(window.MutationObserver){new MutationObserver(function(){scan();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

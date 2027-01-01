@@ -1,0 +1,24 @@
+<!-- COMPONENT: squad-house-january-trailer-watch-card — Idea #4466 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 04:01 MST; poster Idea #4491 (same round, creative surge).
+     January trailer-listing watch for Squad House Residence ($65K plan / $0 raised). Listings log
+     only from their own dated listing records (price, lot fit, photos). Property hunt waves through
+     38 (Dec 27, 2026) found 0 claimable-NOW free property and no January trailer listing record is
+     on file, so every January row below stands OPEN. No trailer is claimed owned or held — a claim
+     is a position, never a deed. Saves nothing, sends nothing. -->
+<div class="squad-house-january-trailer-watch-card" id="{{PREFIX}}box">
+  <img class="squad-house-january-trailer-watch-card-poster" src="assets/squad-house-january-trailer-watch-poster-2026-12-27.png" alt="LOW SQUAD SQUAD HOUSE JANUARY TRAILER WATCH poster" width="1200" height="630" loading="lazy">
+  <p class="squad-house-january-trailer-watch-card-title">SQUAD HOUSE — JANUARY TRAILER LISTING WATCH</p>
+  <ul class="squad-house-january-trailer-watch-card-rows">
+    <li data-line="jan-listing-1" data-state="open-no-record">JANUARY LISTING SLOT 1 — OPEN. No January trailer listing with its own dated listing record (price, lot fit, photos) is on file as of Dec 27, 2026. This row fills only when a real listing record lands — never from a screenshot, a rumor, or a position on a map.</li>
+    <li data-line="jan-listing-2" data-state="open-no-record">JANUARY LISTING SLOT 2 — OPEN. Same rule: price, lot fit and photos come from the listing's own dated record, or the row stays open. Donated RVs and trailers stay first in line per the standing Squad House plan.</li>
+    <li data-line="plan-line" data-state="standing">THE PLAN, STATED STRAIGHT — Squad House Residence: $65K plan for 1–2 trailers on one lot, $0 raised confirmed live Dec 14, 2026. Property hunt waves through 38 (Dec 27, 2026) found 0 claimable-NOW free property. No trailer, lot, or RV is claimed owned or held by this card.</li>
+    <li data-line="watch-rule" data-state="standing">WATCH RULE — a listing is a lead, not land. Nothing on this card moves money, signs anything, or contacts a seller; a real record routes to Torrion's own review first.</li>
+  </ul>
+  <p class="squad-house-january-trailer-watch-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="squad-house-january-trailer-watch-card-status" id="{{PREFIX}}status" role="status">SQUAD HOUSE TRAILER WATCH HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="SQUAD HOUSE TRAILER WATCH: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY LISTING ROWS OPEN, NO LISTING RECORD ON FILE, NO TRAILER CLAIMED OWNED OR HELD. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

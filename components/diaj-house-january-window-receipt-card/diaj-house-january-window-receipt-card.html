@@ -1,0 +1,26 @@
+<!-- COMPONENT: diaj-house-january-window-receipt-card — Idea #4489 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 10:41 MST; poster Idea #4639 (same round, creative surge).
+     Receipt card for the DIAJ House purple-and-gold window. Window state is printed ONLY from the
+     window's own served record: diaj.html served publicly this round (HTTP 200) carrying the hero
+     "Your presence. Your style." / "DIAJ HOUSE — THE REASON THIS BRAND WAS BUILT", her purple-and-gold
+     window, gold doors straight to diajhouse.com and Instagram @diajhouse, and the window's own line
+     that her shop, picks, prices and lives live on her own site. No dated January window record is
+     on file, so the January row stands OPEN. No product or price is claimed that the window itself
+     does not serve. DIAJ carried as its own brand beside LOW SQUAD. No phone numbers. Saves/sends nothing. -->
+<div class="diaj-house-january-window-receipt-card" id="{{PREFIX}}box">
+  <img class="diaj-house-january-window-receipt-card-poster" src="assets/diaj-house-january-window-poster-2026-12-27.png" alt="DIAJ HOUSE JANUARY WINDOW RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="diaj-house-january-window-receipt-card-title">DIAJ HOUSE — JANUARY WINDOW RECEIPT CARD</p>
+  <ul class="diaj-house-january-window-receipt-card-rows">
+    <li data-line="window-record" data-state="served-this-round">WINDOW RECORD, FROM THE WINDOW ITSELF — diaj.html served publicly this round (HTTP 200): the hero carries "Your presence. Your style." and "DIAJ HOUSE — THE REASON THIS BRAND WAS BUILT", in her own purple-and-gold window inside the house. Only that served state is counted here.</li>
+    <li data-line="her-doors" data-state="served-on-window">HER DOORS, AS THE WINDOW SERVES THEM — gold doors straight to diajhouse.com and to Instagram @diajhouse, exactly as printed on the window. Her shop, her picks, her prices and her lives live on her own site, so they are never out of date here — this card prints no product and no price of its own.</li>
+    <li data-line="january-window" data-state="open-no-record">JANUARY WINDOW — OPEN: no dated January window record is on file, so no January window state is counted here. A window row flips only on its own dated served record.</li>
+    <li data-line="own-brand-line" data-state="own-brand-beside-house">HER OWN BRAND, BESIDE THE HOUSE — DIAJ House is Torrion's wife's fashion brand, a family mission alongside LOW SQUAD: two brands, one family, each in its own colors. Her purple and gold stay on her window; no LOW SQUAD number is claimed for DIAJ and no DIAJ number is invented.</li>
+  </ul>
+  <p class="diaj-house-january-window-receipt-card-note">Counted from the rows in this box only. A window row flips only on its own dated served record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #DIAJHouse #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="diaj-house-january-window-receipt-card-status" id="{{PREFIX}}status" role="status">DIAJ JANUARY WINDOW RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="DIAJ JANUARY WINDOW RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 WINDOW SERVED THIS ROUND FROM ITS OWN RECORD (DIAJ.HTML HTTP 200); JANUARY WINDOW ROW OPEN, NO PRODUCT OR PRICE CLAIMED FROM THIS CARD. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

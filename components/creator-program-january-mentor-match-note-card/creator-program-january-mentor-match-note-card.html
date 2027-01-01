@@ -1,0 +1,25 @@
+<!-- COMPONENT: creator-program-january-mentor-match-note-card — Idea #4480 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 08:01 MST; poster Idea #4579 (same round, creative surge).
+     Mentor match note card for the Creator Program's January cohort. Match rows are noted only from a
+     member's own submitted record, and no such match record is on file for January, so match rows print
+     OPEN. No member is named without their own public record. The own-email / own-account rule is
+     carried, and no rates or payout figures are promised: the program is funded by tasteful ads,
+     AdSense review 'Getting ready' since December 14, 2026, no ad units until approval, pool at $0
+     today. No phone numbers. Saves nothing, sends nothing. -->
+<div class="creator-program-january-mentor-match-note-card" id="{{PREFIX}}box">
+  <img class="creator-program-january-mentor-match-note-card-poster" src="assets/creator-program-january-mentor-match-poster-2026-12-27.png" alt="CREATOR PROGRAM JANUARY MENTOR MATCH NOTES poster" width="1200" height="630" loading="lazy">
+  <p class="creator-program-january-mentor-match-note-card-title">CREATOR PROGRAM — JANUARY MENTOR MATCH NOTES</p>
+  <ul class="creator-program-january-mentor-match-note-card-rows">
+    <li data-line="match-record" data-state="open">MATCH RECORD — OPEN. No mentor-match record from a member's own submitted record is on file for January, so no match line is printed on this card and no pairing is claimed made.</li>
+    <li data-line="note-rule" data-state="standing">NOTE RULE — a match row is noted only from the member's own submitted record: the member's own name as they submitted it, their own stated lane, and the mentor lane they asked for. No member is named on this card without their own public record, and no line is invented to fill the note.</li>
+    <li data-line="own-email" data-state="standing">OWN-EMAIL RULE — program contact and matches run through each member's OWN email and OWN accounts only. The house supplies the kit (branding, doors, templates), never the login, and never collects bank or payment details on this card.</li>
+    <li data-line="no-rates" data-state="standing">NO RATES OR PAYOUT FIGURES PROMISED — the Creator Program is funded by tasteful ads; AdSense review has stood 'Getting ready' since December 14, 2026, no ad units run until approval, and the pool stands at $0 today. A mentor match is guidance, never a promise of payment.</li>
+  </ul>
+  <p class="creator-program-january-mentor-match-note-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="creator-program-january-mentor-match-note-card-status" id="{{PREFIX}}status" role="status">MENTOR MATCH NOTES HAVE NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="MENTOR MATCH NOTES: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 MATCH RECORD OPEN, NO MEMBER NAMED WITHOUT THEIR OWN RECORD, NO RATES OR PAYOUT FIGURES PROMISED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

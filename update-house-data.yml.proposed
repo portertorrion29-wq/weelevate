@@ -1,0 +1,42 @@
+# =====================================================================
+# PROPOSED — NOT LIVE. Do not rename into .github/workflows/ from the
+# server git credential: it lacks the `workflow` scope and GitHub
+# rejects workflow pushes through it. Place this file via the GitHub
+# web UI as .github/workflows/update-house-data.yml to activate it.
+#
+# What it does: the same proven pattern as update-feed.yml (hourly,
+# bot commits its own data file) extended to the house search index —
+# search-index.json is regenerated from the repo's own pages by the
+# existing build-search-index.py, so find.html's house search stays
+# current with NO agent run in between. Idempotent: a rerun with no
+# page changes produces no commit.
+#
+# Named future extensions (need a repo-side generator script first —
+# do not fake them here): podcast.xml and lowsquad-channel-feed.json
+# regeneration from the site's own media folders.
+# =====================================================================
+name: Auto-Update LOW SQUAD House Data
+on:
+  schedule:
+    - cron: '17 * * * *' # hourly, offset from the feed job
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  update-house-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Regenerate search index from the site tree
+        run: python3 build-search-index.py
+      - name: Commit & Deploy Changes
+        run: |
+          git config user.name "LOW SQUAD Bot"
+          git config user.email "portertorrion29-wq@users.noreply.github.com"
+          git add search-index.json
+          git commit -m "Auto-update house data (search index)" || exit 0
+          git push

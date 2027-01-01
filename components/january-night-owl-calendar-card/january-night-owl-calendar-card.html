@@ -1,0 +1,23 @@
+<!-- COMPONENT: january-night-owl-calendar-card — Idea #4310 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 01:01 MST; poster Idea #4417 (same round, creative surge).
+     RHYTHM-LINE ONLY, per the banked pitch's own gate: the dated January calendar card builds
+     only once the Google Calendar connect as the 42 lands and verifies. Until that verification
+     exists this card carries the standing rhythm line only — no dated entries, no calendar claimed.
+     Library instance only (components.html). Saves nothing, sends nothing, never prints LIVE. -->
+<div class="january-night-owl-calendar-card" id="{{PREFIX}}box">
+  <img class="january-night-owl-calendar-card-poster" src="assets/january-night-owl-calendar-poster-2026-12-27.png" alt="LOW SQUAD JANUARY NIGHT OWL CALENDAR poster" width="1200" height="630" loading="lazy">
+  <p class="january-night-owl-calendar-card-title">JANUARY NIGHT OWL — CALENDAR CARD, RHYTHM LINE ONLY</p>
+  <ul class="january-night-owl-calendar-card-rows">
+    <li data-line="rhythm" data-state="standing">THE RHYTHM — STANDING. Night Owl Sessions run nightly at 9 PM CT. That standing rhythm is the whole calendar line this card carries for January — every night, same hour, no exceptions printed and none needed.</li>
+    <li data-line="no-dates" data-state="held">NO DATED ENTRIES — HELD ON PURPOSE. This card prints no January dates, no per-night topics, and no special-session claims, because no verified calendar stands behind them. A date appears here only when a dated public record carries it.</li>
+    <li data-line="connect-gate" data-state="gated">CONNECT GATE — STANDING. The full dated card builds only once the Google Calendar connect as the 42 lands and verifies on its own door. No calendar is claimed connected, synced, or read by this card ahead of that verification. The gated receipt (Idea #4418) builds only from that verification.</li>
+    <li data-line="stage-door" data-state="standing">THE STAGE DECIDES LIVE. A session night is never printed LIVE from this card — the guarded live stage is the only door that says so, and only when it verifies. Until then the line reads: SESSION TIME — CHECK THE STAGE.</li>
+  </ul>
+  <p class="january-night-owl-calendar-card-note">Rhythm line only: counted from the lines printed in this box on this page — never a house-wide total, never a calendar claim. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #NightOwl #TunnelEverything #TunnelVision</p>
+  <p class="january-night-owl-calendar-card-status" id="{{PREFIX}}status" role="status">JANUARY NIGHT OWL CALENDAR CARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="JANUARY NIGHT OWL CALENDAR: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 RHYTHM LINE ONLY: NIGHTLY 9 PM CT; NO DATED ENTRIES; NO CALENDAR CLAIMED CONNECTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

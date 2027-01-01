@@ -1,0 +1,48 @@
+# =====================================================================
+# PROPOSED — NOT LIVE. Do not rename into .github/workflows/ from the
+# server git credential or the gh CLI token on the VM: both lack the
+# `workflow` scope (verified Dec 26, 2026 — git push of a workflow
+# file was rejected Dec 23; gh api PUT to .github/workflows returned
+# 404 the same night, while reads of the same path succeed). Place
+# this file via the GitHub web UI (signed-in session) as
+# .github/workflows/update-feed-data.yml to activate it.
+# Exact steps: WORKFLOW-LANDING.md in this folder.
+#
+# What it does: runs scripts/gen-feed-data.py every 2 hours. (The
+# repo is private; the existing hourly feed.json job already uses
+# most of the 2,000 free Actions minutes/month — see
+# WORKFLOW-LANDING.md for the math. Every-2-hours keeps the set
+# inside the free allotment.) The script
+# rebuilds the AUTO section of feed-data.json from the house's own
+# YouTube channel RSS feeds (LOW SQUAD Entertainment + flagship
+# @LOWSQUAD602) and preserves every curated entry verbatim. The
+# visitor-side engine already polls feed-data.json every 60s, so a
+# new YouTube drop reaches the homepage/feed/music rivers within the
+# hour with NO agent run in between. Idempotent: no new videos = no
+# commit. One source failing keeps its last-good cards.
+# =====================================================================
+name: Auto-Update LOW SQUAD Feed Data
+on:
+  schedule:
+    - cron: '37 */2 * * *' # every 2 hours, offset from the feed.json job
+  workflow_dispatch:   # manual run button
+permissions:
+  contents: write
+jobs:
+  update-feed-data:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Rebuild feed-data auto section from YouTube RSS
+        run: python3 scripts/gen-feed-data.py
+      - name: Commit & Deploy Changes
+        run: |
+          git config user.name "LOW SQUAD Bot"
+          git config user.email "portertorrion29-wq@users.noreply.github.com"
+          git add feed-data.json
+          git commit -m "Auto-update feed data (YouTube RSS)" || exit 0
+          git push

@@ -1,0 +1,24 @@
+<!-- COMPONENT: feed-january-squads-rule-rotation-receipt-strip — Idea #4499 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 13:21 MST; poster Idea #4700 (same round, creative surge).
+     Receipt strip for the Squad's Rule rotation on THE FEED. The rule is printed word-for-word from the
+     house record only — nothing reworded. HONEST STATE: no dated January feed rotation record is on
+     file, so January rotation slots are printed OPEN; no post is claimed live from a strip line.
+     A rotation counts only from its own dated feed record. No phone numbers. Saves/sends nothing. -->
+<div class="feed-january-squads-rule-rotation-receipt-strip" id="{{PREFIX}}box">
+  <img class="feed-january-squads-rule-rotation-receipt-strip-poster" src="assets/feed-january-squads-rule-rotation-receipt-poster-2026-12-27.png" alt="FEED JANUARY SQUAD'S RULE ROTATION RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="feed-january-squads-rule-rotation-receipt-strip-title">THE FEED — JANUARY SQUAD'S RULE ROTATION RECEIPT STRIP</p>
+  <p class="feed-january-squads-rule-rotation-receipt-strip-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <ul class="feed-january-squads-rule-rotation-receipt-strip-rows">
+    <li data-line="rule" data-state="printed-word-for-word">THE RULE — PRINTED WORD FOR WORD: the Squad's Rule above is carried exactly as the house record holds it. Nothing reworded, nothing trimmed.</li>
+    <li data-line="january-slots" data-state="open-no-record">JANUARY ROTATION SLOTS — OPEN: no dated January feed rotation record is on file, so no slot count is printed here. A slot fills only from its own dated feed record.</li>
+    <li data-line="live-claim" data-state="not-claimed">NO POST CLAIMED LIVE: this strip claims no feed post live, posted or rotated from a strip line. A post counts only when its own public feed record shows it.</li>
+    <li data-line="rotation" data-state="standing">ROTATION STANDING: the rule rides THE FEED rotation as a standing house line, in the hashtag spread (#LOWSQUAD #TunnelEverything #TunnelVision) wherever it fits the surface.</li>
+  </ul>
+  <p class="feed-january-squads-rule-rotation-receipt-strip-note">Counted from the rows in this box only. A row flips only on its own dated feed record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="feed-january-squads-rule-rotation-receipt-strip-status" id="{{PREFIX}}status" role="status">SQUAD'S RULE ROTATION RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="SQUAD'S RULE ROTATION: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 RULE PRINTED WORD FOR WORD; JANUARY SLOTS OPEN, NO DATED ROTATION RECORD ON FILE, NO POST CLAIMED LIVE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

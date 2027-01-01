@@ -1,0 +1,26 @@
+<!-- COMPONENT: feed-pause-on-hidden — the river rests when the tab hides.
+     Banked Dec 24, 2026 (builder-capability-expansion-2h run, 07:34 MST).
+     What: listens for visibilitychange on ONE named shell ({{SHELL}}). When the tab or
+       window hides, it pauses every playing native <video> in the shell and remembers
+       exactly which ones were playing. When the visitor returns, it resumes ONLY those
+       remembered videos — a video the visitor paused themselves is never restarted.
+       A MutationObserver tracks videos the feed engine adds later.
+       The status line counts playing/paused videos from the shell itself.
+     Honest limits: the gate cannot reach inside another platform's iframe player — iframe
+       players are counted and reported as NOT CONTROLLED. Never prints LIVE unverified;
+       saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-pause-on-hidden" id="{{PREFIX}}box">
+  <p class="feed-pause-on-hidden-title">{{TITLE}}</p>
+  <p class="feed-pause-on-hidden-note">{{NOTE}}</p>
+  <p class="feed-pause-on-hidden-status" id="{{PREFIX}}status" role="status">FEED PAUSE GATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var wasPlaying=[];
+function status(extra){var vs=shell.querySelectorAll("video");var playing=0;for(var i=0;i<vs.length;i++){if(!vs[i].paused&&!vs[i].ended)playing++;}var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED PAUSE GATE: "+vs.length+" HOUSE VIDEO"+(vs.length===1?"":"S")+" IN #"+SHELL+" \u2014 "+playing+" PLAYING NOW. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT CONTROLLED \u2014 THIS GATE NEVER CLAIMS OTHERWISE. "+(extra||"THE RIVER RESTS WHEN THE TAB HIDES AND RESUMES ONLY WHAT WAS PLAYING.")+" NEVER LIVE UNVERIFIED.";}
+document.addEventListener("visibilitychange",function(){var vs=shell.querySelectorAll("video");if(document.hidden){wasPlaying=[];for(var i=0;i<vs.length;i++){if(!vs[i].paused&&!vs[i].ended){wasPlaying.push(vs[i]);vs[i].pause();}}status("TAB HIDDEN \u2014 PAUSED "+wasPlaying.length+" PLAYING VIDEO"+(wasPlaying.length===1?"":"S")+".");}else{var n=0;wasPlaying.forEach(function(v){if(document.contains(v)){var p=v.play();if(p&&p.catch)p.catch(function(){});n++;}});wasPlaying=[];status("BACK IN VIEW \u2014 RESUMED "+n+" VIDEO"+(n===1?"":"S")+" THAT WERE PLAYING.");}});
+status();if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

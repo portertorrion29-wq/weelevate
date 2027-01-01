@@ -1,0 +1,17 @@
+/* FULLSCREEN EXPANSION — reference extract (Dec 27, 2026).
+   The LIVE rules ship at the end of shared style.css under the
+   "FULLSCREEN EXPANSION" banner — extend there, never fork per page.
+   Torrion's order: "Full screen everything." Sizing/presentation only:
+   autoplay stays MUTED until the visitor unmutes; no live-state logic. */
+video.stage-video { max-width:100%; }
+.intro-slate { max-width:100%; }
+.gd-player { max-width:100% !important; }
+.feed-framebox { width:min(1080px,100%); }
+.feed-embedwrap iframe { max-width:100%; }
+.feed-embedwrap .embed-facade { max-width:100%; }
+.feed-embedwrap.ytshort iframe { max-width:460px; max-height:88dvh; }
+.feed-embedwrap.ytshort .embed-facade { max-width:460px; max-height:88dvh; }
+.feed-embedwrap.game iframe { max-width:460px; max-height:88dvh; }
+.feed-door { max-width:640px; }
+.fs-btn { position:absolute; top:52px; right:12px; z-index:4; background:rgba(0,0,0,.65); border:1px solid #9AFF2B; color:#fff; border-radius:999px; padding:7px 13px; font-size:13px; font-weight:bold; cursor:pointer; }
+.fs-btn:hover { background:#9AFF2B; color:#000; }

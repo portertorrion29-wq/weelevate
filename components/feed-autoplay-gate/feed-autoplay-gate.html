@@ -1,0 +1,33 @@
+<!-- COMPONENT: feed-autoplay-gate — a card the browser refuses to start says so, honestly.
+     Banked Dec 26, 2026 (builder-capability-expansion-2h run, 23:34 MST).
+     What: watches ONE named shell ({{SHELL}}) for native <video> elements that carry
+       autoplay intent (the autoplay attribute or data-autoplay) but sit paused in view —
+       the failure feed-stall-watch cannot see (it counts them paused-by-design) and
+       feed-backup-retry cannot see (no error fires; the browser simply refused).
+       For each such video that is actually in the viewport, the gate makes ONE honest
+       start attempt, muted first (the starts-MUTED law): if play() resolves, the video
+       is marked data-autoplay-state="started"; if the browser rejects it, the video is
+       marked data-autoplay-state="tap-needed" and the status line says a tap is needed —
+       the card is never left looking broken, and the attempt is never looped.
+       Videos paused WITHOUT autoplay intent are the feed's own design (off-screen cards
+       pause on purpose) — counted as PAUSED BY DESIGN and never touched. A 4-second
+       tick re-counts everything from the DOM.
+     Honest limits: playback inside another platform's iframe player cannot be started
+       or inspected from the host page — iframe players are counted and reported as
+       NOT MONITORED. Never prints LIVE unverified; saves nothing, sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-autoplay-gate" id="{{PREFIX}}box">
+  <p class="feed-autoplay-gate-title">{{TITLE}}</p>
+  <p class="feed-autoplay-gate-note">{{NOTE}}</p>
+  <p class="feed-autoplay-gate-status" id="{{PREFIX}}status" role="status">FEED AUTOPLAY GATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var tried=new WeakSet();
+function inView(v){var r=v.getBoundingClientRect();var h=window.innerHeight||document.documentElement.clientHeight;var w=window.innerWidth||document.documentElement.clientWidth;return r.bottom>0&&r.right>0&&r.top<h&&r.left<w;}
+function status(extra){var vids=shell.querySelectorAll("video");var playing=0,design=0;vids.forEach(function(v){if(!v.paused&&!v.ended){playing++;}else{design++;}});var started=shell.querySelectorAll('[data-autoplay-state="started"]').length;var tap=shell.querySelectorAll('[data-autoplay-state="tap-needed"]').length;var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED AUTOPLAY GATE: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" MONITORED IN #"+SHELL+" \u2014 "+playing+" PLAYING, "+design+" PAUSED OR ENDED BY DESIGN (NEVER FORCED), "+started+" STARTED BY THIS GATE (MUTED FIRST), "+tap+" BLOCKED BY THE BROWSER \u2014 TAP NEEDED, SAID PLAINLY, NEVER LOOPED. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT MONITORED \u2014 THIS GATE NEVER CLAIMS OTHERWISE. "+(extra||"A REFUSED START GETS ONE HONEST MUTED ATTEMPT, THEN AN HONEST LABEL.")+" NEVER LIVE UNVERIFIED.";}
+function tick(){shell.querySelectorAll("video").forEach(function(v){if(!v.paused||v.ended){return;}var intent=v.autoplay||v.hasAttribute("data-autoplay");if(!intent){return;}if(tried.has(v)){return;}if(!inView(v)){return;}tried.add(v);try{v.muted=true;var pr=v.play();if(pr&&pr.then){pr.then(function(){v.setAttribute("data-autoplay-state","started");status("A MUTED START THE BROWSER ALLOWED IS NOW PLAYING. ");},function(){v.setAttribute("data-autoplay-state","tap-needed");status("THE BROWSER REFUSED A START \u2014 THAT CARD NEEDS A TAP, AND SAYS SO. ");});}else{v.setAttribute("data-autoplay-state","started");}}catch(e){v.setAttribute("data-autoplay-state","tap-needed");}});status();}
+status();setInterval(tick,4000);if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

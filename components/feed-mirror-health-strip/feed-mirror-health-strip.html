@@ -1,0 +1,28 @@
+<!-- COMPONENT: feed-mirror-health-strip — Idea #4525 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 21:01 MST; poster Idea #4877 (same round, creative surge).
+     Strip on THE FEED showing each public mirror's own dated health state. A mirror flips ONLY on its
+     own fetch — the main host's state never counts for a mirror. States carried from each mirror's own
+     dated record: main house fetched THIS round (Dec 27, 2026 21:01 MST, HTTP 200, 382,706 B, approved
+     ceo-face-poster-v2 served); Netlify / GitHub Pages / Neocities refreshed and verified Dec 26, 2026
+     (not re-fetched this round, carried at that date); Codeberg STALE (still served the banned
+     grey-beanie picture Dec 23, 2026, refresh owed); StaticHost DEAD Dec 27, 2026; weelevate.web.app
+     stale Dec 26, 2026. No mirror claimed current from another door's fetch. No phone. Saves/sends nothing. -->
+<div class="feed-mirror-health-strip" id="{{PREFIX}}box">
+  <img class="feed-mirror-health-strip-poster" src="assets/feed-mirror-health-strip-poster-2026-12-27.png" alt="FEED MIRROR HEALTH STRIP poster" width="1200" height="630" loading="lazy">
+  <p class="feed-mirror-health-strip-title">THE FEED — MIRROR HEALTH STRIP (EACH MIRROR ON ITS OWN FETCH)</p>
+  <ul class="feed-mirror-health-strip-rows">
+    <li data-line="main-house" data-state="current-fetched-this-round">MAIN HOUSE — CURRENT, FETCHED THIS ROUND: low-squad-website.com answered HTTP 200 on Dec 27, 2026 21:01 MST serving the approved ceo-face-poster-v2. This state belongs to the main house only — it never counts for any mirror below.</li>
+    <li data-line="netlify-github-neocities" data-state="refreshed-dec-26-carried">NETLIFY / GITHUB PAGES / NEOCITIES — REFRESHED DEC 26, CARRIED AT THAT DATE: refreshed and verified Dec 26, 2026 per the house record. Not re-fetched this round, so no newer state is claimed for them here.</li>
+    <li data-line="codeberg" data-state="stale-refresh-owed">CODEBERG — STALE, REFRESH OWED: the Codeberg mirror still served the banned grey-beanie picture on Dec 23, 2026. It flips only on its own fetch serving the approved poster — until then it stays printed STALE on this strip, never hidden.</li>
+    <li data-line="statichost-weelevate" data-state="dead-and-stale">STATICHOST — DEAD (found dead Dec 27, 2026). WEELEVATE.WEB.APP — STALE (older build, Dec 26, 2026 record). Neither is claimed live or current from any other door's state.</li>
+    <li data-line="flip-rule" data-state="own-fetch-only">FLIP RULE, STATED PLAIN: a mirror's row on this strip changes only when that mirror itself is fetched and serves the current build. A green main house never greens a mirror.</li>
+  </ul>
+  <p class="feed-mirror-health-strip-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="feed-mirror-health-strip-note">Strip counted from this box and each mirror's own dated record only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #TheFeed #FYP</p>
+  <p class="feed-mirror-health-strip-status" id="{{PREFIX}}status" role="status">MIRROR HEALTH STRIP HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="FEED MIRROR HEALTH: MAIN HOUSE CURRENT ON ITS OWN FETCH THIS ROUND \u2014 MIRRORS CARRIED ONLY AT THEIR OWN DATED STATES (CODEBERG STALE/OWED, STATICHOST DEAD, WEELEVATE STALE). "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

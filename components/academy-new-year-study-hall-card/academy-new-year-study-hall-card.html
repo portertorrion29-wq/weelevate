@@ -1,0 +1,29 @@
+<!-- COMPONENT: academy-new-year-study-hall-card — Idea #4214 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 11:21 MST; poster Idea #4233.
+     January study-hall card mapping the 8 session cards already banked on elevation-academy.html
+     into a plain weekly rhythm: one session per week, Weeks 1-8, doors only to sessions as banked.
+     No accreditation claimed, no enrollment claimed open, no dates promised beyond the rhythm as printed.
+     Formation labeling carried: formed association Dec 15, 2026, 501(c)(3) pursued — never claimed granted.
+     Saves/sends/collects nothing itself; no phone numbers; never prints LIVE. -->
+<div class="academy-new-year-study-hall-card" id="{{PREFIX}}box">
+  <img class="academy-new-year-study-hall-card-poster" src="assets/academy-study-hall-poster-2026-12-24.png" alt="LOW SQUAD ACADEMY NEW YEAR STUDY HALL poster" width="1200" height="630" loading="lazy">
+  <p class="academy-new-year-study-hall-card-title">ELEVATION ACADEMY — NEW YEAR STUDY HALL — ONE SESSION A WEEK, IN ORDER</p>
+  <ul class="academy-new-year-study-hall-card-rows">
+    <li data-line="week1" data-state="banked">WEEK 1 — SESSION 1: THE DOOR OPENS: COMING HOME, FIRST STEPS. The first 72 hours in order, as banked on this page.</li>
+    <li data-line="week2" data-state="banked">WEEK 2 — SESSION 2: ROOTS: HOUSING &amp; STEADY GROUND. Shelter to a place with your name on it, as banked on this page.</li>
+    <li data-line="week3" data-state="banked">WEEK 3 — SESSION 3: A PERSON BESIDE YOU: PEER SUPPORT &amp; RECOVERY LIFE. Free peer support, never licensed therapy, as banked on this page.</li>
+    <li data-line="week4" data-state="banked">WEEK 4 — SESSION 4: YOUR NAME, YOUR PAPER: RECORDS, RIGHTS &amp; SECOND CHANCES. ID, records and second-chance doors, as banked on this page.</li>
+    <li data-line="week5" data-state="banked">WEEK 5 — SESSION 5: MONEY BASICS: FIRST BUDGET, FIRST BANK DOOR. True numbers only, as banked on this page.</li>
+    <li data-line="week6" data-state="banked">WEEK 6 — SESSION 6: YOUR FIRST BUSINESS STEPS: THE IDEA &amp; THE FORMATION DOOR. Basics and doors only — never legal or tax advice, as banked on this page.</li>
+    <li data-line="week7" data-state="banked">WEEK 7 — SESSION 7: YOUR VOICE ON THE PLATFORM: MEDIA &amp; STREAMING SKILLS. The platform from the inside, as banked on this page.</li>
+    <li data-line="week8" data-state="banked">WEEK 8 — SESSION 8: TEACH IT FORWARD: FROM STUDENT TO PEER. Every graduate is a door-opener for the next person coming home, as banked on this page.</li>
+    <li data-line="honest" data-state="honest">SAID PLAIN — this is a weekly rhythm, not a calendar promise: no enrollment is open today, no start date is promised, and no accreditation, license or degree is claimed. Elevation Academy is a nonprofit association formed Dec 15, 2026; 501(c)(3) status is being pursued — never claimed granted. The founder completes his own training in spring 2027 and the first cohort forms as he finishes, as this page already prints.</li>
+  </ul>
+  <p class="academy-new-year-study-hall-card-note">WE BUILT DIFFERENT. Doors ride the sessions exactly as banked on ELEVATION ACADEMY — start today on the Resource Wall and in Recovery while the first cohort forms. Saves nothing, sends nothing, collects nothing. #LOWSQUAD #CEOLOWKEY #ElevationAcademy #TunnelEverything #TunnelVision</p>
+  <p class="academy-new-year-study-hall-card-status" id="{{PREFIX}}status" role="status">ACADEMY NEW YEAR STUDY HALL HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="ACADEMY NEW YEAR STUDY HALL: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 8 SESSIONS, ONE A WEEK IN ORDER, NO ACCREDITATION CLAIMED, NO DATE PROMISED BEYOND THE RHYTHM AS PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

@@ -1,0 +1,23 @@
+<!-- COMPONENT: christmas-eve-night-owl-special-card — Idea #4142 (banked Dec 24, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 24, 2026 10:01 MST; poster Idea #4209.
+     Dated special card for the Dec 24, 2026 Night Owl Sessions (nightly 9 PM CT):
+     tonight's order from the house record only, intro slate wording honest
+     (LIVE printed only on a confirmed live), doors to LIVE / CINEMA / RADIO,
+     no invented guest or segment. Saves/sends/collects nothing; no phone numbers. -->
+<div class="christmas-eve-night-owl-special-card" id="{{PREFIX}}box">
+  <img class="christmas-eve-night-owl-special-card-poster" src="assets/christmas-eve-night-owl-special-poster-2026-12-24.png" alt="LOW SQUAD CHRISTMAS EVE NIGHT OWL SPECIAL poster" width="1200" height="630" loading="lazy">
+  <p class="christmas-eve-night-owl-special-card-title">CHRISTMAS EVE — NIGHT OWL SPECIAL — DEC 24, 2026</p>
+  <ul class="christmas-eve-night-owl-special-card-rows">
+    <li data-line="tonight" data-state="dated">TONIGHT — Thursday, Dec 24, 2026, Christmas Eve. Night Owl Sessions run nightly at 9 PM CT. This card is dated for tonight only and claims no session held ahead of tonight's own record.</li>
+    <li data-line="slate" data-state="honest">INTRO SLATE, HONEST — until a live is confirmed on the stage itself, the stage carries the intro slate. The word for a live session is printed only on a confirmed live, never ahead of it.</li>
+    <li data-line="doors" data-state="doors">TONIGHT'S DOORS — <a href="live.html">LIVE</a> for the stage, <a href="cinema.html">CINEMA</a> for the house films, <a href="radio.html">RADIO</a> for LOW SQUAD RADIO. Every door runs through the house at low-squad-website.com.</li>
+    <li data-line="no-invention" data-state="honest">NO INVENTED GUEST OR SEGMENT — no guest, segment, or set list is named on this card, because none is in tonight's house record. What tonight holds is named only from tonight's own record when it exists.</li>
+  </ul>
+  <p class="christmas-eve-night-owl-special-card-note">We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY. This card counts only its own lines printed in this box on this page. Saves nothing, sends nothing, collects nothing. #LOWSQUAD #CEOLOWKEY #NightOwlSessions #TunnelEverything #TunnelVision</p>
+  <p class="christmas-eve-night-owl-special-card-status" id="{{PREFIX}}status" role="status">CHRISTMAS EVE NIGHT OWL SPECIAL HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="CHRISTMAS EVE NIGHT OWL SPECIAL: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 24, 2026, 9 PM CT, INTRO SLATE UNTIL A LIVE IS CONFIRMED, DOORS TO LIVE / CINEMA / RADIO, NO GUEST OR SEGMENT INVENTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

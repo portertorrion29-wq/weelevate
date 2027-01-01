@@ -1,0 +1,8 @@
+/* roku-channel-door — reference extract (banked Dec 27, 2026).
+   Live instances carry these brand values inline + house card/btn
+   classes; this file is the canonical record of the door's look. */
+.roku-door { background:#000; border:2px solid #9AFF2B; border-radius:12px; padding:18px; margin:14px 0; }
+.roku-door .rk-word { font-weight:900; letter-spacing:.5px; }
+.roku-door .rk-word .low { color:#fff; }
+.roku-door .rk-word .squad { color:#9AFF2B; }
+.roku-door a.rk-add { display:inline-block; background:#9AFF2B; color:#000; font-weight:900; padding:12px 28px; border-radius:999px; text-decoration:none; }

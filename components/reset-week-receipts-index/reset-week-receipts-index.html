@@ -1,0 +1,23 @@
+<!-- COMPONENT: reset-week-receipts-index — Idea #4314 (banked Dec 26, 2026, Work Wave Hourly).
+     Built builder-update-20min Dec 27, 2026 02:21 MST; poster Idea #4450 (same round, creative surge).
+     Dated index tying this reset week's receipts together; each entry points at its own source
+     record and the index claims nothing its entries do not carry.
+     Library instance only (components.html, INTERNAL). Saves nothing, sends nothing, never prints LIVE. -->
+<div class="reset-week-receipts-index" id="{{PREFIX}}box">
+  <img class="reset-week-receipts-index-poster" src="assets/reset-week-receipts-index-poster-2026-12-27.png" alt="LOW SQUAD RESET-WEEK RECEIPTS INDEX poster" width="1200" height="630" loading="lazy">
+  <p class="reset-week-receipts-index-title">RESET-WEEK RECEIPTS INDEX (INTERNAL)</p>
+  <ul class="reset-week-receipts-index-rows">
+    <li data-line="broadcast-restore-dec27" data-state="restored-verified">BROADCAST RESTORE — DEC 27, 2026. Source record: the Dec 27 broadcast-stack repair report banked in the daily memory. The VM was replaced (boot about 07:59 UTC) and the lowsquad-* systemd units were wiped; lowsquad-restore.sh reinstalled all 6 unit files, and by 08:18–08:19 UTC MediaMTX, Owncast, n8n and the CH 1 broadcast were verified active and stable. The repeated duplicate-watcher alarms that morning were a false alarm (the guard pack counted the watcher service's bash wrapper); the permanent watcher_pids() fix is still owed and is NOT claimed done here. Icecast radio stayed down after the restore, carried as its own separate leg.</li>
+    <li data-line="kick-live-record-dec26" data-state="receipt-stands">KICK LIVE RECORD — DEC 26, 2026. Source record: Idea #4298 Kick live stage receipt. Kick held the stage with dual signals live on that record; no view count and no replay is claimed by this index, and no end-of-night claim is added (the gated end-of-night receipt, Idea #4316, builds only from its own dated watcher record).</li>
+    <li data-line="mirror-lag" data-state="mixed-owed">MIRROR LAG — Source record: Idea #4311 mirrored-face sweep receipt (Dec 27, 01:21 MST). Main house CLEAN on that round's own fetch (serves the approved ceo-face-poster-v2); Netlify / GitHub / Neocities carried at Dec 23 clean / Dec 26 refreshed dates, not re-fetched in that round and not flipped by this index; Codeberg + StaticHost stale / owed; weelevate on an older build. No mirror is claimed cleaner than its own dated record.</li>
+    <li data-line="self-updating-checks" data-state="partial-honest">SELF-UPDATING CHECKS — Source records: Dec 26 engine publish/verify entries and the Dec 27, 01:34 MST builder-capability round. The self-update + self-improve engines were published and verified public Dec 26, and the Dec 27 capability round banked the FEED RATE GUARD with a clean protection sweep — but the estate is NOT fully autonomous (several legs still agent/local-process dependent), and this index does not claim full autonomy from the plan.</li>
+    <li data-line="watchdog-recovery-dec27" data-state="dead-5-repeats">WATCHDOG RECOVERY — DEC 27, 2026. Source record: dead-player watchdog sweeps banked in the daily memory — 01:05 MT DEAD 12, then 01:20 MT DEAD 5 with no new dead; all 5 remaining dead are repeats (LOW SQUAD Radio CH 2 Icecast, TAP TO TIP Ko-fi module, Icecast radio, Node-Media-Server API, Node-Media-Server RTMP). The recovery is the sweep's own count, not a claim every leg is healthy.</li>
+  </ul>
+  <p class="reset-week-receipts-index-note">Index rule: an entry is added or flipped only from its own dated source record (gated follow-on receipt, Idea #4451) — this index claims nothing its entries do not carry. Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="reset-week-receipts-index-status" id="{{PREFIX}}status" role="status">RESET-WEEK RECEIPTS INDEX HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="RESET-WEEK RECEIPTS INDEX: "+rows.length+" ENTRIES ON THIS PAGE ("+names.join(" / ")+") \u2014 BROADCAST RESTORED + VERIFIED DEC 27, KICK RECORD STANDS AS PRINTED, MIRRORS MIXED WITH CODEBERG/STATICHOST OWED, SELF-UPDATING PARTIAL NOT FULL AUTONOMY, WATCHDOG DEAD 12 TO 5 REPEATS ONLY. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

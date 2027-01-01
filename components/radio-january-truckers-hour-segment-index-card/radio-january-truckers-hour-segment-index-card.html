@@ -1,0 +1,25 @@
+<!-- COMPONENT: radio-january-truckers-hour-segment-index-card — Idea #4503 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 14:41 MST; poster Idea #4734 (same round, creative surge).
+     Segment index card for a LOW SQUAD TRUCKERS hour on the radio lane. Segments are listed only from
+     house-held audio records. HONEST STATE: no dated January Truckers Hour segment record is on file, so
+     the January rows are printed OPEN; no segment is claimed aired from an index line. No employer
+     branding anywhere (LOW SQUAD TRUCKERS only). No phone numbers. Saves/sends nothing. -->
+<div class="radio-january-truckers-hour-segment-index-card" id="{{PREFIX}}box">
+  <img class="radio-january-truckers-hour-segment-index-card-poster" src="assets/radio-january-truckers-hour-segment-index-poster-2026-12-27.png" alt="RADIO JANUARY TRUCKERS HOUR SEGMENT INDEX poster" width="1200" height="630" loading="lazy">
+  <p class="radio-january-truckers-hour-segment-index-card-title">LOW SQUAD RADIO — JANUARY TRUCKERS HOUR SEGMENT INDEX CARD</p>
+  <ul class="radio-january-truckers-hour-segment-index-card-rows">
+    <li data-line="january-rows" data-state="open-no-record">JANUARY SEGMENT ROWS — OPEN: no dated January Truckers Hour segment record is on file, so no segment title, order or time is printed here. A row fills only from its own dated house audio record.</li>
+    <li data-line="source" data-state="house-records-only">SEGMENTS FROM HOUSE RECORDS ONLY: a segment is listed only when a house-held audio record carries it. Nothing is listed that its own record does not carry.</li>
+    <li data-line="branding" data-state="no-employer-branding">LOW SQUAD TRUCKERS ONLY: this card carries the house name only — no employer branding anywhere, ever.</li>
+    <li data-line="aired-claim" data-state="not-claimed">NO SEGMENT CLAIMED AIRED: this index claims no segment aired, scheduled or played from an index line. A segment counts as aired only when its own dated broadcast record shows it.</li>
+    <li data-line="radio-state" data-state="ch2-offline-known">RADIO STATE, STRAIGHT: house CH 2 Icecast source was not listening at this round's check — printed plain, never dressed as a playing player, no LIVE printed.</li>
+  </ul>
+  <p class="radio-january-truckers-hour-segment-index-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="radio-january-truckers-hour-segment-index-card-note">Counted from the rows in this box only. A row flips only on its own dated house audio record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #LOWSQUADTRUCKERS #TunnelEverything #TunnelVision</p>
+  <p class="radio-january-truckers-hour-segment-index-card-status" id="{{PREFIX}}status" role="status">TRUCKERS HOUR INDEX HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="TRUCKERS HOUR INDEX: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY ROWS OPEN, NO DATED SEGMENT RECORD ON FILE, NO SEGMENT CLAIMED AIRED, NO EMPLOYER BRANDING. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

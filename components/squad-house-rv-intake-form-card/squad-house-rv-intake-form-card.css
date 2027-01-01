@@ -1,0 +1,8 @@
+.squad-house-rv-intake-form-card{border:2px solid #9AFF2B;background:#000;color:#fff;padding:16px;margin:16px 0}
+.squad-house-rv-intake-form-card-poster{width:100%;height:auto;display:block}
+.squad-house-rv-intake-form-card-title{color:#9AFF2B;font-weight:800;letter-spacing:.08em}
+.squad-house-rv-intake-form-card-rule{color:#fff;font-style:italic}
+.squad-house-rv-intake-form-card-form label{display:block;margin:8px 0}
+.squad-house-rv-intake-form-card-form input,.squad-house-rv-intake-form-card-form textarea,.squad-house-rv-intake-form-card-draft{width:100%;box-sizing:border-box}
+.squad-house-rv-intake-form-card-note{color:#ddd}
+.squad-house-rv-intake-form-card-status{color:#9AFF2B}

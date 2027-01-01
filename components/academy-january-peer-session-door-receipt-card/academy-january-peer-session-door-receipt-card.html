@@ -1,0 +1,24 @@
+<!-- COMPONENT: academy-january-peer-session-door-receipt-card — Idea #4484 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 09:21 MST; poster Idea #4606 (same round, creative surge).
+     Door receipt card for Elevation Academy's January peer-session door. Door state printed ONLY from
+     the door's own served record — this round's own public fetch (Dec 27, 2026 09:21 MST: academy page
+     HTTP 200, peer-support and Zoom wording present in the served page). Free peer support, lived
+     experience, never posed as licensed therapy. Zoom is invite-only: no link or passcode is printed
+     here or anywhere public. No phone numbers. Saves/sends nothing. -->
+<div class="academy-january-peer-session-door-receipt-card" id="{{PREFIX}}box">
+  <img class="academy-january-peer-session-door-receipt-card-poster" src="assets/academy-january-peer-session-door-poster-2026-12-27.png" alt="ACADEMY JANUARY PEER-SESSION DOOR RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="academy-january-peer-session-door-receipt-card-title">ACADEMY — JANUARY PEER-SESSION DOOR RECEIPT CARD</p>
+  <ul class="academy-january-peer-session-door-receipt-card-rows">
+    <li data-line="door-served" data-state="served-this-round">PEER-SESSION DOOR — SERVED THIS ROUND: the public academy page answered HTTP 200 on this round's own fetch (Dec 27, 2026, 09:21 MST) and its served record carries the peer-support door. No door state is printed beyond that served record.</li>
+    <li data-line="free-peer-support" data-state="standing-wording">FREE PEER SUPPORT — peer support is free and sessions are recordable; peer support is lived experience, never posed as licensed therapy.</li>
+    <li data-line="zoom-invite-only" data-state="no-link-printed">ZOOM — INVITE-ONLY: peer sessions run invite-only. No Zoom link and no passcode is printed on this card or anywhere public.</li>
+    <li data-line="january-sessions" data-state="open-no-count">JANUARY SESSIONS — OPEN: no January session is counted on this card until it has its own dated session record; no session, attendance, or outcome figure is claimed from a door line alone.</li>
+  </ul>
+  <p class="academy-january-peer-session-door-receipt-card-note">Counted from the rows in this box only. A door line flips only on the door's own dated served record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="academy-january-peer-session-door-receipt-card-status" id="{{PREFIX}}status" role="status">PEER-SESSION DOOR RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="PEER-SESSION DOOR RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 DOOR SERVED FROM ITS OWN DEC 27, 2026 FETCH; FREE PEER SUPPORT, NEVER LICENSED THERAPY; ZOOM INVITE-ONLY, NO LINK PRINTED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

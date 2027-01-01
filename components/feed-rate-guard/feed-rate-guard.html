@@ -1,0 +1,31 @@
+<!-- COMPONENT: feed-rate-guard — footage plays at true speed, or the guard puts it back.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 01:34 MST).
+     What: watches ONE named shell ({{SHELL}}) for native <video> elements whose
+       playbackRate has drifted off 1.0 — slow-motion or fast-forward, whether a
+       browser quirk, an extension, or a stray script set it. The house law is
+       play-through: footage plays visible and uninterrupted at its real speed —
+       no slow-mo, no speed-up. On each 4-second tick (and on any ratechange
+       event) the guard returns a drifted video to exactly 1.0, marks it
+       data-rate-state="corrected", and counts corrections from the DOM. If the
+       same video drifts again to a NEW wrong rate, that is a new episode and it
+       is corrected again; the same wrong rate is never fought in a loop.
+       Videos already at 1.0 are counted AT TRUE SPEED and never touched.
+     Honest limits: playbackRate inside another platform's iframe player cannot
+       be read or set from the host page — iframe players are counted and
+       reported as NOT MONITORED. Never prints LIVE unverified; saves nothing,
+       sends nothing.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{SHELL}}
+     Rules: TRUE LINES ONLY (no phone numbers); counts come from the DOM, never invented. -->
+<div class="feed-rate-guard" id="{{PREFIX}}box">
+  <p class="feed-rate-guard-title">{{TITLE}}</p>
+  <p class="feed-rate-guard-note">{{NOTE}}</p>
+  <p class="feed-rate-guard-status" id="{{PREFIX}}status" role="status">FEED RATE GUARD HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var SHELL="{{SHELL}}";var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var corrected=new WeakMap();
+function status(extra){var vids=shell.querySelectorAll("video");var fixed=shell.querySelectorAll('[data-rate-state="corrected"]').length;var frames=shell.querySelectorAll("iframe").length;st.textContent="FEED RATE GUARD: "+vids.length+" HOUSE VIDEO"+(vids.length===1?"":"S")+" MONITORED IN #"+SHELL+" \u2014 "+(vids.length-fixed)+" AT TRUE SPEED (1.0x, NEVER TOUCHED), "+fixed+" DRIFTED OFF TRUE SPEED AND PUT BACK TO 1.0x BY THIS GUARD \u2014 NO SLOW-MO, NO SPEED-UP, FOOTAGE PLAYS THROUGH AS SHOT. "+frames+" PLATFORM PLAYER"+(frames===1?"":"S")+" COUNTED, NOT MONITORED \u2014 THIS GUARD NEVER CLAIMS OTHERWISE. "+(extra||"A DRIFT GETS ONE CORRECTION PER EPISODE, NEVER A LOOP.")+" NEVER LIVE UNVERIFIED.";}
+function tick(){shell.querySelectorAll("video").forEach(function(v){var r=v.playbackRate;if(Math.abs(r-1)>0.01){if(corrected.get(v)===r){return;}corrected.set(v,r);try{v.playbackRate=1;}catch(e){}v.setAttribute("data-rate-state","corrected");status("A VIDEO DRIFTED OFF TRUE SPEED AND WAS PUT BACK TO 1.0x. ");}});status();}
+status();setInterval(tick,4000);shell.addEventListener("ratechange",function(){tick();},true);if(window.MutationObserver){new MutationObserver(function(){status();}).observe(shell,{childList:true,subtree:true});}
+})();
+</script>

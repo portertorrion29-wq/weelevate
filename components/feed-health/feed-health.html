@@ -1,0 +1,26 @@
+<!-- COMPONENT: feed-health v2 — the river's dead-card detector, now on THE FEED itself.
+     Banked Dec 20, 2026; v2 Dec 23, 2026 (builder-capability-expansion-2h run, 19:34 MST).
+     What v2 adds: (1) poster/thumb probing — every relative thumb target is HEAD-probed same-origin alongside native src files, so a card whose poster died is flagged, not just a card whose video died; (2) a working instance on feed.html itself (prefix fheal-), not only the library page — the detector rides the river it protects.
+     Checks: structure (id+title, no duplicate ids, status verified), target (src / embedSrc / sourceUrl / buttons — at least one), native files + posters (same-origin HEAD, failures flagged by id in the open, never silently hidden). Cross-origin embeds checked structurally only (present + https) — never claimed alive, never LIVE unverified. Reads only feed-data.json, saves/sends nothing, no phone numbers.
+     Server-side twin this run: 241 entries, 0 duplicate ids, 0 no-target, 19/19 native src + 12/12 thumbs present on disk, 241/241 verified.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{DATA}} -->
+<div class="feed-health" id="{{PREFIX}}box">
+  <img class="feed-health-poster" src="assets/feed-health-v2-board-poster-2026-12-23.png" alt="FEED HEALTH v2 poster — LOW SQUAD, WE BUILT DIFFERENT" width="1200" height="630" loading="lazy">
+  <p class="feed-health-title">{{TITLE}}</p>
+  <p class="feed-health-note">{{NOTE}}</p>
+  <ul class="feed-health-list" id="{{PREFIX}}list"></ul>
+  <p class="feed-health-status" id="{{PREFIX}}status" role="status">FEED HEALTH HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var D="{{DATA}}";var list=document.getElementById(P+"list");var st=document.getElementById(P+"status");if(!list||!st)return;
+function line(t){var li=document.createElement("li");li.textContent=t;list.appendChild(li);}
+fetch(D,{cache:"no-store"}).then(function(r){return r.json();}).then(function(dd){var es=(dd&&dd.entries)?dd.entries:[];var seen={},dups=0,notarget=0,badstatus=0;var probes=[];
+es.forEach(function(e){if(seen[e.id])dups++;seen[e.id]=1;if(!(e.src||e.embedSrc||e.sourceUrl||e.buttons))notarget++;if(e.status!=="verified")badstatus++;
+["src","thumb"].forEach(function(f){var v=e[f];if(v&&v.indexOf("http")!==0)probes.push({id:e.id,f:f,v:v});});});
+line("STRUCTURE: "+es.length+" ENTRIES — "+dups+" DUPLICATE IDS, "+notarget+" WITH NO TARGET, "+badstatus+" NOT MARKED VERIFIED.");
+var done=0,dead=[];
+function fin(){st.textContent="FEED HEALTH v2: "+es.length+" ENTRIES CHECKED — "+probes.length+" HOUSE FILES + POSTERS PROBED, "+dead.length+" DEAD TARGET"+(dead.length===1?"":"S")+" FLAGGED IN THE OPEN ABOVE. CROSS-ORIGIN PLAYERS CHECKED STRUCTURALLY ONLY — NEVER CLAIMED ALIVE, NEVER LIVE UNVERIFIED. #TunnelEverything #TunnelVision";}
+if(!probes.length){fin();return;}
+probes.forEach(function(p){fetch(p.v,{method:"HEAD",cache:"no-store"}).then(function(r){if(!r.ok)dead.push(p);}).catch(function(){dead.push(p);}).then(function(){done++;if(done===probes.length){dead.forEach(function(p){line("DEAD TARGET FLAGGED: "+p.id+" — "+p.f+" "+p.v+" DID NOT ANSWER. THE CARD STAYS NAMED HERE UNTIL THE CREW WIRES A VERIFIED BACKUP.");});fin();}});});
+}).catch(function(){st.textContent="FEED HEALTH: THE REGISTRY DID NOT ANSWER — NO HEALTH CLAIMED, THE RIVER STANDS AS LOADED.";});})();
+</script>

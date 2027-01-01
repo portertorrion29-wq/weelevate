@@ -1,0 +1,23 @@
+<!-- COMPONENT: guard-pack-oom-no-verdict-receipt-card — internal receipt card, never published.
+     Banked as Idea #4002 (Work Wave 30-Min, Dec 24, 2026). Built builder-update-20min Dec 24, 2026 02:21 MST; poster Idea #4014.
+     Source: ONLY the Dec 24, 2026 01:34 MST watcher-guard-pack-1min record in the daily memory.
+     Counts only the rows in this box. Saves/sends nothing; no phone numbers.
+     Tokens: {{PREFIX}} GUARD-PACK OOM 01:34 NO-VERDICT RECEIPT — DEC 24, 2026 (INTERNAL ONLY) Internal receipt only — never published. This card prints only the Dec 24, 2026 01:34 MST guard-pack record: the run died, no verdict was produced, and no watcher health is claimed from it. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision -->
+<div class="guard-pack-oom-no-verdict-receipt-card" id="{{PREFIX}}box">
+  <img class="guard-pack-oom-no-verdict-receipt-card-poster" src="assets/guard-pack-oom-no-verdict-receipt-poster-2026-12-24.png" alt="GUARD-PACK OOM 01:34 NO-VERDICT RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="guard-pack-oom-no-verdict-receipt-card-title">GUARD-PACK OOM 01:34 NO-VERDICT RECEIPT — DEC 24, 2026 (INTERNAL ONLY)</p>
+  <ul class="guard-pack-oom-no-verdict-receipt-card-rows">
+    <li data-state="gpoom-killed">01:34 MST DEC 24, 2026 — a single guard-pack.py run was OOM-killed (signal 9, exit failed, ~73 seconds, 0 output), exactly as recorded in the daily memory.</li>
+    <li data-state="gpoom-no-verdict">NO VERDICT — no VERDICT line was produced by that run, so no HEALTHY, RESTARTED or UNHEALTHY verdict is printed or implied by this card.</li>
+    <li data-state="gpoom-health-unverified">HEALTH UNVERIFIED THAT PASS — watcher health could not be verified from that run; this card claims no watcher health beyond it.</li>
+    <li data-state="gpoom-no-hand-restart">NO HAND RESTART — no restart was attempted by hand in that pass, per the guard-pack hard rules recorded with the run.</li>
+    <li data-state="gpoom-stage-null">STAGE NULL AT READ — auto-stage-state.json at read time: platform null, card 13, at 2026-12-24 03:28:19 (file value as recorded). No LIVE claimed.</li>
+  </ul>
+  <p class="guard-pack-oom-no-verdict-receipt-card-note">Internal receipt only — never published. This card prints only the Dec 24, 2026 01:34 MST guard-pack record: the run died, no verdict was produced, and no watcher health is claimed from it. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="guard-pack-oom-no-verdict-receipt-card-status" id="{{PREFIX}}status" role="status">GUARD-PACK OOM NO-VERDICT RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-state]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-state"));});
+st.textContent="GUARD-PACK OOM NO-VERDICT RECEIPT: "+rows.length+" ROWS PRINTED ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY, FROM THE DEC 24, 2026 01:34 MST RECORD. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

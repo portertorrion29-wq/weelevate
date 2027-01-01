@@ -1,0 +1,28 @@
+<!-- COMPONENT: coloring-book-january-page-pair-preview-card — Idea #4511 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 17:01 MST; poster Idea #4786 (same round, creative surge).
+     January page-pair preview for Coloring Book 1 (Guardian Realm: Heroes of the Realm, kids 4-8).
+     Each page in the pair prints ONLY from its own QC-passed line in the house page ledger
+     (PAGE-LEDGER.md, carried on coloring-books.html): Page 01 and Page 02, both QC PASS.
+     The running count prints true from that same ledger index: 8 of 50 designs QC-passed,
+     Pages 9-50 queued in manuscript order. No page is claimed finished or print-ready from a
+     preview line, and no title, price or Amazon listing is claimed. No phone numbers.
+     Saves/sends nothing. -->
+<div class="coloring-book-january-page-pair-preview-card" id="{{PREFIX}}box">
+  <img class="coloring-book-january-page-pair-preview-card-poster" src="assets/coloring-book-january-page-pair-preview-poster-2026-12-27.png" alt="COLORING BOOK JANUARY PAGE-PAIR PREVIEW poster" width="1200" height="630" loading="lazy">
+  <p class="coloring-book-january-page-pair-preview-card-title">COLORING BOOK 1 — JANUARY PAGE-PAIR PREVIEW CARD</p>
+  <ul class="coloring-book-january-page-pair-preview-card-rows">
+    <li data-line="page-01" data-state="qc-pass-ledger">PAGE 01 — TOBY ON BUCKEYE ROAD · from Ch. 1 — BOOM BOOM on Buckeye Road · ✅ QC PASS. Shown only from its own QC-passed ledger record (PAGE-LEDGER.md) — the preview line carries the ledger's own title, chapter and mark, nothing added.</li>
+    <li data-line="page-02" data-state="qc-pass-ledger">PAGE 02 — THE SWORD WITH SASS · from Ch. 3 — Sword with Sass · ✅ QC PASS. Shown only from its own QC-passed ledger record (PAGE-LEDGER.md) — read the scene, then color the scene.</li>
+    <li data-line="running-count" data-state="8-of-50">THE RUNNING COUNT, TRUE FROM THE LEDGER: 8 of 50 designs stand QC-passed in the ledger index today (Page 01 through Page 08). Pages 9–50 stay queued in manuscript order and join the shelf only when they pass the same QC — no page is ever counted ahead of its ledger line.</li>
+    <li data-line="no-finish-claim" data-state="not-claimed">NO PAGE CLAIMED FINISHED FROM A PREVIEW LINE: a preview pairs two ledger records side by side; it never claims a page finished, print-ready, published, priced or listed. Announced is not published, and a pairing is not a listing.</li>
+    <li data-line="january-pair" data-state="pair-open">THE JANUARY PAIR: Page 01 + Page 02 open the year at the top of the color-along shelf — the first two doors into the Realm, side by side, exactly as the ledger carries them.</li>
+  </ul>
+  <p class="coloring-book-january-page-pair-preview-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="coloring-book-january-page-pair-preview-card-note">Pair and count counted from this box and the house page ledger only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #GuardianRealm #TunnelEverything #TunnelVision</p>
+  <p class="coloring-book-january-page-pair-preview-card-status" id="{{PREFIX}}status" role="status">PAGE-PAIR PREVIEW HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="PAGE-PAIR PREVIEW: PAGE 01 + PAGE 02, EACH FROM ITS OWN QC-PASSED LEDGER RECORD; RUNNING COUNT 8 OF 50 TRUE FROM PAGE-LEDGER. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") — NO PAGE CLAIMED FINISHED FROM A PREVIEW LINE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

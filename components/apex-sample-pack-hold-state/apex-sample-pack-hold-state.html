@@ -1,0 +1,24 @@
+<!-- COMPONENT: apex-sample-pack-hold-state — Idea #4086 (banked Dec 24, 2026, work-wave-30min).
+     Built builder-update-20min Dec 24, 2026 06:01 MST; poster Idea #4109.
+     Hold state for the Apex sample pack exactly as recorded Dec 23, 2026: still on hold
+     until account setup is complete (email / phone / password steps). Every setup step
+     is Torrion's tap only — this card collects nothing and asks for nothing. No sample
+     is claimed ordered or shipped. The card counts only its own lines on this page.
+     Saves/sends nothing; never prints LIVE; no phone number printed. -->
+<div class="apex-sample-pack-hold-state" id="{{PREFIX}}box">
+  <img class="apex-sample-pack-hold-state-poster" src="assets/apex-sample-pack-hold-state-poster-2026-12-24.png" alt="APEX SAMPLE PACK — HOLD STATE poster" width="1200" height="630" loading="lazy">
+  <p class="apex-sample-pack-hold-state-title">APEX SAMPLE PACK — HOLD STATE</p>
+  <ul class="apex-sample-pack-hold-state-rows">
+    <li data-line="hold" data-state="on-hold">PACK STATE — ON HOLD. As recorded Dec 23, 2026, the Apex sample pack is still on hold until account setup is complete. The hold is the state; nothing here lifts it.</li>
+    <li data-line="setup" data-state="his-tap">SETUP STEPS — HIS TAP ONLY. The steps the record names are email, phone, and password. Passwords and account setup are Torrion's hands only — this page never collects, asks for, or carries any of them.</li>
+    <li data-line="sample" data-state="not-ordered">SAMPLE — NOTHING CLAIMED. No sample is claimed ordered, paid for, or shipped. A shipment gets printed here only when a dated record of it exists.</li>
+    <li data-line="rule">HOLD RULE — STANDING. A line changes here only when its own dated record changes it. Nothing is upgraded, nothing is backdated, and no order, shipment, or completed setup is ever printed that the record does not carry. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="apex-sample-pack-hold-state-note">Hold state only: counted from the lines printed in this box on this page — never a house-wide total, never an order or shipment claim. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="apex-sample-pack-hold-state-status" id="{{PREFIX}}status" role="status">APEX HOLD STATE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="APEX HOLD STATE: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 PACK ON HOLD, SETUP IS TORRION'S TAP ONLY, NO SAMPLE ORDERED OR SHIPPED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

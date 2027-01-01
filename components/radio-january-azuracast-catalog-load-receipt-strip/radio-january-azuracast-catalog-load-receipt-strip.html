@@ -1,0 +1,25 @@
+<!-- COMPONENT: radio-january-azuracast-catalog-load-receipt-strip — Idea #4488 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 10:21 MST; poster Idea #4628 (same round, creative surge).
+     Receipt strip for the AzuraCast catalog load. Loaded items are counted ONLY from the load list's
+     own dated record on radio.html: the Dec 15, 2026 AutoDJ seed holds exactly six house-held files
+     (StreamYard intro, CEO voice intro, THE RISE OF LOW-KEY audiobook Foreword + Chapters 1-3).
+     House-held rights audio only — nothing listed that the house does not hold. No dated January
+     catalog load record is on file, so the January row stands OPEN. No stream is claimed playing
+     from a strip line; Icecast CH 2 was down at this round's own check. No phone numbers. Saves/sends nothing. -->
+<div class="radio-january-azuracast-catalog-load-receipt-strip" id="{{PREFIX}}box">
+  <img class="radio-january-azuracast-catalog-load-receipt-strip-poster" src="assets/radio-january-azuracast-catalog-load-poster-2026-12-27.png" alt="RADIO JANUARY AZURACAST CATALOG LOAD RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="radio-january-azuracast-catalog-load-receipt-strip-title">RADIO — JANUARY AZURACAST CATALOG LOAD RECEIPT STRIP</p>
+  <ul class="radio-january-azuracast-catalog-load-receipt-strip-rows">
+    <li data-line="seed-record" data-state="dated-record-six-files">SEED LOAD RECORD, FROM RADIO.HTML ITSELF — the Dec 15, 2026 AutoDJ seed playlist on the house server holds exactly six files: the StreamYard intro, the CEO voice intro, and THE RISE OF LOW-KEY audiobook Foreword + Chapters 1-3. Only those six are counted here.</li>
+    <li data-line="january-load" data-state="open-no-record">JANUARY CATALOG LOAD — OPEN: no dated January catalog load record is on file, so no January load is counted here. A load counts only from its own dated load record.</li>
+    <li data-line="rights-line" data-state="house-held-only">HOUSE-HELD RIGHTS ONLY — CEO LOW-KEY masters, show audio and audiobooks the house holds; nothing is listed that the house does not hold, and the four RouteNote singles stay on the hold line until their audio files land as held files.</li>
+    <li data-line="no-stream-claim" data-state="no-playing-claim">NO STREAM CLAIMED PLAYING FROM A STRIP LINE — this strip never prints a stream as playing. At this round's own check Icecast port 8000 was down (CH 2 offline), stated plain; public reachability of the home station remains not proven.</li>
+  </ul>
+  <p class="radio-january-azuracast-catalog-load-receipt-strip-note">Counted from the rows in this box only. A load row flips only on its own dated load record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision</p>
+  <p class="radio-january-azuracast-catalog-load-receipt-strip-status" id="{{PREFIX}}status" role="status">AZURACAST CATALOG LOAD RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="AZURACAST CATALOG LOAD RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 SEED RECORD FROM RADIO.HTML: SIX HOUSE-HELD FILES (DEC 15, 2026); JANUARY LOAD ROW OPEN, NO STREAM CLAIMED PLAYING FROM THIS STRIP. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

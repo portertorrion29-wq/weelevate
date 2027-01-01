@@ -1,0 +1,25 @@
+<!-- COMPONENT: label-january-routenote-upload-retry-log-card — Idea #4481 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 08:21 MST; poster Idea #4584 (same round, creative surge).
+     Retry log card for CEO LOW-KEY's RouteNote uploads. Each retry row is logged only from the upload
+     record itself: 4 singles saved at Step 1 (album details complete), all 4 stuck at Step 2 (Add Audio);
+     audio upload fails near 97-98% — 8 failures, RouteNote-side, not the files; support ticket sent
+     2026-12-04 to RouteNote support with all 4 UPCs, auto-reply same day, no ETA on record since.
+     Real UPCs carried. No release is claimed live from a retry line alone. No phone numbers.
+     Saves nothing, sends nothing. -->
+<div class="label-january-routenote-upload-retry-log-card" id="{{PREFIX}}box">
+  <img class="label-january-routenote-upload-retry-log-card-poster" src="assets/label-january-routenote-upload-retry-poster-2026-12-27.png" alt="LABEL JANUARY ROUTENOTE UPLOAD RETRY LOG poster" width="1200" height="630" loading="lazy">
+  <p class="label-january-routenote-upload-retry-log-card-title">LOW SQUAD LABEL — JANUARY ROUTENOTE UPLOAD RETRY LOG</p>
+  <ul class="label-january-routenote-upload-retry-log-card-rows">
+    <li data-line="saved-singles" data-state="standing">SAVED SINGLES — 4 releases stand saved at Step 1 (album details complete, CEO LOW-KEY, label LOW SQUAD): Doing My Dance UPC 5064208683217 / Lotta People UPC 5064209816942 / They Ain't Gon' Die For You UPC 5064208061503 / Recovery Squad UPC 5064208198247.</li>
+    <li data-line="upload-state" data-state="standing">UPLOAD STATE — all 4 singles stand stuck at Step 2 (Add Audio): the audio upload fails near 97-98% — 8 failures on the record, RouteNote-side, not the files. No January retry is logged on this card until a retry's own upload record exists.</li>
+    <li data-line="ticket" data-state="standing">SUPPORT TICKET — sent December 4, 2026 to RouteNote support with all 4 UPCs; RouteNote auto-replied the same day (ticket in, replies delayed). No ETA and no fix are on record since, and no reply is claimed here that the record does not carry.</li>
+    <li data-line="no-live-claim" data-state="standing">NO LIVE CLAIM — a retry line is a log line only: no single is claimed released, live, or distributed from a retry, a ticket, or this card. A release prints live only from its own verified public record.</li>
+  </ul>
+  <p class="label-january-routenote-upload-retry-log-card-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #CEOLOWKEY #TunnelEverything #TunnelVision</p>
+  <p class="label-january-routenote-upload-retry-log-card-status" id="{{PREFIX}}status" role="status">ROUTENOTE RETRY LOG HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="ROUTENOTE RETRY LOG: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 4 SINGLES SAVED, UPLOAD FAILS ROUTENOTE-SIDE NEAR 98%, TICKET SINCE DEC 4 2026, NO RELEASE CLAIMED LIVE FROM A RETRY LINE. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

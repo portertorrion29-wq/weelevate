@@ -1,0 +1,25 @@
+<!-- COMPONENT: radio-january-night-owl-archive-playable-count-receipt-strip — Idea #4496 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 12:41 MST; poster Idea #4688 (same round, creative surge).
+     Receipt strip for the Night Owl / LOW SQUAD RADIO archive playable count. Playable count printed
+     ONLY from episodes the house actually holds and play-tests in-house: checked this round, no January
+     Night Owl archive episode file is held yet (January has not run), so the January playable count
+     stands 0 HELD / OPEN — consistent with the #4471 recap record (0 held). Nothing is listed that is
+     not held, and no stream is claimed playing from a strip line; Icecast CH 2 was down at this round's
+     own check. No phone numbers. Saves/sends nothing. -->
+<div class="radio-january-night-owl-archive-playable-count-receipt-strip" id="{{PREFIX}}box">
+  <img class="radio-january-night-owl-archive-playable-count-receipt-strip-poster" src="assets/radio-january-night-owl-archive-playable-count-poster-2026-12-27.png" alt="RADIO JANUARY NIGHT OWL ARCHIVE PLAYABLE COUNT RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="radio-january-night-owl-archive-playable-count-receipt-strip-title">RADIO — JANUARY NIGHT OWL ARCHIVE PLAYABLE COUNT RECEIPT STRIP</p>
+  <ul class="radio-january-night-owl-archive-playable-count-receipt-strip-rows">
+    <li data-line="january-count" data-state="open-zero-held">JANUARY PLAYABLE COUNT — 0 HELD, OPEN: no January Night Owl archive episode file is held by the house yet — January has not run. The count is 0 until a dated archive file lands in house hands and plays in-house; an open slot is never an episode.</li>
+    <li data-line="held-only" data-state="standing">HELD-ONLY RULE — an archive episode counts only from a file the house actually holds. No file held, no count; no title, date, or length is printed from a plan, a schedule, or a live-night listing alone.</li>
+    <li data-line="play-test-first" data-state="standing">PLAY-TESTED IN-HOUSE FIRST — each held episode must play in-house before it counts here. A file that does not play does not count; the receipt counts playback verified on the house surface, never a file name alone.</li>
+    <li data-line="no-stream-claim" data-state="no-playing-claim">NO STREAM CLAIMED PLAYING FROM A STRIP LINE — archive playback is playback, never printed LIVE. At this round's own check Icecast port 8000 was down (CH 2 offline), stated plain; Night Owl Sessions stay the live window (nightly 9 PM CT) and the stage takes over only when a live is confirmed.</li>
+  </ul>
+  <p class="radio-january-night-owl-archive-playable-count-receipt-strip-note">Counted from the rows in this box only. A count row flips only on its own dated held-file play-test record. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="radio-january-night-owl-archive-playable-count-receipt-strip-status" id="{{PREFIX}}status" role="status">NIGHT OWL ARCHIVE PLAYABLE COUNT RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="NIGHT OWL ARCHIVE PLAYABLE COUNT RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY PLAYABLE COUNT 0 HELD / OPEN, HELD-ONLY AND PLAY-TESTED IN-HOUSE FIRST, NO STREAM CLAIMED PLAYING FROM THIS STRIP. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

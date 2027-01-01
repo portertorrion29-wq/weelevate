@@ -1,0 +1,19 @@
+<!-- COMPONENT: cable-guide-freshness — the cable guide's own stale stamp, counted from the channel registry itself.
+     Tokens: {PREFIX} {TITLE} {NOTE}
+     Script: fetches channel-registry.json (same origin), counts ONLY from the registry: total entries, status playing / door / slate / other, and the registry's own lastVerified date plus its age in days on the viewer's device. A status the part does not name is counted as OTHER, never renamed and never upgraded. It never claims a remote player is alive right now and never prints a live claim from a registry status. Saves nothing, sends nothing off-origin. -->
+<section class="cable-guide-freshness" id="{PREFIX}box">
+  <p class="cable-guide-freshness-title">{TITLE}</p>
+  <p class="cable-guide-freshness-note">{NOTE}</p>
+  <p class="cable-guide-freshness-status" id="{PREFIX}status" role="status">CABLE GUIDE FRESHNESS HAS NOT RUN YET ON THIS PAGE.</p>
+</section>
+<script>
+(function(){var P="{PREFIX}";var st=document.getElementById(P+"status");if(!st)return;
+fetch("channel-registry.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+var chs=(d&&d.channels)||[];var playing=0,door=0,slate=0,other=0;
+chs.forEach(function(c){var s=(c&&c.status)||"";if(s==="playing")playing++;else if(s==="door")door++;else if(s==="slate")slate++;else other++;});
+var lv=(d&&d.lastVerified)||"not recorded";var age="age not counted";
+if(/^\d{4}-\d{2}-\d{2}$/.test(lv)){var days=Math.floor((Date.now()-new Date(lv+"T12:00:00Z").getTime())/86400000);age="registry last verified "+lv+" — "+days+" day"+(days===1?"":"s")+" before today";}
+st.textContent="CABLE GUIDE — COUNTED FROM THE CHANNEL REGISTRY ITSELF: "+chs.length+" ENTRIES — PLAYING "+playing+" / DOOR "+door+" / SLATE "+slate+" / OTHER "+other+". "+age+". A registry entry is a banked route, not proof a remote player is alive right now.";
+}).catch(function(){st.textContent="CABLE GUIDE FRESHNESS CHECK UNAVAILABLE ON THIS PAGE — NO COUNT CLAIMED.";});
+})();
+</script>

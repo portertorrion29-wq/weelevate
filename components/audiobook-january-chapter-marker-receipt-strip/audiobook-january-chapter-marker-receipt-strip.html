@@ -1,0 +1,24 @@
+<!-- COMPONENT: audiobook-january-chapter-marker-receipt-strip — Idea #4502 (banked Dec 27, 2026, Work Wave hourly).
+     Built builder-update-20min Dec 27, 2026 14:21 MST; poster Idea #4723 (same round, creative surge).
+     Receipt strip for THE RISE OF LOW-KEY audiobook chapter markers (book.html record: 16 parts, all live
+     on Spotify). Each marker is counted only from its own chapter-audio record; timing is printed from the
+     file record only. HONEST STATE: no dated January chapter-marker record is on file, so the January marker
+     rows print OPEN — no marker is timed, counted or claimed from a strip line, and no chapter is claimed
+     published from a strip line. No phone numbers. Saves nothing, sends nothing. -->
+<div class="audiobook-january-chapter-marker-receipt-strip" id="{{PREFIX}}box">
+  <img class="audiobook-january-chapter-marker-receipt-strip-poster" src="assets/audiobook-january-chapter-marker-receipt-poster-2026-12-27.png" alt="AUDIOBOOK JANUARY CHAPTER MARKER RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="audiobook-january-chapter-marker-receipt-strip-title">AUDIOBOOK — JANUARY CHAPTER MARKER RECEIPT STRIP</p>
+  <ul class="audiobook-january-chapter-marker-receipt-strip-rows">
+    <li data-line="book-record" data-state="dated-record-16-parts">BOOK RECORD — FROM BOOK.HTML ITSELF: THE RISE OF LOW-KEY audiobook stands at 16 parts, all live on Spotify, as the house book page serves it. Only that record is counted here.</li>
+    <li data-line="marker-record" data-state="open-no-january-record">JANUARY MARKER RECORD — OPEN: no dated January chapter-marker record is on file, so no January marker is named, timed or counted on this strip. A marker enters only from its own chapter-audio record.</li>
+    <li data-line="timing" data-state="file-record-only">TIMING — FILE RECORD ONLY: a marker's timing prints only from its own chapter-audio file record — never from a runtime guess, a platform display, or another chapter's timing.</li>
+    <li data-line="publish-claim" data-state="not-claimed">NO CHAPTER CLAIMED PUBLISHED FROM A STRIP LINE: this strip claims no chapter published, re-published or re-timed. A chapter counts as published only from its own dated platform record.</li>
+  </ul>
+  <p class="audiobook-january-chapter-marker-receipt-strip-note">Counted from the rows in this box only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="audiobook-january-chapter-marker-receipt-strip-status" id="{{PREFIX}}status" role="status">CHAPTER MARKER RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="CHAPTER MARKER RECEIPT: "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 JANUARY MARKER RECORD OPEN, NO MARKER TIMED, NO CHAPTER CLAIMED PUBLISHED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

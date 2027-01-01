@@ -1,0 +1,25 @@
+<!-- COMPONENT: roof-mirror-lag-receipt-card — Idea #4301 (banked Dec 26, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 26, 2026 21:21 MST; poster Idea #4324.
+     Receipt for the Dec 26, 2026 roof push d8da02f: a page flips only when its own public
+     fetch serves the new build — byte or marker evidence from that page itself, never from
+     the push log. Mirror flipped byte-exact; components flipped by marker, size difference
+     named. The post-21:01 cards are the new owed lag, printed as owed.
+     Saves/sends/collects nothing; no phone numbers. -->
+<div class="roof-mirror-lag-receipt-card" id="{{PREFIX}}box">
+  <img class="roof-mirror-lag-receipt-card-poster" src="assets/roof-mirror-lag-receipt-poster-2026-12-26.png" alt="LOW SQUAD ROOF MIRROR LAG RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="roof-mirror-lag-receipt-card-title">ROOF MIRROR LAG — RECEIPT — DEC 26, 2026</p>
+  <ul class="roof-mirror-lag-receipt-card-rows">
+    <li data-line="push1934" data-state="pushed">19:34 MST — PUSHED. Roof sync rsynced the build to the repo and pushed commit d8da02f (49 changed paths: 17 modified files, 16 new posters, 16 new component dirs); origin/main verified = d8da02f by fetch. A push is a claim about the repo only — no page counted as served from this line.</li>
+    <li data-line="lag1942" data-state="lagging">~19:42 MST — STILL LAGGING. About 8 minutes after the push, the live domain still served the previous deploy: mirror.html 58,510 B live vs 74,033 B in d8da02f (settled / refresh cards absent) and components.html 1,309,348 B live vs 1,369,698 B in d8da02f. cf-cache-status DYNAMIC with must-revalidate — a deploy lag, not an edge-cache issue. First occurrence, recorded as lag, not failure.</li>
+    <li data-line="mirrorflip2121" data-state="flipped">21:21 MST — MIRROR FLIPPED. This round's own fetch of the live mirror.html returned 74,033 B — byte-exact to the d8da02f build — with the mirror-refresh-order and mirror-settled-recheck cards present in the served page. The mirror flips on this evidence only.</li>
+    <li data-line="compflip2121" data-state="flipped">21:21 MST — COMPONENTS FLIPPED BY MARKER, NOT BYTE-EXACT. This round's live components.html fetch returned 1,370,251 B and carries the #4268 / #4270 markers from the d8da02f push — the new build is serving — but it is +553 B against the 1,369,698 B in d8da02f, so this line claims marker evidence, not a byte match, and names the difference instead of hiding it.</li>
+    <li data-line="newlag" data-state="owed">THE NEW LAG — OWED, PRINTED AS OWED. The cards built after that roof push (the watcher OOM guard memory card, built 21:01 MST) count 0 on the live components fetch this round: they are staged in the house build and ride the next roof sync. Staged is never printed as served. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="roof-mirror-lag-receipt-card-note">Receipt only: each page's state is read from that page's own public fetch — never from the push, the repo, or another page's flip. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="roof-mirror-lag-receipt-card-status" id="{{PREFIX}}status" role="status">ROOF MIRROR LAG RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="ROOF MIRROR LAG RECEIPT: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: PUSH d8da02f 19:34 MST, LAG AT 19:42, MIRROR FLIPPED BYTE-EXACT 74,033 B AT 21:21, COMPONENTS FLIPPED BY MARKER (+553 B, NOT BYTE-EXACT), NEW LAG OWED TO NEXT ROOF SYNC. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

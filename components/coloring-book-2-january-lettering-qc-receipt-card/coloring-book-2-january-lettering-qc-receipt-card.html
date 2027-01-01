@@ -1,0 +1,26 @@
+<!-- COMPONENT: coloring-book-2-january-lettering-qc-receipt-card — Idea #4518 (banked Dec 27, 2026, Work Wave 30-min).
+     Built builder-update-20min Dec 27, 2026 19:01 MST; poster Idea #4832 (same round, creative surge).
+     QC receipt card for Coloring Book 2's January chapter-title lettering (Guardian Realm: Realm Quests
+     — Color & Play Activity Book; kids 8-12, 40 coloring pages + mazes/word games, ~106 pp planned per
+     the Dec 16, 2026 KDP lane record). Each title is checked only against its own manuscript record at
+     the 300 DPI pure black/white standard and printed matched-or-open per title. No chapter-title
+     lettering QC record is on file, so every January title row prints OPEN and no page is claimed
+     finished from a receipt line. No phone numbers. Saves/sends nothing. -->
+<div class="coloring-book-2-january-lettering-qc-receipt-card" id="{{PREFIX}}box">
+  <img class="coloring-book-2-january-lettering-qc-receipt-card-poster" src="assets/coloring-book-2-january-lettering-qc-receipt-poster-2026-12-27.png" alt="COLORING BOOK 2 JANUARY LETTERING QC RECEIPT poster" width="1200" height="630" loading="lazy">
+  <p class="coloring-book-2-january-lettering-qc-receipt-card-title">COLORING BOOK 2 — JANUARY LETTERING QC RECEIPT</p>
+  <ul class="coloring-book-2-january-lettering-qc-receipt-card-rows">
+    <li data-line="january-lettering-row" data-state="open-no-lettering-qc-record">JANUARY LETTERING ROW — OPEN: no chapter-title lettering QC record is on file for Coloring Book 2, so no title is printed matched on this card. A title flips to MATCHED only when its own manuscript record is checked at the standard below.</li>
+    <li data-line="standard" data-state="300dpi-pure-black-white">THE STANDARD: 300 DPI, pure black on pure white, lettering legible at print size. Anything softer, greyer, or off-record fails the check and stays OPEN — the receipt never upgrades a title on its own.</li>
+    <li data-line="book-record" data-state="kdp-lane-record-dec-16">BOOK RECORD, AS BANKED: Guardian Realm: Realm Quests — Color &amp; Play Activity Book, kids 8–12, 40 coloring pages plus mazes and word games, ~106 pages planned (Dec 16, 2026 KDP lane record). The KDP account does not exist yet — that setup is Torrion's tap, and this card claims no print-ready page.</li>
+    <li data-line="tunnel-line" data-state="everything-tunnels-home">TUNNEL: every book page tunnels home through low-squad-website.com. If a piece does not tunnel home, it does not ship. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="coloring-book-2-january-lettering-qc-receipt-card-rule">&ldquo;We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY.&rdquo;</p>
+  <p class="coloring-book-2-january-lettering-qc-receipt-card-note">Lettering state counted from this box and the manuscript record only. Saves nothing, sends nothing. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. #LOWSQUAD #TunnelEverything #TunnelVision #FYP</p>
+  <p class="coloring-book-2-january-lettering-qc-receipt-card-status" id="{{PREFIX}}status" role="status">LETTERING QC RECEIPT HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line")+":"+(r.getAttribute("data-state")||""));});
+st.textContent="LETTERING QC RECEIPT: JANUARY ROW OPEN \u2014 NO LETTERING QC RECORD ON FILE, MATCHED-OR-OPEN PER TITLE AT 300 DPI PURE BLACK/WHITE, NO PAGE CLAIMED FINISHED. "+rows.length+" ROWS ON THIS PAGE ("+names.join(" / ")+") \u2014 COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING.";})();
+</script>

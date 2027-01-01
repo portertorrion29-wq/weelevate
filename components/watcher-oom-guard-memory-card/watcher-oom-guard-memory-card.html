@@ -1,0 +1,25 @@
+<!-- COMPONENT: watcher-oom-guard-memory-card — Idea #4299 (banked Dec 26, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 26, 2026 21:01 MST; poster Idea #4322.
+     Internal memory card: each line from its own Dec 26, 2026 guard-pack run record only.
+     OOM kills at 19:57 and 20:12 MST sat beside successful restarts at 20:01 (pid 13639) and
+     20:18 MST (pid 15833) — the memory pattern is printed BEFORE any fix is claimed; this card
+     claims no fix, no restart of its own, and no watcher health beyond the records it names.
+     Saves/sends/collects nothing; no phone numbers. -->
+<div class="watcher-oom-guard-memory-card" id="{{PREFIX}}box">
+  <img class="watcher-oom-guard-memory-card-poster" src="assets/watcher-oom-guard-memory-poster-2026-12-26.png" alt="LOW SQUAD WATCHER OOM GUARD MEMORY poster" width="1200" height="630" loading="lazy">
+  <p class="watcher-oom-guard-memory-card-title">WATCHER OOM GUARD — MEMORY — DEC 26, 2026</p>
+  <ul class="watcher-oom-guard-memory-card-rows">
+    <li data-line="oom1957" data-state="oom">19:57 MST — OOM KILL. The guard pack process itself was OOM-killed (signal 9, memory exhausted, ~90 seconds, no stdout, no VERDICT line), so it could not restart the watcher that run. No retry, no hand restart. Stage record at that check: Kick.</li>
+    <li data-line="restart2001" data-state="restarted">20:01 MST — RESTARTED. Dog 1 bit: watcher process dead; the pack restarted it (new pid 13639) plus dead YouTube and Twitch legs and channel-pair watchers. Stage: Kick.</li>
+    <li data-line="oom2012" data-state="oom">20:12 MST — OOM KILL. The guard pack was OOM-killed again (signal 9, 3 OOM kills, ~254 seconds, no stdout, no VERDICT line). Watcher health was unverified that run — the pack could not complete, and this card does not fill that gap by assumption.</li>
+    <li data-line="restart2018" data-state="restarted">20:18 MST — RESTARTED. The pack restarted the watcher (new pid 15833) plus dead legs and pairs including YouTube, Twitch and the Wix builder lane. Stage: Kick.</li>
+    <li data-line="pattern" data-state="standing">THE PATTERN — KILLS BESIDE RESTARTS. Two OOM kills and two successful restarts inside 21 minutes: the guard can both die of memory and recover the watcher in the same hour. No fix is claimed here; a fix counts only from a later dated run record showing the pattern stopped. #TunnelEverything #TunnelVision</li>
+  </ul>
+  <p class="watcher-oom-guard-memory-card-note">Memory card only: counted from the lines printed in this box on this page — never a house-wide total and never a watcher-health claim beyond the records named. True numbers as carried: Spotify 334 / DROPS 64 of 200 / FB Group 408. Saves nothing, sends nothing. #LOWSQUAD #OnePack #TunnelEverything #TunnelVision</p>
+  <p class="watcher-oom-guard-memory-card-status" id="{{PREFIX}}status" role="status">WATCHER OOM GUARD MEMORY HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="WATCHER OOM GUARD MEMORY: "+rows.length+" LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 DEC 26, 2026: OOM KILLS 19:57 + 20:12 MST, RESTARTS 20:01 (PID 13639) + 20:18 (PID 15833), NO FIX CLAIMED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

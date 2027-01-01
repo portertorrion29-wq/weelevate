@@ -1,0 +1,34 @@
+<!-- COMPONENT: river-fallback-wire — the fallback swapper wired into the MAIN river cards.
+     Banked Dec 24, 2026 (builder-capability-expansion-2h run, 01:34 MST) — queued-next from the
+     Dec 23 feed-fallback-swap run: "wire the swapper into the main river cards in auto-feed."
+     What: reads feed-data.json once and builds an embedSrc -> entry map. It scans ONE named shell
+       ({{SHELL}}) for iframes; an iframe whose src matches a player entry carrying a verified
+       sourceUrl gets guarded. Guarding starts only when the iframe scrolls into view
+       (IntersectionObserver — the live-on-arrival performance window): load cancels the guard,
+       an error or no load within {{SECONDS}} seconds swaps the iframe in place for a door card
+       linking the entry's own sourceUrl. A MutationObserver wires engine-added cards the same way.
+       The status line counts wired + swapped from the shell itself.
+     Honest limits: a load event is wiring only, never a LIVE/playability claim; an iframe that
+       never scrolls into view is never timed and never swapped; a swapped card says
+       PLAYER DID NOT ANSWER — OPEN THE VERIFIED DOOR; never prints LIVE unverified;
+       saves nothing, sends nothing off-origin except the visitor's own tap on a door.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{DATA}} {{SHELL}} {{SECONDS}}
+     Rules: OFFICIAL EMBEDS + VERIFIED DOORS ONLY; TRUE LINES ONLY (no phone numbers). -->
+<div class="river-fallback-wire" id="{{PREFIX}}box">
+  <p class="river-fallback-wire-title">{{TITLE}}</p>
+  <p class="river-fallback-wire-note">{{NOTE}}</p>
+  <p class="river-fallback-wire-status" id="{{PREFIX}}status" role="status">RIVER FALLBACK WIRE HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var D="{{DATA}}";var SHELL="{{SHELL}}";var SEC={{SECONDS}};var st=document.getElementById(P+"status");var shell=document.getElementById(SHELL);if(!st||!shell)return;
+var bySrc={},wired=0,swapped=0,seen=new WeakSet();
+function base(u){return (u||"").split("?")[0];}
+function status(){st.textContent="RIVER FALLBACK WIRE: "+wired+" RIVER FACADE PLAYER"+(wired===1?"":"S")+" GUARDED IN #"+SHELL+" \u2014 "+swapped+" SWAPPED TO THEIR VERIFIED DOOR. A SWAP MEANS THE PLAYER DID NOT ANSWER WHEN IT CAME INTO VIEW \u2014 THE DOOR IS THE VERIFIED BACKUP, NEVER A DEAD CARD. NEVER LIVE UNVERIFIED.";}
+function swap(f,e,reason){if(!e||f.dataset.rfwSwapped)return;f.dataset.rfwSwapped="1";swapped++;var a=document.createElement("a");a.className="river-fallback-wire-door";a.href=e.sourceUrl;a.target="_blank";a.rel="noopener";a.textContent="PLAYER DID NOT ANSWER ("+reason+") \u2014 OPEN THE VERIFIED DOOR: "+(e.doorTitle||e.title||e.platform||"OPEN");f.replaceWith(a);status();}
+function startTimer(f){setTimeout(function(){if(!f._rfwLoaded&&document.contains(f)&&f.getAttribute("src"))swap(f,f._rfwEntry,"NO ANSWER IN "+SEC+"S");},SEC*1000);}
+var io=("IntersectionObserver" in window)?new IntersectionObserver(function(es){es.forEach(function(en){if(!en.isIntersecting)return;io.unobserve(en.target);startTimer(en.target);});},{root:null,threshold:0.25}):null;
+function wire(f){if(!f||seen.has(f))return;var ds=f.getAttribute("data-src");if(!ds)return;var e=bySrc[base(ds)];if(!e)return;seen.add(f);f._rfwEntry=e;f._rfwLoaded=false;f.addEventListener("load",function(){f._rfwLoaded=true;});f.addEventListener("error",function(){swap(f,e,"ERROR");});wired++;if(io){io.observe(f);}else{startTimer(f);}status();}
+function scan(){var fs=shell.querySelectorAll("iframe");for(var i=0;i<fs.length;i++)wire(fs[i]);}
+fetch(D,{cache:"no-store"}).then(function(r){return r.json();}).then(function(d){var es=(d&&d.entries)||[];es.forEach(function(e){if(e.type==="player"&&e.embedSrc&&e.sourceUrl)bySrc[base(e.embedSrc)]=e;});scan();if(window.MutationObserver){new MutationObserver(function(){scan();}).observe(shell,{childList:true,subtree:true});}status();}).catch(function(){st.textContent="RIVER FALLBACK WIRE: THE REGISTRY DID NOT ANSWER \u2014 NO WIRE CLAIMED, THE RIVER STANDS AS LOADED.";});
+})();
+</script>

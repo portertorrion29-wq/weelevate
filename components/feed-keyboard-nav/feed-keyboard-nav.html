@@ -1,0 +1,60 @@
+<!-- COMPONENT: feed-keyboard-nav — keyboard travel across one named feed shell.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 19:34 MST).
+     What: NEXT / PREV buttons plus ArrowDown / ArrowUp / j / k keys move the
+     visitor card-to-card inside one named shell. Cards are the shell's
+     [data-feed-card], section, article and .card elements, counted from the
+     DOM at move time; the status line prints CARD X OF Y from that count.
+     Keys are ignored while the visitor is typing in an input, textarea,
+     select or contentEditable element. Scroll is smooth, or instant under
+     prefers-reduced-motion. At the ends it stops and says so — nothing wraps.
+     Tokens: {{PREFIX}} unique id prefix · {{TITLE}} · {{NOTE}} · {{SHELL}} shell id.
+     Rules:
+       - COUNTS FROM THE DOM ONLY: X OF Y is counted at move time; no number
+         is typed in ahead of the build.
+       - NEVER LIVE UNVERIFIED: this part never prints LIVE.
+       - NAVIGATION ONLY: it plays, pauses, repairs and hides nothing.
+       - TRANSIENT: saves nothing, sends nothing, stores nothing.
+     Styles: .feed-keyboard-nav* rules live in shared style.css (dated
+     section Dec 27, 2026 — feed-keyboard-nav); feed-keyboard-nav.css
+     here is the reference extract. -->
+<div class="feed-keyboard-nav" id="{{PREFIX}}box">
+  <p class="feed-keyboard-nav-title">{{TITLE}}</p>
+  <p class="feed-keyboard-nav-note">{{NOTE}}</p>
+  <p class="feed-keyboard-nav-row"><button type="button" class="feed-keyboard-nav-btn" id="{{PREFIX}}prev">PREV CARD</button> <button type="button" class="feed-keyboard-nav-btn" id="{{PREFIX}}next">NEXT CARD</button></p>
+  <p class="feed-keyboard-nav-status" id="{{PREFIX}}status" role="status">KEYBOARD NAV HAS NOT MOVED YET ON THIS PAGE. KEYS: ARROW DOWN / J = NEXT CARD, ARROW UP / K = PREVIOUS CARD.</p>
+</div>
+<script>
+(function () {
+  var P = "{{PREFIX}}", SHELL = "{{SHELL}}";
+  var status = document.getElementById(P + "status");
+  var prev = document.getElementById(P + "prev");
+  var next = document.getElementById(P + "next");
+  if (!status) return;
+  var idx = -1;
+  function cards() {
+    var shell = document.getElementById(SHELL);
+    if (!shell) return [];
+    return Array.prototype.slice.call(shell.querySelectorAll("[data-feed-card], section, article, .card"));
+  }
+  function move(d) {
+    var list = cards();
+    if (!list.length) { status.textContent = "NAV UNAVAILABLE: THE NAMED SHELL HOLDS NO CARDS ON THIS PAGE. NOTHING IS CLAIMED."; return; }
+    var target = idx + d;
+    if (target < 0) target = 0;
+    if (target > list.length - 1) target = list.length - 1;
+    var atEnd = (d > 0 && idx === list.length - 1) || (d < 0 && idx === 0);
+    idx = target;
+    var reduce = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    list[idx].scrollIntoView({ behavior: reduce ? "auto" : "smooth", block: "start" });
+    status.textContent = "CARD " + (idx + 1) + " OF " + list.length + " IN THIS SHELL." + (atEnd ? " END OF THIS SHELL IN THAT DIRECTION — NOTHING WRAPS." : " A POSITION IS NOT A VIEW, A PLAY, OR A LIVE — NOTHING HERE IS UPGRADED.");
+  }
+  if (prev) prev.addEventListener("click", function () { move(-1); });
+  if (next) next.addEventListener("click", function () { move(1); });
+  document.addEventListener("keydown", function (e) {
+    var t = e.target;
+    if (t && (t.tagName === "INPUT" || t.tagName === "TEXTAREA" || t.tagName === "SELECT" || t.isContentEditable)) return;
+    if (e.key === "ArrowDown" || e.key === "j") { e.preventDefault(); move(1); }
+    else if (e.key === "ArrowUp" || e.key === "k") { e.preventDefault(); move(-1); }
+  });
+})();
+</script>

@@ -1,0 +1,26 @@
+<!-- COMPONENT: spotify-show-batch-tracker-receipt-card — Idea #4139 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 09:41 MST; poster Idea #4202.
+     Receipt for the NEW Spotify show (LOW SQUAD Podcast, under the 42) only:
+     Batch 7 done Dec 22, 2026, dashboard 64 episodes, and Batches 1-3/8-11
+     remaining — all exactly as recorded Dec 22/23, 2026. Dashboard and public
+     counts are printed separately and never merged; the old show's 334 is a
+     separate show and is never added in. Saves/sends/collects nothing;
+     never prints LIVE; no phone numbers. -->
+<div class="spotify-show-batch-tracker-receipt-card" id="{{PREFIX}}box">
+  <img class="spotify-show-batch-tracker-receipt-card-poster" src="assets/spotify-show-batch-tracker-poster-2026-12-24.png" alt="LOW SQUAD PODCAST NEW SHOW BATCH TRACKER poster" width="1200" height="630" loading="lazy">
+  <p class="spotify-show-batch-tracker-receipt-card-title">LOW SQUAD PODCAST — NEW SHOW BATCH TRACKER RECEIPT</p>
+  <ul class="spotify-show-batch-tracker-receipt-card-rows">
+    <li data-line="batch-7" data-state="recorded">BATCH 7 — DONE. Batch 7 landed on the NEW show (LOW SQUAD Podcast, under the 42) on Dec 22, 2026, as recorded. This line counts that one batch only — no other batch is marked done by it.</li>
+    <li data-line="batches-remaining" data-state="recorded">BATCHES REMAINING — Batches 1–3 and 8–11 remain, exactly as recorded Dec 22/23, 2026. They are printed here as remaining, never as uploaded, scheduled or published ahead of their own records.</li>
+    <li data-line="dashboard-vs-public" data-state="separate">DASHBOARD VS PUBLIC, PRINTED SEPARATELY — the dashboard count carried in the record is 64 episodes for the NEW show. The old show's 334 episodes are a different show, counted on its own ground, and are never added into this card's numbers.</li>
+    <li data-line="routing" data-state="law">ROUTING LAW — every queued Spotify upload goes to the NEW show (the 42) only. The old show stays as backup: nothing new goes there, and nothing there is ever deleted.</li>
+    <li data-line="removals-appeal" data-state="honest">REMOVALS + APPEAL, STATED STRAIGHT — Spotify removed 3 episodes from the NEW show by automatic review, as recorded. An appeal was filed with support; the official forms stand pre-filled awaiting Torrion's attestation and signature. No outcome is claimed on this card.</li>
+  </ul>
+  <p class="spotify-show-batch-tracker-receipt-card-note">We don't shade nobody. Some places — some people — talk bad about us. We still put them here, and we still talk good about them. That's elevation: you don't have to like us for us to point you toward help. Nobody gets left behind means NOBODY. This card counts only its own receipt lines printed in this box on this page. Saves nothing, sends nothing, collects nothing. #LOWSQUAD #CEOLOWKEY #TunnelEverything #TunnelVision</p>
+  <p class="spotify-show-batch-tracker-receipt-card-status" id="{{PREFIX}}status" role="status">NEW SHOW BATCH TRACKER HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="NEW SHOW BATCH TRACKER: "+rows.length+" RECEIPT LINES ON THIS PAGE ("+names.join(" / ")+") \u2014 BATCH 7 DONE AS RECORDED, BATCHES 1-3 AND 8-11 REMAINING, DASHBOARD AND PUBLIC COUNTS NEVER MERGED, ALL QUEUED UPLOADS TO THE NEW SHOW ONLY. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

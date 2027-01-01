@@ -1,0 +1,24 @@
+<!-- COMPONENT: low-wind-save-share-handoff-card — Idea #4212 (banked Dec 24, 2026, Work Wave 30-Min).
+     Built builder-update-20min Dec 24, 2026 11:01 MST; poster Idea #4235.
+     Plain-step handoff for the served Low Wind build only: session note saves on-device
+     (localStorage key lowsquad-low-wind-session-note-v1), the save-share code card (Idea #4036)
+     on this same page exports/imports that record as a code the player carries themselves.
+     On-device only, no account, no leaderboard claimed, Report Bug door on the game page.
+     Saves/sends/collects nothing itself; no phone numbers; never prints LIVE. -->
+<div class="low-wind-save-share-handoff-card" id="{{PREFIX}}box">
+  <img class="low-wind-save-share-handoff-card-poster" src="assets/low-wind-save-share-handoff-poster-2026-12-24.png" alt="LOW SQUAD LOW WIND SAVE-SHARE HANDOFF poster" width="1200" height="630" loading="lazy">
+  <p class="low-wind-save-share-handoff-card-title">LOW WIND — SAVE-SHARE HANDOFF — CARRY YOUR OWN NOTE TO YOUR NEXT DEVICE</p>
+  <ul class="low-wind-save-share-handoff-card-rows">
+    <li data-line="play" data-state="play">STEP 1 — PLAY AND NOTE IT. Low Wind is playable first in the Elevation City Street Story campaign. After a session, fill the LOW WIND SESSION NOTE on this page — zones you visited, what broke, what to retest — and save it. The note lives on this device only (localStorage key lowsquad-low-wind-session-note-v1).</li>
+    <li data-line="export" data-state="export">STEP 2 — EXPORT THE CODE. On the LOW WIND SAVE-SHARE CODE card on this same page, press EXPORT. The code is written from this device's own record only. Copy it and carry it yourself — nothing is uploaded.</li>
+    <li data-line="import" data-state="import">STEP 3 — IMPORT ON YOUR NEXT DEVICE. Open this page on your next device, paste the code into the save-share card, and press IMPORT. The code writes to that device only. Reopen the session note there to see your zones, broke and retest lines carried over.</li>
+    <li data-line="honest" data-state="honest">ON-DEVICE ONLY, SAID PLAIN — there is no account in this handoff, no server copy, and no leaderboard claimed. The code itself is the only thing that moves, and you carry it. If a step breaks, the house door is REPORT BUG on the game page — a fix counts only when it is re-playtested.</li>
+  </ul>
+  <p class="low-wind-save-share-handoff-card-note">WE BUILT DIFFERENT. This card explains only the handoff the served build already carries — it saves nothing, sends nothing, and collects nothing itself. #LOWSQUAD #CEOLOWKEY #ElevationCity #LowWind #TunnelEverything #TunnelVision</p>
+  <p class="low-wind-save-share-handoff-card-status" id="{{PREFIX}}status" role="status">LOW WIND SAVE-SHARE HANDOFF HAS NOT RUN YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var box=document.getElementById(P+"box");var st=document.getElementById(P+"status");if(!box||!st)return;
+var rows=box.querySelectorAll("[data-line]");var names=[];rows.forEach(function(r){names.push(r.getAttribute("data-line"));});
+st.textContent="LOW WIND SAVE-SHARE HANDOFF: "+rows.length+" STEPS ON THIS PAGE ("+names.join(" / ")+") \u2014 NOTE SAVES ON-DEVICE ONLY, CODE CARRIED BY THE PLAYER, NO ACCOUNT, NO LEADERBOARD CLAIMED, NOTHING UPLOADED. COUNTED FROM THIS BOX ONLY. SAVES NOTHING, SENDS NOTHING. #TunnelEverything #TunnelVision";})();
+</script>

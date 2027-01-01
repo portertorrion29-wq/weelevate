@@ -1,0 +1,7 @@
+/* dailymotion-partner-welcome-state-card — reference extract. Live rules in shared style.css (Dec 24, 2026 — dailymotion-partner-welcome-state-card). */
+.dailymotion-partner-welcome-state-card{border:2px solid #9AFF2B;border-radius:12px;padding:12px;background:#0d0f0e;margin:18px auto;max-width:860px}
+.dailymotion-partner-welcome-state-card-poster{width:100%;height:auto;border-radius:8px;display:block}
+.dailymotion-partner-welcome-state-card-title{font-weight:800;color:#fff;margin:10px 0}
+.dailymotion-partner-welcome-state-card-rows{color:#eee;line-height:1.6;margin:10px 0;padding-left:20px}
+.dailymotion-partner-welcome-state-card-note{color:#eee;line-height:1.6;margin:0}
+.dailymotion-partner-welcome-state-card-status{color:#ccc;font-size:.9em;line-height:1.5;margin:10px 0 0}
