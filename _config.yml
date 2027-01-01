@@ -1,0 +1,19 @@
+# weelevate mirror — LOW SQUAD house build, served as plain static files
+# (see .nojekyll). This config exists so that if Jekyll processing ever
+# runs on this repo, the internal documentation files below are excluded
+# from rendering instead of being processed as site pages — MANIFEST.md
+# contains literal Liquid-style tokens in its log text that crash the
+# Jekyll build (Liquid syntax error, MANIFEST.md line 861).
+# The docs stay in the repo as files; they are never site pages.
+exclude:
+  - MANIFEST.md
+  - ADSENSE-READY.md
+  - BUILDER-READ-FIRST.md
+  - CLOUDFLARE-PAGES-PLAN.md
+  - DBMG-CLONE-LEDGER-2026-12-17.md
+  - FEED-SOURCES.md
+  - REORG-PLAN-2026-12-19.md
+  - SELF-UPDATE-INVENTORY.md
+  - THE-MOVE-RECORD-2026-12-17.md
+  - WORKFLOW-LANDING.md
+  - LIVE-STATUS-FALLBACK-APPLY.md

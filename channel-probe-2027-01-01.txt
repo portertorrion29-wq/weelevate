@@ -1,0 +1,26 @@
+CHANNEL PROBE — Jan 1, 2027 (SWAP LAW cable sweep, Torrion's order)
+Scope: tv.html guide CH 1-54 + CBS/Sky door rows + mirror players on index.html / global-stages.html.
+Methods (visitor-experience standard): YouTube live_stream channels = channel /live page isLive check;
+pinned videos = oEmbed + watch-page playabilityStatus/isLive; playlists = playlist page 200 + videos present.
+A 200 with an HTML body counts as failure, not a pass. Probes run 2027-01-01 ~12:00-12:20 UTC.
+================================================================
+RESULT: 54 numbered guide slots checked. 52 WORKING as displayed. 2 FROZEN -> re-pinned (same networks).
+- 42 live_stream channels: ALL LIVE (isLive true, current live video captured for each).
+- Playlists (CH 9 NBA, CH 12 CEO LOW-KEY, CH 27 GMA, CH 28 NTN24): 200 + videos present — working as labeled.
+- Pinned stations live: CH 8 Chillhop mix (VOD by label, oEmbed 200), CH 13 + CH 14 Spinnin' (isLive true),
+  CH 15 ABC News Live (isLive true), CH 17 FOX 13 Utah (isLive true).
+- CH 1 house broadcast: stage + intro slate by design (house lane). CH 2 here is NBC News Now (TV) — LIVE.
+  (The radio/Icecast CH 2 slot was out of scope — separate lane, per the task.)
+FROZEN + SWAPPED:
+[CH 16] LIVENOW FROM FOX — old pin wD1SgNMa0I4: watch playabilityStatus UNPLAYABLE, isLive false (that
+  broadcast ended). Channel /live isLive true. NEW PIN hLJcoWuwiXo — verified BEFORE wiring: oEmbed 200,
+  author "LiveNOW from FOX", watch isLive true ("WATCH LIVE: New Year's Eve fireworks around the World...").
+[CH 18] FOX WEATHER — old pin IV_cer-SUCI: UNPLAYABLE (finished Christmas-week storm broadcast).
+  Channel /live isLive true. NEW PIN wt6SIE7BXS8 — verified BEFORE wiring: oEmbed 200, author "FOX Weather",
+  watch isLive true ("Watch FOX Weather Channel Live Stream: Tracking Breaking Weather News...").
+Both re-pins applied to tv.html (guide), index.html and global-stages.html mirrors; channel-registry.json
+entries updated FIRST per registry law (routes + verified notes + lastVerified 2027-01-01).
+Channel count unchanged: 54. Nothing deleted. $0.
+Push: commit 2f9e817a (site repo main). Public verification: low-squad.pages.dev/tv.html + index.html +
+global-stages.html serve the new pins with zero old embeds; www.low-squad-website.com/tv.html confirmed
+carrying hLJcoWuwiXo with embed/wD1SgNMa0I4 count 0. Both new streams re-verified live after publish.

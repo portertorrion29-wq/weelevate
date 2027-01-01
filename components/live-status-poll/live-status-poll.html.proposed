@@ -1,0 +1,49 @@
+<!-- COMPONENT: live-status-poll — guarded live-status poll.
+     Banked Dec 27, 2026 (builder-capability-expansion-2h run, 11:34 MST).
+     What: polls ONE status URL ({{URL}}) every 30 seconds and paints a pill
+       ONLY from that file's own verified fields. It prints LIVE only when
+       mode is "live", the stage holder's platform state is "live", and the
+       confirmation is dual (strength "dual" or at least 2 live signals),
+       and only while the file is fresh (10 minutes or younger). A stale
+       file, a failed read, or a single-signal live all print STATUS
+       UNVERIFIED and claim no live. Otherwise it prints NOT LIVE.
+     Honest limits: this component reads a status file; it does not probe
+       any platform itself and never upgrades an unknown to a live.
+       Saves nothing, sends nothing except the status-file read itself.
+     Tokens: {{PREFIX}} {{TITLE}} {{NOTE}} {{URL}} {{DOOR}}
+     Rules: TRUE LINES ONLY (no phone numbers); never LIVE unverified.
+     STAGED PATCH (NOT YET APPLIED — .proposed): CLOUDFLARE FAILOVER.
+       When the local status file is older than 3 minutes or cannot be
+       read, check() falls back to the Cloudflare Worker twin
+       (lowsquad-watcher) before judging. APPLY STEP: replace
+       __WATCHER_WORKER_URL__ with the real Worker base URL (no
+       trailing slash) and rename this file over the original; the
+       inlined copy inside feed.html needs the same swap at apply time.
+       See ~/workspace/rtmp-server/cloudflare-watcher/APPLY.md. -->
+<div class="live-status-poll" id="{{PREFIX}}box">
+  <p class="live-status-poll-title">{{TITLE}}</p>
+  <p class="live-status-poll-note">{{NOTE}}</p>
+  <p class="live-status-poll-row"><span class="live-status-poll-pill" id="{{PREFIX}}pill" data-live="false">CHECKING THE STATUS FILE…</span> <a class="live-status-poll-door" href="{{DOOR}}">OPEN THE STAGE</a></p>
+  <p class="live-status-poll-status" id="{{PREFIX}}status" role="status">LIVE STATUS HAS NOT BEEN READ YET ON THIS PAGE.</p>
+</div>
+<script>
+(function(){var P="{{PREFIX}}";var URL="{{URL}}";var st=document.getElementById(P+"status");var pill=document.getElementById(P+"pill");if(!st||!pill)return;
+function say(txt,live){pill.textContent=live?"LIVE — VERIFIED":"NOT LIVE — CHECK THE STAGE";pill.setAttribute("data-live",live?"true":"false");st.textContent=txt;}
+function judge(d){
+var at=Date.parse(String(d.at||"").replace(" ","T")+"Z");var age=isNaN(at)?Infinity:(Date.now()-at)/1000;
+if(!(age<=600)){say("LIVE STATUS: STATUS UNVERIFIED — THE STATUS FILE IS STALE ("+(isNaN(at)?"NO READABLE TIMESTAMP":Math.round(age/60)+" MIN OLD")+"), SO NO LIVE IS CLAIMED FROM IT. CHECK THE STAGE YOURSELF. NEVER LIVE UNVERIFIED.",false);return;}
+var holder=d.holder||"";var p=(d.platforms||{})[holder]||{};var sig=p.signals||{};var liveSignals=Object.keys(sig).filter(function(k){return sig[k]==="live";}).length;
+var verified=d.mode==="live"&&p.state==="live"&&(p.strength==="dual"||liveSignals>=2);
+if(verified){say("LIVE STATUS: LIVE — VERIFIED. "+holder.toUpperCase()+" HOLDS THE STAGE, CONFIRMED BY "+(p.strength==="dual"?"DUAL":liveSignals)+" CROSS-CHECKED SIGNALS IN A STATUS FILE "+Math.max(0,Math.round(age))+" SECONDS OLD. TAP THROUGH TO THE STAGE.",true);return;}
+var anyLive=Object.keys(d.platforms||{}).some(function(k){return d.platforms[k].state==="live";});
+if(d.mode==="live"||anyLive){say("LIVE STATUS: STATUS UNVERIFIED — A LIVE SIGNAL EXISTS BUT IT IS NOT DUAL-CONFIRMED FOR THE STAGE HOLDER, SO NO LIVE IS CLAIMED HERE. CHECK THE STAGE YOURSELF. NEVER LIVE UNVERIFIED.",false);return;}
+say("LIVE STATUS: NOT LIVE RIGHT NOW — NO PLATFORM IS DUAL-CONFIRMED LIVE IN THE CURRENT STATUS FILE ("+Math.max(0,Math.round(age))+" SECONDS OLD). THE STAGE CARRIES ITS OFFLINE SLATE. NEVER LIVE UNVERIFIED.",false);
+}
+function fromWorker(localD){fetch("__WATCHER_WORKER_URL__/live-status.json",{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(w){judge(w);}).catch(function(){if(localD){judge(localD);}else{say("LIVE STATUS: STATUS UNVERIFIED — THE STATUS FILE COULD NOT BE READ FROM THIS PAGE, SO NO LIVE IS CLAIMED. CHECK THE STAGE YOURSELF. NEVER LIVE UNVERIFIED.",false);}});}
+function check(){fetch(URL,{cache:"no-store"}).then(function(r){if(!r.ok)throw 0;return r.json();}).then(function(d){
+var at=Date.parse(String(d.at||"").replace(" ","T")+"Z");var age=isNaN(at)?Infinity:(Date.now()-at)/1000;
+if(age<=180){judge(d);return;}
+fromWorker(d);
+}).catch(function(){fromWorker(null);});}
+check();setInterval(check,30000);})();
+</script>

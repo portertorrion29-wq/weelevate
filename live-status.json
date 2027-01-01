@@ -1,16 +1,16 @@
 {
- "version": "3.6.6",
- "at": "2027-01-01 11:48:35",
+ "version": "3.6.7",
+ "at": "2027-01-01 13:33:08",
  "mode": "live",
- "cycle_seconds": 20,
- "holder": "youtube",
- "sticky": null,
+ "cycle_seconds": 30,
+ "holder": "kick",
+ "sticky": "kick",
  "platforms": {
   "rumble": {
    "state": "unknown",
    "signals": {
     "direct": "unknown",
-    "mirror": "cached"
+    "mirror": "unknown"
    }
   },
   "youtube": {
@@ -18,14 +18,16 @@
    "strength": "dual",
    "signals": {
     "channel_page": "live",
-    "handle_page": "live"
+    "handle_page": "live",
+    "ent_channel_page": "offline",
+    "ent_handle_page": "offline"
    }
   },
   "kick": {
    "state": "live",
-   "strength": "single",
+   "strength": "dual",
    "signals": {
-    "api_livestream": "unknown",
+    "api_livestream": "live",
     "api_channel": "live"
    }
   },
@@ -35,25 +37,25 @@
    "signals": {
     "decapi": "offline",
     "page": "unknown",
-    "preview": "unknown",
+    "preview": "offline",
     "gql": "offline"
    }
   },
   "instagram": {
-   "state": "offline",
-   "strength": "single",
+   "state": "unknown",
+   "strength": "none",
    "signals": {
-    "insights": "offline",
-    "archive": "offline"
+    "insights": "unknown",
+    "archive": "unknown"
    }
   }
  },
- "why": "YOUTUBE holds the stage \u2014 live confirmed by cross-checked signals.",
+ "why": "KICK holds the stage \u2014 live confirmed by cross-checked signals (session holder: it keeps the spotlight until its own stream is confirmed ended).",
  "leg_sources": {
-  "youtube": "legfile",
-  "kick": "legfile",
-  "twitch": "legfile",
-  "rumble": "legfile",
+  "youtube": "inline",
+  "kick": "inline",
+  "twitch": "inline",
+  "rumble": "inline",
   "instagram": "legfile"
  }
 }

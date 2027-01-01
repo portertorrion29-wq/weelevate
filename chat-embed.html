@@ -26,14 +26,14 @@
 <p class="lx-note"><b style="color:#fff">CHAT OPENS WHEN THE CEO GOES LIVE.</b> Night Owl Sessions — live nightly, 9 PM CT. The intro holds the wall until then.</p>
 </div>
 <div id="chat-live">
-<iframe id="yt-live-chat" class="chat-frame" src="https://www.youtube.com/live_chat?v=VmoNdBV8gWc&amp;embed_domain=www.low-squad-website.com" title="LOW SQUAD — YouTube live chat" loading="lazy" allowfullscreen></iframe>
+<iframe id="yt-live-chat" class="chat-frame" src="about:blank" title="LOW SQUAD — YouTube live chat" loading="lazy" allowfullscreen></iframe>
 </div>
 <script>
 // CHAT GATE — the YouTube live chat keys off the SAME verified state as the stage.
 // The house watcher (auto-stage v3.3) rewrites LOW_SQUAD_CHAT in the same commit as
 // every stage flip: confirmed + the live's own video id while the flagship YouTube
 // live is verified; confirmed:false the moment it ends. No verified live, no chat.
-var LOW_SQUAD_CHAT = { confirmed: true, videoId: "VmoNdBV8gWc" };
+var LOW_SQUAD_CHAT = { confirmed: false, videoId: "" };
 (function () {
   var f = document.getElementById("yt-live-chat");
   var on = document.getElementById("chat-live");

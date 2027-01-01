@@ -1,0 +1,54 @@
+# =====================================================================
+# PROPOSED — NOT LIVE. Do not rename into .github/workflows/ from the
+# server git credential or the gh CLI token on the VM: both lack the
+# `workflow` scope (verified Dec 26, 2026). Place this file via the
+# GitHub web UI (signed-in session) as .github/workflows/daily-post.yml
+# to activate it. Exact steps: WORKFLOW-LANDING.md in this folder.
+#
+# What it does: runs scripts/daily-post.py once a day. The script
+# fans the newest website feed items out to the house's own Bluesky
+# (@lowsquad.bsky.social) and Mastodon (@lowsquad@mastodon.social)
+# accounts — website first, platforms second, per house law.
+#
+# REQUIRED repo secrets (Settings → Secrets and variables → Actions):
+#   BSKY_HANDLE        e.g. lowsquad.bsky.social
+#   BSKY_APP_PASSWORD  created at bsky.app → Settings → App Passwords
+#                      (signed-in session; never the account password)
+#   MASTODON_BASE      https://mastodon.social
+#   MASTODON_TOKEN     created at mastodon.social → Preferences →
+#                      Development → New application (write:statuses)
+# A door whose secrets are missing is SKIPPED by the script with a
+# clear log line — never faked, never crashed on. State
+# (scripts/daily-post-state.json) is committed back only for doors
+# whose API call confirmed success, so nothing posts twice.
+# =====================================================================
+name: Daily Post — Website to Bluesky + Mastodon
+on:
+  schedule:
+    - cron: '23 15 * * *' # daily ~08:23 MST, clear of the other jobs
+  workflow_dispatch:   # manual run button
+permissions:
+  contents: write
+jobs:
+  daily-post:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.x'
+      - name: Fan newest website items out to Bluesky + Mastodon
+        env:
+          BSKY_HANDLE: ${{ secrets.BSKY_HANDLE }}
+          BSKY_APP_PASSWORD: ${{ secrets.BSKY_APP_PASSWORD }}
+          MASTODON_BASE: ${{ secrets.MASTODON_BASE }}
+          MASTODON_TOKEN: ${{ secrets.MASTODON_TOKEN }}
+        run: python3 scripts/daily-post.py
+      - name: Commit posting state
+        run: |
+          git config user.name "LOW SQUAD Bot"
+          git config user.email "portertorrion29-wq@users.noreply.github.com"
+          git add scripts/daily-post-state.json
+          git commit -m "Daily post state" || exit 0
+          git push
